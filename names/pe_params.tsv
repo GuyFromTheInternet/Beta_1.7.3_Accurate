@@ -339,8 +339,10 @@ net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher	getRenderer	
 net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher	prepare	(Lnet/minecraft/world/level/Level;Lnet/minecraft/client/renderer/Textures;Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/entity/Mob;F)V	level,textures,font,player,a	client/renderer/tileentity/TileEntityRenderDispatcher.h
 net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher	render	(Lnet/minecraft/world/level/tile/entity/TileEntity;DDDF)V	entity,x,y,z,a	client/renderer/tileentity/TileEntityRenderDispatcher.h
 net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher	render	(Lnet/minecraft/world/level/tile/entity/TileEntity;F)V	e,a	client/renderer/tileentity/TileEntityRenderDispatcher.h
+net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher	setLevel	(Lnet/minecraft/world/level/Level;)V	level	client/renderer/tileentity/TileEntityRenderDispatcher.h
 net/minecraft/client/renderer/tileentity/TileEntityRenderer	bindTexture	(Ljava/lang/String;)V	resourceName	client/renderer/tileentity/TileEntityRenderer.h
 net/minecraft/client/renderer/tileentity/TileEntityRenderer	init	(Lnet/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher;)V	tileEntityRenderDispatcher	client/renderer/tileentity/TileEntityRenderer.h
+net/minecraft/client/renderer/tileentity/TileEntityRenderer	onNewLevel	(Lnet/minecraft/world/level/Level;)V	level	client/renderer/tileentity/TileEntityRenderer.h
 net/minecraft/client/renderer/tileentity/TileEntityRenderer	render	(Lnet/minecraft/world/level/tile/entity/TileEntity;DDDF)V	entity,x,y,z,a	client/renderer/tileentity/TileEntityRenderer.h
 net/minecraft/client/sound/SoundEngine	play	(Ljava/lang/String;FFFFF)V	name,x,y,z,volume,pitch	client/sound/SoundEngine.h
 net/minecraft/client/sound/SoundEngine	playUI	(Ljava/lang/String;FF)V	name,volume,pitch	client/sound/SoundEngine.h
@@ -447,6 +449,8 @@ net/minecraft/world/entity/PathfinderMob	<init>	(Lnet/minecraft/world/level/Leve
 net/minecraft/world/entity/PathfinderMob	checkCantSeeTarget	(Lnet/minecraft/world/entity/Entity;F)V	target,d	world/entity/PathfinderMob.h
 net/minecraft/world/entity/PathfinderMob	checkHurtTarget	(Lnet/minecraft/world/entity/Entity;F)V	target,d	world/entity/PathfinderMob.h
 net/minecraft/world/entity/PathfinderMob	getWalkTargetValue	(III)F	x,y,z	world/entity/PathfinderMob.h
+net/minecraft/world/entity/PathfinderMob	setAttackTarget	(Lnet/minecraft/world/entity/Entity;)V	attacker	world/entity/PathfinderMob.h
+net/minecraft/world/entity/PathfinderMob	setPath	(Lnet/minecraft/world/level/pathfinder/Path;)V	path	world/entity/PathfinderMob.h
 net/minecraft/world/entity/SynchedEntityData	getByte	(I)B	id	world/entity/SynchedEntityData.h
 net/minecraft/world/entity/SynchedEntityData	getString	(I)Ljava/lang/String;	id	world/entity/SynchedEntityData.h
 net/minecraft/world/entity/SynchedEntityData$DataItem	setDirty	(Z)V	dirty	world/entity/SynchedEntityData.h
@@ -560,6 +564,7 @@ net/minecraft/world/item/BowItem	use	(Lnet/minecraft/world/item/ItemInstance;Lne
 net/minecraft/world/item/BowlFoodItem	<init>	(II)V	id,nutrition	world/item/BowlFoodItem.h
 net/minecraft/world/item/ClothTileItem	<init>	(I)V	id	world/item/ClothTileItem.h
 net/minecraft/world/item/ClothTileItem	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	instance	world/item/ClothTileItem.h
+net/minecraft/world/item/ClothTileItem	getIcon	(I)I	itemAuxValue	world/item/ClothTileItem.h
 net/minecraft/world/item/ClothTileItem	getLevelDataForAuxValue	(I)I	auxValue	world/item/ClothTileItem.h
 net/minecraft/world/item/CoalItem	<init>	(I)V	id	world/item/CoalItem.h
 net/minecraft/world/item/CoalItem	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	instance	world/item/CoalItem.h
@@ -570,6 +575,7 @@ net/minecraft/world/item/DiggerItem	mineBlock	(Lnet/minecraft/world/item/ItemIns
 net/minecraft/world/item/DoorItem	<init>	(ILnet/minecraft/world/level/material/Material;)V	id,material	world/item/DoorItem.h
 net/minecraft/world/item/DyePowderItem	<init>	(I)V	id	world/item/DyePowderItem.h
 net/minecraft/world/item/DyePowderItem	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	itemInstance	world/item/DyePowderItem.h
+net/minecraft/world/item/DyePowderItem	getIcon	(I)I	itemAuxValue	world/item/DyePowderItem.h
 net/minecraft/world/item/DyePowderItem	interactEnemy	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/entity/Mob;)V	itemInstance,mob	world/item/DyePowderItem.h
 net/minecraft/world/item/EggItem	<init>	(I)V	id	world/item/EggItem.h
 net/minecraft/world/item/EggItem	use	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemInstance;	instance,level,player	world/item/EggItem.h
@@ -582,6 +588,7 @@ net/minecraft/world/item/Item	canDestroySpecial	(Lnet/minecraft/world/level/tile
 net/minecraft/world/item/Item	getAttackDamage	(Lnet/minecraft/world/entity/Entity;)I	entity	world/item/Item.h
 net/minecraft/world/item/Item	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	instance	world/item/Item.h
 net/minecraft/world/item/Item	getDestroySpeed	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/level/tile/Tile;)F	itemInstance,tile	world/item/Item.h
+net/minecraft/world/item/Item	getIcon	(I)I	auxValue	world/item/Item.h
 net/minecraft/world/item/Item	getLevelDataForAuxValue	(I)I	auxValue	world/item/Item.h
 net/minecraft/world/item/Item	hurtEnemy	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/entity/Mob;)V	itemInstance,mob	world/item/Item.h
 net/minecraft/world/item/Item	interactEnemy	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/entity/Mob;)V	itemInstance,mob	world/item/Item.h
@@ -615,13 +622,16 @@ net/minecraft/world/item/ItemInstance	mineBlock	(IIII)V	tile,x,y,z	world/item/It
 net/minecraft/world/item/ItemInstance	remove	(I)Lnet/minecraft/world/item/ItemInstance;	count	world/item/ItemInstance.h
 net/minecraft/world/item/ItemInstance	sameItem	(Lnet/minecraft/world/item/ItemInstance;)Z	b	world/item/ItemInstance.h
 net/minecraft/world/item/ItemInstance	save	(Lcom/mojang/nbt/CompoundTag;)Lcom/mojang/nbt/CompoundTag;	compoundTag	world/item/ItemInstance.h
+net/minecraft/world/item/ItemInstance	setAuxValue	(I)V	value	world/item/ItemInstance.h
 net/minecraft/world/item/ItemInstance	snap	(Lnet/minecraft/world/entity/player/Player;)V	player	world/item/ItemInstance.h
 net/minecraft/world/item/ItemInstance	use	(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemInstance;	level,player	world/item/ItemInstance.h
 net/minecraft/world/item/LeafTileItem	<init>	(I)V	id	world/item/LeafTileItem.h
+net/minecraft/world/item/LeafTileItem	getIcon	(I)I	itemAuxValue	world/item/LeafTileItem.h
 net/minecraft/world/item/LeafTileItem	getLevelDataForAuxValue	(I)I	auxValue	world/item/LeafTileItem.h
 net/minecraft/world/item/PickaxeItem	<init>	(ILnet/minecraft/world/item/Item$Tier;)V	id,tier	world/item/PickaxeItem.h
 net/minecraft/world/item/PickaxeItem	canDestroySpecial	(Lnet/minecraft/world/level/tile/Tile;)Z	tile	world/item/PickaxeItem.h
 net/minecraft/world/item/SaplingTileItem	<init>	(I)V	id	world/item/SaplingTileItem.h
+net/minecraft/world/item/SaplingTileItem	getIcon	(I)I	itemAuxValue	world/item/SaplingTileItem.h
 net/minecraft/world/item/SaplingTileItem	getLevelDataForAuxValue	(I)I	auxValue	world/item/SaplingTileItem.h
 net/minecraft/world/item/ShearsItem	<init>	(I)V	itemId	world/item/ShearsItem.h
 net/minecraft/world/item/ShearsItem	canDestroySpecial	(Lnet/minecraft/world/level/tile/Tile;)Z	tile	world/item/ShearsItem.h
@@ -633,6 +643,7 @@ net/minecraft/world/item/SnowballItem	<init>	(I)V	id	world/item/SnowballItem.h
 net/minecraft/world/item/SnowballItem	use	(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemInstance;	instance,level,player	world/item/SnowballItem.h
 net/minecraft/world/item/StoneSlabTileItem	<init>	(I)V	id	world/item/StoneSlabTileItem.h
 net/minecraft/world/item/StoneSlabTileItem	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	instance	world/item/StoneSlabTileItem.h
+net/minecraft/world/item/StoneSlabTileItem	getIcon	(I)I	itemAuxValue	world/item/StoneSlabTileItem.h
 net/minecraft/world/item/StoneSlabTileItem	getLevelDataForAuxValue	(I)I	auxValue	world/item/StoneSlabTileItem.h
 net/minecraft/world/item/TileItem	<init>	(I)V	id_	world/item/TileItem.h
 net/minecraft/world/item/TileItem	getDescriptionId	(Lnet/minecraft/world/item/ItemInstance;)Ljava/lang/String;	instance	world/item/TileItem.h
@@ -805,6 +816,7 @@ net/minecraft/world/level/chunk/DataLayer	set	(IIII)V	x,y,z,val	world/level/chun
 net/minecraft/world/level/chunk/EmptyLevelChunk	<init>	(Lnet/minecraft/world/level/Level;II)V	level,x,z	world/level/chunk/EmptyLevelChunk.h
 net/minecraft/world/level/chunk/EmptyLevelChunk	<init>	(Lnet/minecraft/world/level/Level;[BII)V	level,blocks,x,z	world/level/chunk/EmptyLevelChunk.h
 net/minecraft/world/level/chunk/EmptyLevelChunk	addEntity	(Lnet/minecraft/world/entity/Entity;)V	e	world/level/chunk/EmptyLevelChunk.h
+net/minecraft/world/level/chunk/EmptyLevelChunk	getBlocksAndData	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p	world/level/chunk/EmptyLevelChunk.h
 net/minecraft/world/level/chunk/EmptyLevelChunk	getBrightness	(Lnet/minecraft/world/level/LightLayer;III)I	layer,x,y,z	world/level/chunk/EmptyLevelChunk.h
 net/minecraft/world/level/chunk/EmptyLevelChunk	getData	(III)I	x,y,z	world/level/chunk/EmptyLevelChunk.h
 net/minecraft/world/level/chunk/EmptyLevelChunk	getHeightmap	(II)I	x,z	world/level/chunk/EmptyLevelChunk.h
@@ -824,6 +836,7 @@ net/minecraft/world/level/chunk/LevelChunk	<init>	(Lnet/minecraft/world/level/Le
 net/minecraft/world/level/chunk/LevelChunk	<init>	(Lnet/minecraft/world/level/Level;[BII)V	level,blocks,x,z	world/level/chunk/LevelChunk.h
 net/minecraft/world/level/chunk/LevelChunk	addEntity	(Lnet/minecraft/world/entity/Entity;)V	e	world/level/chunk/LevelChunk.h
 net/minecraft/world/level/chunk/LevelChunk	addTileEntity	(Lnet/minecraft/world/level/tile/entity/TileEntity;)V	te	world/level/chunk/LevelChunk.h
+net/minecraft/world/level/chunk/LevelChunk	getBlocksAndData	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p	world/level/chunk/LevelChunk.h
 net/minecraft/world/level/chunk/LevelChunk	getBrightness	(Lnet/minecraft/world/level/LightLayer;III)I	layer,x,y,z	world/level/chunk/LevelChunk.h
 net/minecraft/world/level/chunk/LevelChunk	getData	(III)I	x,y,z	world/level/chunk/LevelChunk.h
 net/minecraft/world/level/chunk/LevelChunk	getHeightmap	(II)I	x,z	world/level/chunk/LevelChunk.h
@@ -907,10 +920,13 @@ net/minecraft/world/level/pathfinder/PathFinder	getNode	(Lnet/minecraft/world/en
 net/minecraft/world/level/pathfinder/PathFinder	isFree	(Lnet/minecraft/world/entity/Entity;IIILnet/minecraft/world/level/pathfinder/Node;)I	entity,x,y,z,size	world/level/pathfinder/PathFinder.h
 net/minecraft/world/level/storage/LevelData	<init>	(Lcom/mojang/nbt/CompoundTag;)V	tag	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	<init>	(Lnet/minecraft/world/level/storage/LevelData;)V	rhs	world/level/storage/LevelData.h
+net/minecraft/world/level/storage/LevelData	setLevelName	(Ljava/lang/String;)V	levelName	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setLoadedPlayerTag	(Lcom/mojang/nbt/CompoundTag;)V	playerTag	world/level/storage/LevelData.h
+net/minecraft/world/level/storage/LevelData	setSizeOnDisk	(J)V	sizeOnDisk	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setSpawn	(III)V	xSpawn,ySpawn,zSpawn	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setStorageVersion	(I)V	version	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setTagData	(Lcom/mojang/nbt/CompoundTag;Lcom/mojang/nbt/CompoundTag;)V	tag,playerTag	world/level/storage/LevelData.h
+net/minecraft/world/level/storage/LevelData	setTime	(J)V	time	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setXSpawn	(I)V	xSpawn	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setYSpawn	(I)V	ySpawn	world/level/storage/LevelData.h
 net/minecraft/world/level/storage/LevelData	setZSpawn	(I)V	zSpawn	world/level/storage/LevelData.h
@@ -1300,6 +1316,7 @@ net/minecraft/world/level/tile/entity/FurnaceTileEntity	setItem	(ILnet/minecraft
 net/minecraft/world/level/tile/entity/FurnaceTileEntity	stillValid	(Lnet/minecraft/world/entity/player/Player;)Z	player	world/level/tile/entity/FurnaceTileEntity.h
 net/minecraft/world/level/tile/entity/SignTileEntity	load	(Lcom/mojang/nbt/CompoundTag;)V	tag	world/level/tile/entity/SignTileEntity.h
 net/minecraft/world/level/tile/entity/SignTileEntity	save	(Lcom/mojang/nbt/CompoundTag;)V	tag	world/level/tile/entity/SignTileEntity.h
+net/minecraft/world/level/tile/entity/SignTileEntity	setEditable	(Z)V	isEditable	world/level/tile/entity/SignTileEntity.h
 net/minecraft/world/level/tile/entity/TileEntity	distanceToSqr	(DDD)D	xPlayer,yPlayer,zPlayer	world/level/tile/entity/TileEntity.h
 net/minecraft/world/level/tile/entity/TileEntity	load	(Lcom/mojang/nbt/CompoundTag;)V	tag	world/level/tile/entity/TileEntity.h
 net/minecraft/world/level/tile/entity/TileEntity	loadStatic	(Lcom/mojang/nbt/CompoundTag;)Lnet/minecraft/world/level/tile/entity/TileEntity;	tag	world/level/tile/entity/TileEntity.h

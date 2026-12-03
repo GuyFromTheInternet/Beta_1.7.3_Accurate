@@ -1,0 +1,3 @@
+# The two other buttons of SelectWorldScreen, named like PE bDelete.
+SelectWorldScreen.renameButton bRename   # lang key selectWorld.rename; named like PE SelectWorldScreen::bDelete
+SelectWorldScreen.selectButton bSelect   # lang key selectWorld.select; named like PE SelectWorldScreen::bDelete

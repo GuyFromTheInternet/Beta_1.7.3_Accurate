@@ -1,4 +1,5 @@
-"""Parameter names from the Pocket Edition headers.
+"""Parameter names: from the dev jar's own variable tables (dev_params), from the Pocket Edition headers (the rest of this file), and
+from names/locals (names of the b1.7.3 bodies, see localnames.py). load_all() merges them in this order.
 
 usage: params.py            read the PE headers, write names/pe_params.tsv (needs the PE source and work/ + mappings/)
 
@@ -9,12 +10,13 @@ decompiled source. The file names/pe_params.tsv is an input of emit.py and extra
 
 names/pe_params.tsv: owner, method, descriptor (all named), parameter names separated by commas, PE file
 """
-import os, re, sys
+import os, re, sys, zipfile
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PE = r"D:\Downoloads\Pocket\reference\Original-Pe\handheld\src"
 TSV = os.path.join(ROOT, "names", "pe_params.tsv")
+DEV = "b1.2_02-20110517 (1).jar"
 SKIP_DIRS = ("raknet", "app", "SDL", "network\\raknet")
 KEYWORDS = set("""abstract assert boolean break byte case catch char class const continue default do double else enum extends final
 finally float for goto if implements import instanceof int interface long native new package private protected public return short
@@ -202,6 +204,87 @@ def load():
     if not os.path.exists(TSV):
         return {}
     return {tuple(p[:3]): p[3].split(",") for p in (l.rstrip("\n").split("\t") for l in open(TSV, encoding="utf-8")) if len(p) == 5}
+
+
+def local_tables(data):
+    """(method name, descriptor, static, [(start, length, name, descriptor, slot), ...]) for every method with a LocalVariableTable."""
+    u2 = lambda p: int.from_bytes(data[p:p + 2], "big")
+    u4 = lambda p: int.from_bytes(data[p:p + 4], "big")
+    cp, p, i, n = {}, 10, 1, u2(8)
+    while i < n:
+        t = data[p]
+        if t == 1:
+            cp[i] = data[p + 3:p + 3 + u2(p + 1)].decode("utf-8", "replace")
+            p += 3 + u2(p + 1)
+        else:
+            p += {3: 5, 4: 5, 5: 9, 6: 9, 7: 3, 8: 3, 9: 5, 10: 5, 11: 5, 12: 5, 15: 4, 16: 3, 18: 5}[t]
+            i += t in (5, 6)
+        i += 1
+    p += 6
+    p += 2 + 2 * u2(p)
+    for kind in "fm":
+        cnt = u2(p)
+        p += 2
+        for _ in range(cnt):
+            acc, name, desc = u2(p), cp[u2(p + 2)], cp[u2(p + 4)]
+            na = u2(p + 6)
+            p += 8
+            for _ in range(na):
+                if kind == "m" and cp[u2(p)] == "Code":
+                    q = p + 14 + u4(p + 10)
+                    q += 2 + 8 * u2(q)
+                    rows, k = [], u2(q)
+                    q += 2
+                    for _ in range(k):
+                        if cp[u2(q)] == "LocalVariableTable":
+                            for e in range(u2(q + 6)):
+                                z = q + 8 + 10 * e
+                                rows.append((u2(z), u2(z + 2), cp[u2(z + 4)], cp[u2(z + 6)], u2(z + 8)))
+                        q += 6 + u4(q + 2)
+                    if rows:
+                        yield name, desc, bool(acc & 8), rows
+                p += 6 + u4(p + 2)
+
+
+_dev = {}
+
+
+def dev_params():
+    """{(owner, method, descriptor): [parameter names]} from the dev jar's own variable tables (tag official).
+
+    Only net/minecraft/client (170 of 203 classes) and net/minecraft/isom were compiled with debug information."""
+    if not _dev:
+        with zipfile.ZipFile(os.path.join(ROOT, DEV)) as z:
+            for n in z.namelist():
+                if n.startswith("net/minecraft/") and n.endswith(".class"):
+                    for name, desc, static, rows in local_tables(z.read(n)):
+                        at = {r[4]: r[2] for r in rows if r[0] == 0}
+                        sl = slots(desc, static)
+                        if sl and all(s in at for s in sl):
+                            _dev[n[:-6], name, desc] = [at[s] for s in sl]
+    return _dev
+
+
+def load_all():
+    """{(owner, method, descriptor): [(name, tag), ...]}: dev jar, then PE headers, then names/locals (b1.7.3 bodies)."""
+    out = {}
+    for side in ("server", "client"):
+        p = os.path.join(ROOT, "names", "locals", side + ".tsv")
+        if os.path.exists(p):
+            cur = {}
+            for l in open(p, encoding="utf-8"):
+                r = l.rstrip("\n").split("\t")
+                if len(r) >= 6 and "#" not in r[2] and r[0][0] != "#":
+                    cur.setdefault(tuple(r[:3]), []).append((r[4], r[5]))
+            for k, v in cur.items():        # parameters come first
+                n = len(args_of(k[2]))
+                if n and len(v) >= n and all(x[0] for x in v[:n]):
+                    out[k] = v[:n]
+    for k, v in load().items():
+        out.setdefault(k, [(n, "pe") for n in v])
+    for k, v in dev_params().items():
+        out[k] = [(n, "official") for n in v]
+    return out
 
 
 def slots(desc, static):

@@ -159,9 +159,19 @@ def main():
     if os.path.exists(bp):
         breaks = {l.split("#")[0].strip() for l in open(bp, encoding="utf-8")} - {""}
 
+    # a member in the list is cut together with the same member of the other builds of its side
+    same = UF()
+    if any("|m|" in x or "|f|" in x for x in breaks):
+        for s, a, b, why in edges:
+            if b is not None and side(a) == side(b) and not why.endswith("-weak"):
+                same.union(a, b)
+    broken_sets = {same.find(x) for x in breaks if "|c|" not in x}
+
     def broken_node(n):
         if n is None:
             return False
+        if broken_sets and same.find(n) in broken_sets:
+            return True
         b, k, key = n.split("|", 2)
         return f"{b}|c|{key.split('.', 1)[0]}" in breaks
     cut = [e for e in edges if e[2] is not None and side(e[1]) != side(e[2]) and (broken_node(e[1]) or broken_node(e[2]))]

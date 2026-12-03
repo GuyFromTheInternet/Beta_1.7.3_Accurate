@@ -1,1257 +1,3076 @@
-# obf owner	obf name	obf desc	parameter names (tag pe, from PE headers)
-aa	<init>	(IIILjava/lang/String;)V	id,x,y,msg
-aa	<init>	(IIIIILjava/lang/String;)V	id,x,y,width,height,msg
-aa	<init>	(IIILhr;Ljava/lang/String;)V	id,x,y,item,msg
-ab	<init>	(II)V	id,tex
-ab	a	(ILjava/util/Random;)I	data,random
-ab	a	(Ljava/util/Random;)I	random
-ab	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-ag	<init>	(II)V	id,tex
-ag	a	(I)I	face
-ag	a	(Lfb;IIII)V	level,x,y,z,type
-ag	a	(Ljava/util/Random;)I	random
-ag	c	(Lfb;III)V	level,x,y,z
-ag	b	(Lfb;IIII)V	level,x,y,z,data
-al	<init>	(Ljava/util/Random;)V	random
-al	a	(DDD)D	x,y,z
-al	b	(DDD)D	t,a,b
-al	a	(IDD)D	hash,x,z
-al	a	(IDDD)D	hash,x,y,z
-al	a	(DD)D	x,y
-al	a	([DDDDIIIDDDD)V	buffer,x,y,z,xSize,ySize,zSize,xs,ys,zs,pow
-ao	<init>	(II)V	tile,type
-ao	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-aq	<init>	(Lfb;)V	level
-aq	b	(Lnq;)V	entityTag
-aq	a	(Lnq;)V	tag
-at	<init>	(ILbs;)V	id,tier
-at	a	(Lun;)Z	tile
-av	<init>	(I)V	tex_
-av	a	(Ljf;)V	tex
-bd	<init>	(I)V	tile
-bd	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-be	a	(Lfb;II)Lli;	level,x,z
-be	a	(Lfb;Lli;)V	level,levelChunk
-be	b	(Lfb;Lli;)V	level,levelChunk
-bf	<init>	(Lfb;)V	level
-bf	a	(III)F	x,y,z
-bh	<init>	(I)V	id
-bh	b	(I)I	auxValue
-bh	a	(Liw;)Ljava/lang/String;	instance
-bj	<init>	(II)V	id,tex
-bj	b	(Lxf;III)I	level,x,y,z
-bj	b	(Lfb;III)V	level,x,y,z
-bj	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-bj	h	(Lfb;III)V	level,x,y,z
-bj	a	(Ljava/util/Random;)I	random
-bj	a	(ILjava/util/Random;)I	data,random
-bj	b	(I)I	data
-bj	a	(II)I	face,data
-bj	a	(Z)V	fancyGraphics
-bk	a	(II)V	id,value
-bp	<init>	(III)V	x,y,z
-bp	<init>	(Lbp;)V	position
-bp	a	(Lbp;)I	pos
-bq	<init>	(IIZ)V	id,tex,lit
-bq	b	(Lfb;IIILgq;)V	level,x,y,z,player
-bq	b	(Lfb;IIILsi;)V	level,x,y,z,entity
-bq	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-bq	h	(Lfb;III)V	level,x,y,z
-bq	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-bq	a	(ILjava/util/Random;)I	data,random
-bq	a	(Ljava/util/Random;)I	random
-bq	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-bq	i	(Lfb;III)V	level,x,y,z
-br	<init>	(DDD)V	x,y,z
-br	e	(DDD)Lbr;	x,y,z
-br	b	(Lbr;)Lbr;	p
-br	c	(DDD)Lbr;	x,y,z
-br	c	(Lbr;)D	p
-br	d	(Lbr;)D	p
-br	d	(DDD)D	x2,y2,z2
-br	a	(F)V	degs
-br	b	(F)V	degs
-bu	a	(Lsi;DDDFF)V	entity,x,y,z,rot,a
-bu	a	(Ljava/lang/String;)V	resourceName
-bu	a	(Leo;DDD)V	bb,xo,yo,zo
-bu	a	(Leo;)V	bb
-bu	a	(Ltc;)V	entityRenderDispatcher
-bv	<init>	(Lfb;)V	level
-bv	b	(Lnq;)V	tag
-bv	a	(Lnq;)V	tag
-bv	a	(Lgq;)Z	player
-bw	<init>	(Lfb;)V	level
-bw	<init>	(Lfb;Llo;)V	level,mob
-bw	<init>	(Lfb;DDD)V	level,x,y,z
-bx	<init>	(II)V	id,nutrition
-cf	a	(Lka;)V	button
-cf	a	(IIF)V	xm,ym,a
-ci	<init>	(I)V	id_
-ci	a	(Liw;)Ljava/lang/String;	instance
-cj	a	(II)Z	x,y
-cj	b	(II)Lli;	x,z
-cj	c	(II)Lli;	x,z
-cj	a	(Lcj;II)V	parent,x,z
-cl	<init>	(Lfb;)V	level
-cl	a	(Lsi;F)V	target,d
-cm	a	(Lka;)V	button
-cm	a	(IIF)V	xm,ym,a
-co	a	(Lfb;II)Lvx;	level,xo,zo
-co	a	(Lfb;ZZ)I	level,spawnEnemies,spawnFriendlies
-co	a	(Llg;Lfb;III)Z	category,level,x,y,z
-co	a	(Llo;Lfb;FFF)V	mob,level,xx,yy,zz
-cp	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za
-cr	<init>	(Ljava/lang/String;FF)V	name,volume,pitch
-cs	a	(FF)F	deltaValue,accelerationAmount
-ct	<init>	(Lxf;)V	level
-ct	a	(Lun;IIII)V	tile,x,y,z,fixedTexture
-ct	a	(Lun;III)Z	tt,x,y,z
-ct	o	(Lun;III)Z	tt,x,y,z
-ct	b	(Lun;III)Z	tt,x,y,z
-ct	f	(Lun;III)Z	tt,x,y,z
-ct	g	(Lun;III)Z	tt,x,y,z
-ct	h	(Lun;III)Z	tt,x,y,z
-ct	a	(Lun;DDDDD)V	tt,x,y,z,xxa,zza
-ct	a	(Lun;IDDD)V	tt,data,x,y,z
-ct	b	(Lun;IDDD)V	tt,data,x,y,z
-ct	i	(Lun;III)Z	tt,x,y,z
-ct	a	(IIILlj;)F	x,y,z,m
-ct	j	(Lun;III)Z	tt,x,y,z
-ct	a	(Lun;IIIFFF)Z	tt,pX,pY,pZ,pBaseRed,pBaseGreen,pBaseBlue
-ct	b	(Lun;IIIFFF)Z	tt,x,y,z,r,g,b
-ct	k	(Lun;III)Z	tt,x,y,z
-ct	c	(Lun;IIIFFF)Z	tt,x,y,z,r,g,b
-ct	n	(Lun;III)Z	tt,x,y,z
-ct	a	(Lun;DDDI)V	tt,x,y,z,tex
-ct	b	(Lun;DDDI)V	tt,x,y,z,tex
-ct	c	(Lun;DDDI)V	tt,x,y,z,tex
-ct	d	(Lun;DDDI)V	tt,x,y,z,tex
-ct	e	(Lun;DDDI)V	tt,x,y,z,tex
-ct	f	(Lun;DDDI)V	tt,x,y,z,tex
-ct	a	(Lun;I)V	tile,data
-ct	a	(I)Z	renderShape
-cy	a	(IIF)V	xm,ym,a
-cy	a	(III)V	x,y,buttonNum
-cy	b	(III)V	x,y,buttonNum
-cy	a	(Lka;)V	button
-cy	a	(Lnet/minecraft/client/Minecraft;II)V	minecraft,width,height
-cy	a	(I)V	vo
-cy	b	(I)V	vo
-cy	a	(ZI)V	result,id
-d	<init>	(III)V	x,y,z
-d	a	(III)I	x,y,z
-d	a	(Ld;)F	to
-da	b	(DDD)V	xa,ya,za
-da	a	(IZ)V	eventKey,eventKeyState
-da	b	(Lnq;)V	entityTag
-da	a	(Lnq;)V	entityTag
-da	a	(Lsf;)V	e
-da	b	(Lsi;I)V	e,orgCount
-da	a	(Ljava/lang/String;)V	message
-da	b_	(I)V	newHealth
-da	b	(Ljava/lang/String;)V	messageId
-da	a	(Lvj;I)V	stat,count
-da	d	(III)Z	x,y,z
-de	<init>	(I)V	icon
-de	a	(Lsi;DDDFF)V	e,x,y,z,rot,a
-dh	<init>	(I)V	tile_
-dh	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-di	a	(III)V	x,y,z
-di	a	(Lsi;)F	player
-di	a	(I)I	layer
-di	a	(Lyd;)V	culler
-dj	<init>	(Lfb;)V	level
-dj	b	(Lnq;)V	tag
-dj	a	(Lnq;)V	tag
-dj	c_	(I)V	color
-dj	a	(Z)V	value
-dj	a	(Ljava/util/Random;)I	random
-dk	<init>	(I)V	id
-dk	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player
-dl	<init>	(Lfb;Ljf;)V	level,textures
-dl	a	(Lxm;)V	p
-dl	a	(Lsi;F)V	player,a
-dl	b	(Lsi;F)V	player,a
-dl	a	(Lfb;)V	level
-dl	a	(IIII)V	x,y,z,face
-dm	a	(Ljava/lang/String;)Ljava/lang/String;	id
-dn	<init>	(II)V	id,tex
-dn	d	(Lfb;III)Leo;	level,x,y,z
-dn	f	(Lfb;III)Leo;	level,x,y,z
-dn	a	(Lfb;IIII)V	level,x,y,z,type
-dn	a	(Ljava/util/Random;)I	random
-do	a	(Liw;Lun;)F	itemInstance,tile
-do	a	(Lsi;)I	entity
-dp	a	(DDDDDD)Z	x1,y1,z1,x2,y2,z2
-e	<init>	(I)V	id
-e	a	(Lxf;IIII)I	level,x,y,z,face
-e	a	(I)I	face
-e	h	(Lfb;III)Z	level,x,y,z
-e	b	(Lfb;III)V	level,x,y,z
-e	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-ec	a	(II)I	face,data
-ec	b	(I)I	data
-ec	c	(I)I	auxValue
-ec	d	(I)I	data
-ef	<init>	(F)V	g
-eg	<init>	(Lnq;)V	tag
-eg	<init>	(Leg;)V	rhs
-eg	a	(Lnq;Lnq;)V	tag,playerTag
-eg	a	(I)V	xSpawn
-eg	b	(I)V	ySpawn
-eg	c	(I)V	zSpawn
-eg	a	(Lnq;)V	playerTag
-eg	a	(III)V	xSpawn,ySpawn,zSpawn
-eg	d	(I)V	version
-eh	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-ek	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-el	<init>	(I)V	id
-el	b	(I)I	auxValue
-el	a	(Liw;)Ljava/lang/String;	instance
-em	<init>	(II)V	id,tex
-em	a	(ILjava/util/Random;)I	data,random
-eo	<init>	(DDDDDD)V	x0,y0,z0,x1,y1,z1
-eo	c	(DDDDDD)Leo;	x0,y0,z0,x1,y1,z1
-eo	a	(DDD)Leo;	xa,ya,za
-eo	b	(DDD)Leo;	xa,ya,za
-eo	c	(DDD)Leo;	xa,ya,za
-eo	a	(Leo;D)D	c,xa
-eo	b	(Leo;D)D	c,ya
-eo	c	(Leo;D)D	c,za
-eo	a	(Leo;)Z	c
-eo	d	(DDD)Leo;	xa,ya,za
-eo	a	(Lbr;)Z	p
-eo	e	(DDD)Leo;	xa,ya,za
-eo	a	(Lbr;Lbr;)Lux;	a,b
-eo	b	(Lbr;)Z	v
-eo	c	(Lbr;)Z	v
-eo	d	(Lbr;)Z	v
-eo	b	(Leo;)V	b
-eu	<init>	(Lfb;IIIIII)V	level,x1,y1,z1,x2,y2,z2
-eu	a	(III)I	x,y,z
-eu	c	(III)F	x,y,z
-eu	d	(III)I	x,y,z
-eu	a	(IIIZ)I	x,y,z,propagate
-eu	e	(III)I	x,y,z
-eu	f	(III)Llj;	x,y,z
-eu	g	(III)Z	x,y,z
-ew	a	(I)Liw;	itemId
-ez	a	(Ljava/util/Random;)I	random
-ez	a	(ILjava/util/Random;)I	data,random
-fb	a	(II)I	x,z
-fb	a	(III)I	x,y,z
-fb	d	(III)Z	x,y,z
-fb	i	(III)Z	x,y,z
-fb	b	(IIII)Z	x,y,z,r
-fb	a	(IIIIII)Z	x0,y0,z0,x1,y1,z1
-fb	f	(II)Z	x,z
-fb	b	(II)Lli;	x,z
-fb	c	(II)Lli;	x,z
-fb	a	(IIIII)Z	x,y,z,tile,data
-fb	c	(IIII)Z	x,y,z,tile
-fb	f	(III)Llj;	x,y,z
-fb	e	(III)I	x,y,z
-fb	d	(IIII)V	x,y,z,data
-fb	e	(IIII)Z	x,y,z,data
-fb	f	(IIII)Z	x,y,z,tile
-fb	b	(IIIII)Z	x,y,z,tile,data
-fb	j	(III)V	x,y,z
-fb	g	(IIII)V	x,y,z,tile
-fb	h	(IIII)V	x,z,y0,y1
-fb	k	(III)V	x,y,z
-fb	b	(IIIIII)V	x0,y0,z0,x1,y1,z1
-fb	i	(IIII)V	x,y,z,tile
-fb	l	(IIII)V	x,y,z,type
-fb	l	(III)Z	x,y,z
-fb	n	(III)I	x,y,z
-fb	a	(IIIZ)I	x,y,z,propagate
-fb	o	(III)Z	x,y,z
-fb	d	(II)I	x,z
-fb	a	(Ldz;IIII)V	layer,x,y,z,expected
-fb	a	(Ldz;III)I	layer,x,y,z
-fb	b	(Ldz;IIII)V	layer,x,y,z,brightness
-fb	c	(III)F	x,y,z
-fb	a	(Lbr;Lbr;ZZ)Lux;	a,b,liquid,solidOnly
-fb	a	(Lsi;Ljava/lang/String;FF)V	entity,name,volume,pitch
-fb	a	(DDDLjava/lang/String;FF)V	x,y,z,name,volume,pitch
-fb	b	(Lsi;)Z	e
-fb	c	(Lsi;)V	e
-fb	d	(Lsi;)V	e
-fb	e	(Lsi;)V	e
-fb	a	(Lpi;)V	listener
-fb	b	(Lpi;)V	listener
-fb	a	(Lsi;Leo;)Ljava/util/List;	source,box
-fb	a	(F)I	a
-fb	a	(Lsi;F)Lbr;	source,a
-fb	b	(F)F	a
-fb	c	(F)Lbr;	a
-fb	d	(F)Lbr;	a
-fb	e	(II)I	x,z
-fb	e	(F)F	a
-fb	c	(IIIII)V	x,y,z,tileId,tickDelay
-fb	f	(Lsi;)V	e
-fb	a	(Lsi;Z)V	e,actual
-fb	a	(Leo;)Z	aabb
-fb	b	(Leo;)Z	box
-fb	c	(Leo;)Z	box
-fb	a	(Leo;Llj;Lsi;)Z	box,material,e
-fb	a	(Leo;Llj;)Z	box,material
-fb	b	(Leo;Llj;)Z	box,material
-fb	a	(Lsi;DDDF)Lqs;	source,x,y,z,r
-fb	a	(Lsi;DDDFZ)Lqs;	source,x,y,z,r,fire
-fb	a	(Lbr;Leo;)F	center,bb
-fb	b	(III)Los;	x,y,z
-fb	a	(IIILos;)V	x,y,z,tileEntity
-fb	p	(III)V	x,y,z
-fb	g	(III)Z	x,y,z
-fb	a	(Ldz;IIIIII)V	layer,x0,y0,z0,x1,y1,z1
-fb	a	(Ldz;IIIIIIZ)V	layer,x0,y0,z0,x1,y1,z1,join
-fb	a	(ZZ)V	spawnEnemies,spawnFriendlies
-fb	a	(Z)Z	force
-fb	q	(III)V	xt,yt,zt
-fb	b	(Lsi;Leo;)Ljava/util/List;	except,bb
-fb	b	(IIILos;)V	x,y,z,te
-fb	j	(IIII)Z	x,y,z,dir
-fb	r	(III)Z	x,y,z
-fb	k	(IIII)Z	x,y,z,dir
-fb	s	(III)Z	x,y,z
-fb	a	(Lsi;D)Lgq;	source,maxDist
-fb	a	(DDDD)Lgq;	x,y,z,maxDist
-fb	a	(J)V	time
-fb	a	(Lbp;)V	spawnPos
-fb	a	(Lgq;III)Z	player,xt,yt,zt
-fb	a	(Lsi;B)V	e,eventId
-fb	d	(IIIII)V	x,y,z,b0,b1
-fb	a	(Lgq;IIIII)V	source,type,x,y,z,data
-fe	<init>	(Lfb;DDD)V	level,x,y,z
-fe	a	(F)F	a
-fe	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-ff	<init>	(FF)V	g,yOffset
-ff	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-fg	<init>	(I)V	id
-fg	a	(I)I	face
-fg	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-fi	<init>	(IILlj;Z)V	id,tex,material,allowSame
-fi	a	(Ljava/util/Random;)I	random
-fj	<init>	(II)V	tile,count
-fj	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-fp	<init>	(Lfb;)V	level
-fp	a	(Lsi;F)V	target,d
-fu	<init>	(Lxf;)V	level
-fu	b	(Lsi;Ld;Ld;Ld;F)I	entity,pos,size,target,maxDist
-fu	a	(Lsi;IIILd;I)Ld;	entity,x,y,z,size,jumpSize
-fu	a	(III)Ld;	x,y,z
-fu	a	(Lsi;IIILd;)I	entity,x,y,z,size
-fv	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-fz	<init>	(Lfb;)V	level
-fz	b	(Lsi;F)V	target,d
-fz	a	(Lsi;F)V	target,d
-fz	a_	(F)F	a
-fz	e	(I)V	dir
-g	a	(Ljava/util/Random;)Lpc;	random
-ga	a	(IIF)V	xm,ym,a
-gf	a	(IIF)V	xm,ym,a
-gf	a	(Lka;)V	button
-gh	<init>	(Lsi;)V	e
-gh	<init>	(IDDD)V	id,xd,yd,zd
-gi	<init>	(II)V	type,tex
-gi	e	(Lfb;III)V	level,x,y,z
-gi	a	(Lfb;IIII)V	level,x,y,z,type
-gi	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-gi	h	(Lfb;III)V	level,x,y,z
-gi	c_	(Lfb;III)Z	level,x,y,z
-gk	<init>	(I)V	id
-gk	c	(I)Lgk;	icon
-gk	d	(I)Lgk;	max
-gk	a	(II)Lgk;	column,row
-gk	a	(Liw;Lun;)F	itemInstance,tile
-gk	a	(Liw;Lfb;Lgq;)Liw;	itemInstance,level,player
-gk	b	(I)I	auxValue
-gk	a	(Z)Lgk;	isStackedByData
-gk	e	(I)Lgk;	maxDamage
-gk	a	(Lsi;)I	entity
-gk	a	(Lun;)Z	tile
-gk	a	(Liw;Llo;)V	itemInstance,mob
-gk	a	(Ljava/lang/String;)Lgk;	id
-gk	a	(Liw;)Ljava/lang/String;	instance
-gk	a	(Lgk;)Lgk;	craftingRemainingItem
-gm	<init>	(I)V	id
-gm	b	(I)I	auxValue
-gp	<init>	(Ljava/lang/String;Ljava/lang/String;)V	name,sessionId
-gq	j	(Lsi;)V	entity
-gq	b	(Lsi;)V	source
-gq	c	(Lsi;I)V	victim,score
-gq	a	(Liw;)V	item
-gq	a	(Liw;Z)V	item,randomly
-gq	a	(Lhj;)V	thrownItem
-gq	a	(Lun;)F	tile
-gq	b	(Lun;)Z	tile
-gq	a	(Lnq;)V	entityTag
-gq	b	(Lnq;)V	entityTag
-gq	b	(Lsi;I)V	e,orgCount
-gq	a	(Lsi;I)Z	source,dmg
-gq	a	(Lsf;)V	e
-gq	c	(Lsi;)V	entity
-gq	d	(Lsi;)V	entity
-gq	b	(III)Lcu;	x,y,z
-gq	e	(I)V	bedDirection
-gq	a	(ZZZ)V	forcefulWakeUp,updateLevelList,saveRespawnPoint
-gq	b	(Ljava/lang/String;)V	messageId
-gq	a	(Lbp;)V	respawnPosition
-gq	a_	(FF)V	xa,ya
-gt	<init>	(Lkk;F)V	model,shadow
-gt	a	(Lkk;)V	armor
-gt	d	(Llo;F)F	mob,a
-gt	c	(Llo;F)F	mob,a
-gt	b	(Llo;F)V	mob,a
-gt	a	(Llo;IF)Z	mob,layer,a
-gt	a	(Llo;)F	mob
-gt	a	(Llo;FF)I	mob,br,a
-gt	a	(Llo;F)V	mob,a
-gt	a	(Llo;DDD)V	mob,x,y,z
-gt	a	(Llo;Ljava/lang/String;DDDI)V	mob,name,x,y,z,maxDist
-gw	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za
-gx	<init>	(Lfb;)V	level
-gx	a	(Lsi;I)Z	sourceEntity,dmg
-gx	a	(Lsi;F)V	target,distance
-gx	a	(III)F	x,y,z
-gz	<init>	(II)V	id,tex
-gz	a	(I)I	face
-gz	a	(Ljava/util/Random;)I	random
-hc	<init>	(II)V	id,tex
-hc	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-hc	a	(II)I	face,data
-hc	c	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-hc	b	(I)I	data
-hi	a	(Lmm;)Liw;	craftSlots
-hj	<init>	(Lfb;DDDLiw;)V	level,x,y,z,item
-hj	<init>	(Lfb;)V	level
-hj	a	(I)V	dmg
-hj	a	(Lsi;I)Z	source,damage
-hj	b	(Lnq;)V	entityTag
-hj	a	(Lnq;)V	tag
-hj	b	(Lgq;)V	player
-hs	<init>	(ILlj;)V	id,material
-if	<init>	(Lfb;)V	level
-if	a	(Lsi;F)V	target,d
-if	b	(Lsi;F)V	target,d
-if	a	(III)F	x,y,z
-ig	a	(Ljava/lang/String;)Lig;	name
-ig	b	(B)Ljava/lang/String;	type
-ii	<init>	(F)V	g
-ii	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-ij	<init>	(Lfb;DDDFFFF)V	level,x,y,z,rCol,gCol,bCol,scale
-ij	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-im	<init>	(Lkk;F)V	model,shadow
-io	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-iu	<init>	(Lgq;)V	player_
-iu	a	(Liw;)Z	item
-iu	a	(Lun;)F	tile
-iu	a	(Lsi;)I	entity
-iu	b	(Lun;)Z	tile
-iu	a_	(Lgq;)Z	player
-iw	<init>	(Lun;)V	tile
-iw	<init>	(Lun;I)V	tile,count
-iw	<init>	(Lun;II)V	tile,count,auxValue
-iw	<init>	(Lgk;)V	item
-iw	<init>	(Lgk;I)V	item,count
-iw	<init>	(Lgk;II)V	item,count,auxValue
-iw	<init>	(III)V	id,count,damage
-iw	a	(I)Liw;	count
-iw	a	(Lun;)F	tile
-iw	a	(Lfb;Lgq;)Liw;	level,player
-iw	a	(Lnq;)Lnq;	compoundTag
-iw	b	(Lnq;)V	compoundTag
-iw	a	(Lsi;)I	entity
-iw	b	(Lun;)Z	tile
-iw	a	(Lgq;)V	player
-iw	a	(Llo;)V	mob
-iw	a	(Liw;Liw;)Z	a,b
-iw	c	(Liw;)Z	b
-iw	a	(Liw;)Z	b
-j	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-jb	a	(Los;DDDF)V	entity,x,y,z,a
-jb	a	(Ljava/lang/String;)V	resourceName
-jb	a	(Llh;)V	tileEntityRenderDispatcher
-jf	a	(Lav;)V	dynamicTexture
-jf	a	(II)I	c0,c1
-jf	b	(II)I	c0,c1
-jj	<init>	(Llo;)V	mob
-jl	<init>	(Lsi;)V	player
-jm	<init>	(IILlj;Z)V	id,tex,material,allowSame
-jm	b	(Lxf;IIII)Z	level,x,y,z,face
-jn	<init>	(II)V	id,tex
-jn	d	(Lfb;III)Leo;	level,x,y,z
-jn	a	(Lfb;III)Z	level,x,y,z
-jn	a	(Lfb;IIII)V	level,x,y,z,type
-jn	h	(Lfb;III)Z	level,x,y,z
-jn	a	(Lfb;Lgq;IIII)V	level,player,x,y,z,data
-jn	a	(ILjava/util/Random;)I	data,random
-jn	a	(Ljava/util/Random;)I	random
-jn	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-jn	b	(Lxf;IIII)Z	level,x,y,z,face
-jo	d_	(I)Liw;	slot
-jo	a	(Lnq;)V	base
-jo	b	(Lnq;)V	base
-jo	a_	(Lgq;)Z	player
-jq	<init>	(Lfb;)V	level
-jq	b	(Lnq;)V	tag
-jq	a	(Lnq;)V	tag
-js	<init>	(II)V	id,tex
-js	a	(Lfb;III)Z	level,x,y,z
-js	d	(Lfb;III)Leo;	level,x,y,z
-jz	a	(Ljava/util/Random;)Lpc;	random
-jz	a	(Ljava/lang/String;)Ljz;	name
-jz	a	(I)Ljz;	leafColor
-jz	b	(I)Ljz;	color
-jz	a	(DD)Ljz;	temperature,downfall
-jz	a	(FF)Ljz;	temperature,downfall
-jz	a	(F)I	temp
-jz	a	(Llg;)Ljava/util/List;	category
-k	<init>	(II)V	id,tex
-k	a	(I)I	face
-ka	<init>	(IIILjava/lang/String;)V	id,x,y,msg
-ka	<init>	(IIIIILjava/lang/String;)V	id,x,y,w,h,msg
-ka	a	(Z)I	hovered
-ka	a	(Lnet/minecraft/client/Minecraft;II)V	minecraft,xm,ym
-ka	b	(Lnet/minecraft/client/Minecraft;II)V	minecraft,xm,ym
-ka	a	(II)V	mx,my
-ka	c	(Lnet/minecraft/client/Minecraft;II)Z	minecraft,mx,my
-ki	<init>	(I)V	id
-ki	a	(Liw;)Ljava/lang/String;	itemInstance
-ki	a	(Liw;Llo;)V	itemInstance,mob
-kk	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-kk	a	(Llo;FFF)V	mob,time,r,a
-kr	a	(I)Ljava/lang/String;	i
-kr	b	(I)Ljava/lang/String;	i
-kr	a	(II)V	i,key
-kr	a	(Lhr;F)V	item,value
-kr	a	(Lhr;I)V	option,dir
-kr	a	(Lhr;)F	item
-kr	b	(Lhr;)Z	item
-kr	c	(Lhr;)Ljava/lang/String;	item
-kt	e	(II)Z	x,z
-kt	a	(II)Z	x,z
-kt	c	(II)Lli;	x,z
-kt	b	(II)Lli;	x,z
-kt	f	(II)Lli;	x,z
-kt	a	(Lli;)V	levelChunk
-kt	b	(Lli;)V	levelChunk
-kt	a	(Lcj;II)V	parent,x,z
-kw	<init>	(ILbs;)V	id,tier
-la	<init>	(ILlj;)V	id,material
-la	f	(Lfb;III)Leo;	level,x,y,z
-la	d	(Lfb;III)Leo;	level,x,y,z
-la	a	(Lxf;III)V	level,x,y,z
-la	c	(I)V	compositeData
-la	b	(Lfb;IIILgq;)V	level,x,y,z,player
-la	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-la	a	(Lfb;IIIZ)V	level,x,y,z,shouldOpen
-la	a	(Lfb;IIII)V	level,x,y,z,type
-la	a	(ILjava/util/Random;)I	data,random
-la	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b
-lb	a	(Ld;)Ld;	node
-lb	a	(Ld;F)V	node,newCost
-lb	a	(I)V	idx
-lb	b	(I)V	idx
-lc	<init>	(Lnet/minecraft/client/Minecraft;IIIII)V	minecraft,width,height,y0,y1,itemHeight
-lc	a	(Z)V	renderSelection
-lc	a	(ZI)V	renderHeader,headerHeight
-lc	a	(IZ)V	item,doubleClick
-lc	a_	(I)Z	item
-lc	a	(IIIILns;)V	i,x,y,h,t
-lc	a	(IILns;)V	x,y,t
-lc	a	(II)V	headerMouseX,headerMouseY
-lc	b	(II)V	mouseX,mouseY
-lc	c	(II)I	x,y
-lc	a	(IIF)V	xm,ym,a
-le	<init>	(Lfb;II)V	level,x,z
-le	<init>	(Lfb;[BII)V	level,blocks,x,z
-le	a	(II)Z	x,z
-le	b	(II)I	x,z
-le	a	(III)I	x,y,z
-le	a	(IIIII)Z	x,y,z,tile,data
-le	a	(IIII)Z	x,y,z,tile
-le	b	(III)I	x,y,z
-le	b	(IIII)V	x,y,z,val
-le	a	(Ldz;III)I	layer,x,y,z
-le	a	(Ldz;IIII)V	layer,x,y,z,brightness
-le	c	(IIII)I	x,y,z,skyDampen
-le	a	(Lsi;)V	e
-le	b	(Lsi;)V	e
-le	a	(Lsi;I)V	e,yc
-le	c	(III)Z	x,y,z
-le	a	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p
-le	a	(J)Ljava/util/Random;	l
-lh	b	(Los;)Ljb;	entity
-lh	a	(Lfb;Ljf;Lse;Llo;F)V	level,textures,font,player,a
-lh	a	(Los;F)V	e,a
-lh	a	(Los;DDDF)V	entity,x,y,z,a
-li	<init>	(Lfb;II)V	level,x,z
-li	<init>	(Lfb;[BII)V	level,blocks,x,z
-li	a	(II)Z	x,z
-li	b	(II)I	x,z
-li	c	(II)V	x,z
-li	f	(III)V	x,z,source
-li	g	(III)V	x,yStart,z
-li	a	(III)I	x,y,z
-li	a	(IIIII)Z	x,y,z,tile_,data_
-li	a	(IIII)Z	x,y,z,tile_
-li	b	(III)I	x,y,z
-li	b	(IIII)V	x,y,z,val
-li	a	(Ldz;III)I	layer,x,y,z
-li	a	(Ldz;IIII)V	layer,x,y,z,brightness
-li	c	(IIII)I	x,y,z,skyDampen
-li	a	(Lsi;)V	e
-li	b	(Lsi;)V	e
-li	a	(Lsi;I)V	e,yc
-li	c	(III)Z	x,y,z
-li	d	(III)Los;	x,y,z
-li	a	(Los;)V	te
-li	a	(IIILos;)V	x,y,z,tileEntity
-li	e	(III)V	x,y,z
-li	a	(Z)Z	force
-li	a	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p
-li	a	(J)Ljava/util/Random;	l
-ll	<init>	(I)V	id
-ln	<init>	(Lkr;)V	options
-ln	a	(IZ)V	key,state
-ln	a	(Lgq;)V	player
-lo	<init>	(Lfb;)V	level
-lo	e	(Lsi;)Z	target
-lo	a	(DDDFFI)V	x,y,z,yRot,xRot,steps
-lo	b	(FF)V	w,h
-lo	c	(I)V	heal
-lo	a	(Lsi;I)Z	source,dmg
-lo	b	(I)V	dmg
-lo	a	(Lsi;IDD)V	source,dmg,xd,zd
-lo	b	(Lsi;)V	source
-lo	b	(F)V	distance
-lo	a_	(FF)V	xa,ya
-lo	b	(Lnq;)V	entityTag
-lo	a	(Lnq;)V	tag
-lo	a	(Lsi;FF)V	e,yMax,xMax
-lo	b	(FFF)F	a,b,max
-lo	d	(F)F	a
-lo	e	(F)Lbr;	a
-lo	f	(F)Lbr;	a
-lo	a	(DF)Lux;	range,a
-lo	a	(B)V	id
-lr	<init>	(ILun;)V	id,tile
-ls	d_	(I)Liw;	slot
-ls	a	(II)Liw;	slot,i
-ls	a	(ILiw;)V	slot,item
-ls	a_	(Lgq;)Z	player
-lu	<init>	(IILlj;)V	id,tex,material
-lu	a	(ILjava/util/Random;)I	data,random
-lw	a	(Z)V	dirty
-m	a	(Lfb;)V	level
-m	a	(Lbr;Lyd;F)V	cam,culler,a
-m	b	(III)V	xc,yc,zc
-m	a	(Llo;ID)I	player,layer,alpha
-m	a	(IIID)I	from,to,layer,alpha
-m	a	(ID)V	layer,alpha
-m	a	(F)V	alpha
-m	b	(F)V	alpha
-m	a	(Llo;Z)Z	player,force
-m	a	(Leo;)V	b
-m	a	(IIIIII)V	x0,y0,z0,x1,y1,z1
-m	a	(III)V	x,y,z
-m	b	(IIIIII)V	x0,y0,z0,x1,y1,z1
-m	a	(Lyd;F)V	culler,a
-m	a	(Ljava/lang/String;DDDFF)V	name,x,y,z,volume,pitch
-m	a	(Lsi;)V	entity
-m	a	(Lgq;IIIII)V	source,type,x,y,z,data
-ma	<init>	(Lkk;Lkk;F)V	model,armor,shadow
-mb	a	(IZ)V	item,doubleClick
-mb	a_	(I)Z	item
-mb	a	(IIIILns;)V	i,x,y,h,t
-me	<init>	(Lgq;)V	p
-mi	c	(IIIIII)V	x0,y0,z0,x1,y1,z1
-mi	c	(IIIII)V	x,y,z,tileId,tickDelay
-mi	a	(Z)Z	force
-mi	b	(Lsi;)Z	e
-mi	e	(Lsi;)V	e
-mi	c	(Lsi;)V	e
-mi	d	(Lsi;)V	e
-mi	a	(ILsi;)V	id,e
-mi	b	(I)Lsi;	id
-mi	c	(I)Lsi;	id
-mi	e	(IIII)Z	x,y,z,data
-mi	a	(IIIII)Z	x,y,z,tile,data
-mi	c	(IIII)Z	x,y,z,tile
-mi	f	(IIIII)Z	x,y,z,tile,data
-mj	<init>	(I)V	containerId
-mk	<init>	(I)V	id
-mk	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player
-mm	d_	(I)Liw;	slot
-mm	b	(II)Liw;	x,y
-mm	a	(II)Liw;	slot,count
-mm	a	(ILiw;)V	slot,item
-mm	a_	(Lgq;)Z	player
-mn	<init>	(I)V	id
-mn	b	(I)I	auxValue
-mo	<init>	(I)V	count
-mo	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-mp	<init>	(II)V	id,tex
-mp	a	(ILjava/util/Random;)I	data,random
-mp	a	(Ljava/util/Random;)I	random
-mp	b	(I)I	data
-mz	<init>	(Lhj;)V	itemEntity
-na	<init>	(II)V	type,tex
-na	a	(ILjava/util/Random;)I	data,random
-nc	a	(Lhi;)V	r
-ne	<init>	(II)V	id,tex
-ne	c	(I)Z	tile
-ne	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-ne	d_	(Lfb;III)V	level,x,y,z
-ne	i	(Lfb;III)F	level,x,y,z
-ne	a	(II)I	face,data
-ne	a	(Lfb;IIIIF)V	level,x,y,z,data,odds
-ne	a	(ILjava/util/Random;)I	data,random
-ne	a	(Ljava/util/Random;)I	random
-net/minecraft/client/Minecraft	a	(IZ)V	button,down
-net/minecraft/client/Minecraft	a	(I)V	button
-net/minecraft/client/Minecraft	d	(Ljava/lang/String;)V	message
-ng	<init>	(II)V	id,tex
-ng	a	(Ljava/util/Random;)I	random
-ng	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-nh	a	(Ljava/lang/String;Z)Lwk;	levelId,createPlayerDir
-nh	b	(Ljava/lang/String;)Leg;	levelId
-nh	c	(Ljava/lang/String;)V	levelId
-nh	a	(Ljava/lang/String;Ljava/lang/String;)V	levelId,newLevelName
-nh	a	(Ljava/lang/String;)Z	levelId
-nh	a	(Ljava/lang/String;Lxr;)Z	levelId,progress
-nj	<init>	(IF)V	legSize,g
-nj	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-nn	<init>	(IILlj;Z)V	id,tex,material,allowSame
-nn	b	(Lxf;IIII)Z	level,x,y,z,face
-nq	a	(Ljava/lang/String;Lig;)V	name,tag
-nq	a	(Ljava/lang/String;B)V	name,value
-nq	a	(Ljava/lang/String;S)V	name,value
-nq	a	(Ljava/lang/String;I)V	name,value
-nq	a	(Ljava/lang/String;J)V	name,value
-nq	a	(Ljava/lang/String;F)V	name,value
-nq	a	(Ljava/lang/String;D)V	name,value
-nq	a	(Ljava/lang/String;Ljava/lang/String;)V	name,value
-nq	a	(Ljava/lang/String;Lnq;)V	name,value
-nq	a	(Ljava/lang/String;Z)V	string,val
-nq	b	(Ljava/lang/String;)Z	name
-nq	c	(Ljava/lang/String;)B	name
-nq	d	(Ljava/lang/String;)S	name
-nq	e	(Ljava/lang/String;)I	name
-nq	f	(Ljava/lang/String;)J	name
-nq	g	(Ljava/lang/String;)F	name
-nq	h	(Ljava/lang/String;)D	name
-nq	i	(Ljava/lang/String;)Ljava/lang/String;	name
-nq	j	(Ljava/lang/String;)[B	name
-nq	k	(Ljava/lang/String;)Lnq;	name
-nq	l	(Ljava/lang/String;)Lsk;	name
-nq	m	(Ljava/lang/String;)Z	string
-ns	<init>	(I)V	size
-ns	a	(I)V	mode
-ns	a	(DD)V	u,v
-ns	a	(FFF)V	r,g,b
-ns	a	(FFFF)V	r,g,b,a
-ns	a	(III)V	r,g,b
-ns	a	(IIII)V	r,g,b,a
-ns	a	(DDDDD)V	x,y,z,u,v
-ns	a	(DDD)V	x,y,z
-ns	b	(I)V	c
-ns	a	(II)V	c,alpha
-ns	b	(FFF)V	x,y,z
-ns	b	(DDD)V	xo,yo,zo
-ns	c	(FFF)V	x,y,z
-nt	<init>	(ILlj;)V	id,material
-nt	a	(Lfb;IIII)V	level,x,y,z,type
-nt	j	(Lfb;III)V	level,x,y,z
-nt	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-nt	k	(Lfb;III)Z	level,x,y,z
-nx	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft
-nx	a	(Lfb;)V	level
-nx	a	(IIII)V	x,y,z,face
-nx	b	(IIII)Z	x,y,z,face
-nx	c	(IIII)V	x,y,z,face
-nx	a	(F)V	a
-nx	a	(Lgq;Lfb;Liw;)Z	player,level,item
-nx	a	(Lgq;)V	player
-nx	b	(Lgq;)V	player
-nx	b	(Lfb;)Lgq;	level
-nx	a	(Lgq;Lsi;)V	player,entity
-nx	b	(Lgq;Lsi;)V	player,entity
-nx	a	(ILgq;)V	containerId,player
-of	<init>	(ISZ)V	containerId,uid,accepted
-oi	<init>	(ILlj;)V	id,material
-oi	j	(Lfb;III)V	level,x,y,z
-oi	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-oi	g	(Lfb;IIII)V	level,x,y,z,neighbor
-oi	b	(Lfb;IIIII)I	level,x,y,z,pass,from
-oi	k	(Lfb;III)[Z	level,x,y,z
-oi	l	(Lfb;III)Z	level,x,y,z
-oi	f	(Lfb;IIII)I	level,x,y,z,current
-oi	m	(Lfb;III)Z	level,x,y,z
-oi	e	(Lfb;III)V	level,x,y,z
-om	<init>	(ILlj;)V	id,material
-om	f	(Lfb;III)Leo;	level,x,y,z
-om	d	(Lfb;III)Leo;	level,x,y,z
-om	a	(Lxf;III)V	level,x,y,z
-om	c	(I)V	data
-om	b	(Lfb;IIILgq;)V	level,x,y,z,player
-om	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-om	a	(Lfb;IIII)V	level,x,y,z,type
-om	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b
-om	d	(I)Z	data
-on	<init>	(II)V	id,tex
-on	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-on	d	(Lfb;III)Leo;	level,x,y,z
-on	f	(Lfb;III)Leo;	level,x,y,z
-on	a	(I)I	face
-on	a	(Lfb;III)Z	level,x,y,z
-on	a	(Lfb;IIII)V	level,x,y,z,type
-on	g	(Lfb;III)Z	level,x,y,z
-on	a	(Lfb;IIILsi;)V	level,x,y,z,entity
-oo	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft
-oo	b	(IIII)Z	x,y,z,face
-oo	a	(IIII)V	x,y,z,face
-oo	c	(IIII)V	x,y,z,face
-op	<init>	(II)V	id,tex
-os	a	(Lnq;)V	tag
-os	b	(Lnq;)V	tag
-os	c	(Lnq;)Los;	tag
-os	a	(DDD)D	xPlayer,yPlayer,zPlayer
-ov	a	(Lka;)V	button
-ov	a	(IIF)V	xm,ym,a
-ox	<init>	(Lfb;DDDLgk;)V	level,x,y,z,item
-ox	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-pc	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-pc	a	(DDD)V	v1,v2,v3
-pf	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft
-pi	a	(III)V	x,y,z
-pi	b	(IIIIII)V	x0,y0,z0,x1,y1,z1
-pi	a	(Ljava/lang/String;DDDFF)V	name,x,y,z,volume,pitch
-pi	a	(Lsi;)V	entity
-pi	b	(Lsi;)V	entity
-pi	a	(Ljava/lang/String;III)V	name,x,y,z
-pi	a	(IIILos;)V	x,y,z,te
-pi	a	(Lgq;IIIII)V	source,type,x,y,z,data
-ps	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-pt	<init>	(Lnet/minecraft/client/Minecraft;)V	mc_
-pt	a	(F)V	a
-pt	f	(F)V	a
-pt	g	(F)V	a
-pt	h	(F)V	a
-pt	a	(FI)V	a,eye
-pt	b	(FI)V	a,eye
-pt	b	(F)V	a
-pt	c	(F)V	a
-pt	i	(F)V	a
-pu	<init>	(F)V	ticksPerSecond
-px	<init>	(Ljava/lang/String;I)V	name_,key_
-pz	<init>	(ILbs;)V	id,tier
-pz	a	(Liw;Lun;)F	itemInstance,tile
-pz	a	(Lsi;)I	entity
-qi	a	(III)Lqi;	x,y,z
-qi	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-qo	<init>	(Lcy;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V	parent_,title1_,title2_,yesButton,noButton,id_
-qo	a	(Lka;)V	button
-qo	a	(IIF)V	xm,ym,a
-qp	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za
-qp	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-qp	a	(F)F	a
-qq	<init>	(Lfb;)V	level
-qq	<init>	(Lfb;IIII)V	level,xTile,yTile,zTile,dir
-qq	<init>	(Lfb;IIIILjava/lang/String;)V	level,x,y,z,dir,motiveName
-qq	b	(Lnq;)V	tag
-qq	a	(Lnq;)V	tag
-qr	<init>	(Lfb;)V	level
-qr	<init>	(Lfb;DDD)V	level,x,y,z
-qr	b	(Lnq;)V	entityTag
-qr	a	(Lnq;)V	tag
-qs	<init>	(Lfb;Lsi;DDDF)V	level,source,x,y,z,r
-qt	<init>	(IIII)V	x_,y_,z_,tileId_
-qu	<init>	(I)V	id
-qu	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player
-qv	<init>	(Lnet/minecraft/client/Minecraft;)V	mc
-qv	a	(Llo;Liw;)V	player,item
-qv	a	(F)V	a
-qv	b	(F)V	a
-qv	a	(FI)V	a,tex
-qv	c	(F)V	a
-qv	d	(F)V	a
-qw	a	(Ljava/util/Random;)Lpc;	random
-rd	<init>	(II)V	id,tex
-rd	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-rd	a	(Lfb;III)Z	level,x,y,z
-rd	a	(Lfb;IIII)V	level,x,y,z,type
-rd	h	(Lfb;III)V	level,x,y,z
-rd	g	(Lfb;III)Z	level,x,y,z
-rd	d	(Lfb;III)Leo;	level,x,y,z
-rd	a	(ILjava/util/Random;)I	data,random
-ri	<init>	(II)V	id,tex
-ri	a	(Lfb;IIILsi;)V	level,x,y,z,entity
-ri	d	(Lfb;III)Leo;	level,x,y,z
-rk	<init>	(ILlj;)V	id,material
-rk	b	(Lxf;III)I	level,x,y,z
-rk	c	(I)F	d
-rk	a	(I)I	face
-rk	h	(Lfb;III)I	level,x,y,z
-rk	c	(Lxf;III)I	level,x,y,z
-rk	a	(IZ)Z	data,liquid
-rk	b	(Lxf;IIII)Z	level,x,y,z,face
-rk	d	(Lfb;III)Leo;	level,x,y,z
-rk	a	(ILjava/util/Random;)I	data,random
-rk	a	(Ljava/util/Random;)I	random
-rk	e	(Lxf;III)Lbr;	level,x,y,z
-rk	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current
-rk	d	(Lxf;III)F	level,x,y,z
-rk	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-rk	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-rk	a	(Lxf;IIILlj;)D	level,x,y,z,m
-rk	e	(Lfb;III)V	level,x,y,z
-rk	a	(Lfb;IIII)V	level,x,y,z,type
-rk	j	(Lfb;III)V	level,x,y,z
-rk	i	(Lfb;III)V	level,x,y,z
-rl	a	(Lka;)V	button
-rl	a	(IIF)V	xm,ym,a
-rp	<init>	(II)V	id,tex
-rp	a	(II)I	face,data
-rp	b	(Lxf;III)I	level,x,y,z
-rp	a	(ILjava/util/Random;)I	data,random
-rr	<init>	(ILlj;)V	id,material
-rr	<init>	(IILlj;)V	id,tex,material
-rr	e	(Lfb;III)V	level,x,y,z
-rr	b	(Lfb;III)V	level,x,y,z
-rs	<init>	(I)V	id
-rs	a	(Liw;)Ljava/lang/String;	instance
-ru	<init>	(II)V	id,tex
-ru	a	(ILjava/util/Random;)I	data,random
-ru	a	(Ljava/util/Random;)I	random
-rx	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-se	<init>	(Lkr;Ljava/lang/String;Ljf;)V	options,name,textures
-se	a	(Ljava/lang/String;)I	str
-sf	d_	(I)Liw;	slot
-sf	a	(II)Liw;	slot,count
-sf	a	(ILiw;)V	slot,item
-sf	a	(Lnq;)V	base
-sf	b	(Lnq;)V	base
-sf	b	(I)I	max
-sf	c	(I)I	max
-sf	a	(Liw;)I	itemInstance
-sf	a_	(Lgq;)Z	player
-sg	<init>	(Lfb;)V	level
-sg	<init>	(Lfb;DDD)V	level,x,y,z
-sg	a	(DDDFF)V	xd,yd,zd,pow,uncertainty
-sg	a	(DDD)V	xd,yd,zd
-sg	b	(Lnq;)V	tag
-sg	a	(Lnq;)V	tag
-sg	b	(Lgq;)V	player
-si	<init>	(Lfb;)V	level
-si	b	(FF)V	w,h
-si	c	(FF)V	yRot,xRot
-si	d	(DDD)V	x,y,z
-si	d	(FF)V	xo,yo
-si	e	(DDD)Z	xa,ya,za
-si	b	(DDD)V	xa,ya,za
-si	a	(DZ)V	ya,onGround
-si	a	(I)V	dmg
-si	b	(F)V	fallDamage2
-si	a	(Llj;)Z	material
-si	a	(FFF)V	xa,za,speed
-si	a	(F)F	a
-si	a	(Lfb;)V	level
-si	c	(DDDFF)V	x,y,z,yRot,xRot
-si	f	(Lsi;)F	e
-si	f	(DDD)D	x2,y2,z2
-si	g	(DDD)D	x2,y2,z2
-si	g	(Lsi;)D	e
-si	b	(Lgq;)V	player
-si	h	(Lsi;)V	e
-si	h	(DDD)V	xa,ya,za
-si	a	(Lsi;I)Z	source,damage
-si	c	(Lsi;I)V	victim,score
-si	a	(Lbr;)Z	c
-si	a	(D)Z	distance
-si	c	(Lnq;)Z	entityTag
-si	d	(Lnq;)V	entityTag
-si	e	(Lnq;)V	entityTag
-si	a	(Lnq;)V	tag
-si	b	(Lnq;)V	tag
-si	b	(II)Lhj;	resource,count
-si	a	(IIF)Lhj;	resource,count,yOffs
-si	a	(Liw;F)Lhj;	itemInstance,yOffs
-si	a	(Lgq;)Z	player
-si	a	(DDDFFI)V	x,y,z,yRot,xRot,steps
-si	a	(DDD)V	xd,yd,zd
-si	a	(B)V	eventId
-si	c	(III)V	slot,item,auxValue
-sk	a	(I)Lig;	index
-sl	a	(II[BDDD)V	xOffs,zOffs,blocks,xRoom,yRoom,zRoom
-sl	a	(II[BDDDFFFIID)V	xOffs,zOffs,blocks,xCave,yCave,zCave,thickness,yRot,xRot,step,dist,yScale
-sm	a	(DDD)V	xOff,yOff,zOff
-sm	a	(DDDDDD)Z	x0,y0,z0,x1,y1,z1
-sm	a	(Leo;)Z	bb
-sn	<init>	(ILun;)V	id,base
-sn	a	(Lxf;III)V	level,x,y,z
-sn	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-sn	b	(Lfb;IIILgq;)V	level,x,y,z,player
-sn	b	(Lfb;IIII)V	level,x,y,z,data
-sn	d	(Lxf;III)F	level,x,y,z
-sn	a	(Lsi;)F	source
-sn	a	(Ljava/util/Random;)I	random
-sn	a	(II)I	face,data
-sn	a	(I)I	face
-sn	a	(Lxf;IIII)I	level,x,y,z,face
-sn	f	(Lfb;III)Leo;	level,x,y,z
-sn	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current
-sn	a	(IZ)Z	data,liquid
-sn	e	(Lfb;III)V	level,x,y,z
-sn	b	(Lfb;III)V	level,x,y,z
-sn	b	(Lfb;IIILsi;)V	level,x,y,z,entity
-sn	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-sn	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-sn	c	(Lfb;III)V	level,x,y,z
-sn	a	(Lfb;IIILlo;)V	level,x,y,z,by
-so	<init>	(Ldz;IIIIII)V	layer,x0,y0,z0,x1,y1,z1
-so	a	(Lfb;)V	level
-so	a	(IIIIII)Z	x0,y0,z0,x1,y1,z1
-st	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za
-sv	<init>	(ILbs;)V	id,tier
-sx	<init>	(IZ)V	id,lit
-sx	a	(ILjava/util/Random;)I	data,random
-sx	e	(Lfb;III)V	level,x,y,z
-sx	h	(Lfb;III)V	level,x,y,z
-sx	a	(Lxf;IIII)I	level,x,y,z,face
-sx	b	(Lfb;IIILjava/util/Random;)V	level,xt,yt,zt,random
-sx	a	(I)I	face
-sx	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-sx	a	(ZLfb;III)V	lit,level,x,y,z
-sx	a	(Lfb;IIILlo;)V	level,x,y,z,by
-sx	b	(Lfb;III)V	level,x,y,z
-sy	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale
-tc	a	(Lsi;)Lbu;	entity
-tc	a	(Lsi;F)V	entity,a
-tc	a	(Lsi;DDDFF)V	entity,x,y,z,rot,a
-tc	a	(Lfb;)V	level
-tc	a	(DDD)D	x,y,z
-tg	<init>	(II)V	id,tex
-tg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-tg	c	(I)Z	tile
-tg	g	(Lfb;III)Z	level,x,y,z
-tw	a	(IIIII)V	x0,y0,x1,y1,col
-tw	a	(IIIIII)V	x0,y0,x1,y1,col1,col2
-tw	a	(Lse;Ljava/lang/String;III)V	font,str,x,y,color
-tw	b	(Lse;Ljava/lang/String;III)V	font,str,x,y,color
-ty	a	(I)B	id
-ty	c	(I)Ljava/lang/String;	id
-u	<init>	(Lff;F)V	humanoidModel,shadow
-u	b	(Llo;F)V	mob,a
-ua	<init>	(Ljava/util/Random;I)V	random,levels
-ua	a	(DD)D	x,y
-ua	a	([DDDDIIIDDD)[D	buffer,x,y,z,xSize,ySize,zSize,xScale,yScale,zScale
-ua	a	([DIIIIDDD)[D	sr,x,z,xSize,zSize,xScale,zScale,pow
-ue	d	(Lfb;III)Leo;	level,x,y,z
-ue	f	(Lfb;III)Leo;	level,x,y,z
-ue	a	(Lxf;III)V	level,x,y,z
-ue	a	(ILjava/util/Random;)I	data,random
-ue	a	(Lfb;IIII)V	level,x,y,z,type
-uk	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft
-uk	a	(FZII)V	a,mouseFree,xMouse,yMouse
-uk	a	(FII)V	br,w,h
-uk	a	(IIIF)V	slot,x,y,a
-uk	a	(Ljava/lang/String;)V	string
-uk	b	(Ljava/lang/String;)V	string
-uk	c	(Ljava/lang/String;)V	messageId
-un	<init>	(ILlj;)V	id,material
-un	<init>	(IILlj;)V	id,tex,material
-un	a	(Lcr;)Lun;	soundType
-un	f	(I)Lun;	i
-un	a	(F)Lun;	f
-un	b	(F)Lun;	explosionResistance
-un	c	(F)Lun;	destroySpeed
-un	b	(Z)Lun;	tick
-un	a	(FFFFFF)V	x0,y0,z0,x1,y1,z1
-un	d	(Lxf;III)F	level,x,y,z
-un	b	(Lxf;IIII)Z	level,x,y,z,face
-un	a	(Lxf;IIII)I	level,x,y,z,face
-un	a	(II)I	face,data
-un	a	(I)I	face
-un	f	(Lfb;III)Leo;	level,x,y,z
-un	d	(Lfb;III)Leo;	level,x,y,z
-un	a	(IZ)Z	data,liquid
-un	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-un	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-un	b	(Lfb;IIII)V	level,x,y,z,data
-un	a	(Lfb;IIII)V	level,x,y,z,type
-un	e	(Lfb;III)V	level,x,y,z
-un	b	(Lfb;III)V	level,x,y,z
-un	a	(Ljava/util/Random;)I	random
-un	a	(ILjava/util/Random;)I	data,random
-un	a	(Lgq;)F	player
-un	b_	(Lfb;IIII)V	level,x,y,z,data
-un	a	(Lfb;IIIIF)V	level,x,y,z,data,odds
-un	b	(I)I	data
-un	a	(Lsi;)F	source
-un	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b
-un	a	(Lbr;)Z	v
-un	b	(Lbr;)Z	v
-un	c	(Lbr;)Z	v
-un	c	(Lfb;III)V	level,x,y,z
-un	a	(Lfb;III)Z	level,x,y,z
-un	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-un	b	(Lfb;IIILsi;)V	level,x,y,z,entity
-un	b	(Lfb;IIILgq;)V	level,x,y,z,player
-un	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current
-un	a	(Lxf;III)V	level,x,y,z
-un	b	(Lxf;III)I	level,x,y,z
-un	c	(Lxf;IIII)Z	level,x,y,z,dir
-un	a	(Lfb;IIILsi;)V	level,x,y,z,entity
-un	c	(Lfb;IIII)Z	level,x,y,z,dir
-un	a	(Lfb;Lgq;IIII)V	level,player,x,y,z,data
-un	g	(Lfb;III)Z	level,x,y,z
-un	a	(Lfb;IIILlo;)V	level,x,y,z,by
-un	a	(Ljava/lang/String;)Lun;	id
-un	a	(Lfb;IIIII)V	level,x,y,z,b0,b1
-ur	<init>	(Lfb;)V	level
-uu	<init>	(I)V	id
-uw	<init>	(I)V	id
-uw	a	(Lfb;IIILgq;)Z	level,x,y,z,player
-uw	a	(II)I	face,data
-uw	a	(Lxf;III)V	level,x,y,z
-uw	a	(Lfb;IIII)V	level,x,y,z,type
-uw	a	(ILjava/util/Random;)I	data,random
-uw	d	(I)Z	data
-uw	e	(I)Z	data
-uw	a	(Lfb;IIIZ)V	level,x,y,z,occupied
-ux	<init>	(IIIILbr;)V	x,y,z,f,pos
-ux	<init>	(Lsi;)V	entity
-uy	<init>	(I)V	id
-uy	a	(Ljava/util/Random;)I	random
-uy	a	(ILjava/util/Random;)I	data,random
-uy	b	(Lfb;III)V	level,x,y,z
-uy	a	(II)I	face,data
-uy	b	(I)I	data
-vd	<init>	(I)V	id
-vd	d	(Lfb;III)Leo;	level,x,y,z
-vd	a	(II)I	face,data
-vd	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-vd	h	(Lfb;III)Z	level,x,y,z
-vd	i	(Lfb;III)Z	level,x,y,z
-vd	a	(Lfb;IIII)V	level,x,y,z,type
-vd	a	(ILjava/util/Random;)I	data,random
-ve	<init>	(II)V	id,tex
-ve	d	(Lfb;III)Leo;	level,x,y,z
-ve	a	(Lfb;III)Z	level,x,y,z
-ve	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-ve	e	(Lfb;III)V	level,x,y,z
-ve	a	(Lfb;IIII)V	level,x,y,z,type
-ve	h	(Lfb;III)Z	level,x,y,z
-ve	a	(Lfb;IIILbr;Lbr;)Lux;	level,x,y,z,a,b
-ve	b	(Lfb;IIILjava/util/Random;)V	level,xt,yt,zt,random
-vl	<init>	(Lqq;)V	painting
-vn	<init>	(Lfb;)V	level
-vn	<init>	(Lfb;Llo;)V	level,mob
-vn	<init>	(Lfb;DDD)V	level,x,y,z
-vt	<init>	(II)V	id,tex
-vt	c	(I)Z	tile
-vt	a	(Lfb;IIII)V	level,x,y,z,type
-vt	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-vt	h	(Lfb;III)V	level,x,y,z
-vt	g	(Lfb;III)Z	level,x,y,z
-vt	d	(Lfb;III)Leo;	level,x,y,z
-vu	<init>	(ILbs;)V	id,tier
-vu	a	(Lun;)Z	tile
-vx	<init>	(III)V	x_,y_,z_
-vz	<init>	(Lfb;)V	level
-vz	a	(Lgq;)Z	player
-vz	a	(Z)V	value
-wa	<init>	(I)V	length
-wa	a	(III)I	x,y,z
-wa	a	(IIII)V	x,y,z,val
-wg	<init>	(I)V	id
-wg	a	(Lxf;IIII)I	level,x,y,z,face
-wg	b	(Lxf;III)I	level,x,y,z
-wg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-wg	a	(ILjava/util/Random;)I	data,random
-wh	<init>	(Lfb;)V	level
-wh	b	(F)V	distance
-wh	a_	(FF)V	xa,ya
-wj	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-wk	a	(Lwr;)Lbe;	dimension
-wk	a	(Leg;)V	levelData
-wn	<init>	(Lfb;)V	level
-wn	b	(F)V	distance
-wn	b	(Lnq;)V	tag
-wn	a	(Lnq;)V	tag
-wp	a	(Lwr;)Lbe;	dimension
-wr	a	(Lfb;)V	level
-wr	a	(II)Z	x,z
-wr	a	(JF)F	time,a
-wr	a	(FF)[F	td,a
-wr	b	(FF)Lbr;	td,a
-wr	a	(I)Lwr;	id
-ws	<init>	(Ljava/lang/String;)V	name
-xd	<init>	(Lfb;DDDDDDF)V	level,x,y,z,xa,ya,za,scale
-xd	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-xe	<init>	(I)V	tile
-xe	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-xf	a	(III)I	x,y,z
-xf	c	(III)F	x,y,z
-xf	e	(III)I	x,y,z
-xf	f	(III)Llj;	xx,i,zz
-xf	g	(III)Z	x,i,z
-xl	<init>	(Lfb;)V	level
-xl	a	(Lyo;)Ljz;	chunk
-xl	a	(II)Ljz;	x,z
-xl	a	(IIII)[Ljz;	x,z,w,h
-xm	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za
-xm	c	(F)Lxm;	power
-xm	d	(F)Lxm;	scale
-xm	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2
-xm	b	(Lnq;)V	entityTag
-xm	a	(Lnq;)V	tag
-xo	<init>	(Lkk;Lkk;F)V	model,armor,shadow
-xq	<init>	(Lfb;)V	level
-xq	b	(Lnq;)V	entityTag
-xq	a	(Lnq;)V	tag
-xq	a	(Lsi;I)Z	sourceEntity,dmg
-xq	d	(Lsi;)V	target
-xs	<init>	(Lya;)V	signEntity
-xs	a	(Lka;)V	button
-xs	a	(IIF)V	xm,ym,a
-xu	<init>	(I)V	id
-xv	c	(II)Lli;	x,z
-xv	b	(II)Lli;	xOffs,zOffs
-xv	a	([DIIIIII)[D	buffer,x,y,z,xSize,ySize,zSize
-xv	a	(II)Z	x,y
-xv	a	(Lcj;II)V	parent,xt,zt
-xx	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z
-xz	a	(Ljava/util/Random;)Lpc;	random
-y	a	(Lhi;)V	r
-ya	b	(Lnq;)V	tag
-ya	a	(Lnq;)V	tag
-yd	a	(Leo;)Z	bb
-yd	a	(DDD)V	xOff,yOff,zOff
-ye	a	(Llo;F)V	player,a
-ye	b	(Ljava/lang/String;FFFFF)V	name,x,y,z,volume,pitch
-ye	a	(Ljava/lang/String;FF)V	name,volume,pitch
-yg	<init>	(II)V	id,tex
-yg	a	(III)V	id,flame,burn
-yg	d	(Lfb;III)Leo;	level,x,y,z
-yg	a	(Ljava/util/Random;)I	random
-yg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-yg	h	(Lfb;III)Z	level,x,y,z
-yg	i	(Lfb;III)I	level,x,y,z
-yg	c	(Lxf;III)Z	level,x,y,z
-yg	g	(Lfb;IIII)I	level,x,y,z,odds
-yg	a	(Lfb;IIII)V	level,x,y,z,type
-yg	e	(Lfb;III)V	level,x,y,z
-yg	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random
-yi	<init>	(IZ)V	id,fullSize
-yi	a	(II)I	face,data
-yi	a	(I)I	face
-yi	a	(ILjava/util/Random;)I	data,random
-yi	a	(Ljava/util/Random;)I	random
-yi	b	(I)I	data
-yi	b	(Lxf;IIII)Z	level,x,y,z,face
-ym	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player
-yo	<init>	(II)V	x_,z_
+# obf owner	obf name	obf desc	parameter names	tags
+a	<init>	(III)V	action,sourceId,targetId	pe,pe,pe
+a	a	(Ljava/io/DataInputStream;)V	dis	inferred
+a	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+a	a	(Ltd;)V	listener	inferred
+aa	<init>	(IIILjava/lang/String;)V	id,x,y,msg	official,official,official,official
+aa	<init>	(IIIIILjava/lang/String;)V	id,x,y,width,height,msg	official,official,official,official,official,official
+aa	<init>	(IIILhr;Ljava/lang/String;)V	id,x,y,item,msg	official,official,official,official,official
+ab	<init>	(II)V	id,tex	pe,pe
+ab	a	(ILjava/util/Random;)I	data,random	pe,pe
+ab	a	(Ljava/util/Random;)I	random	pe
+ab	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+ac	<init>	(Ljava/lang/String;)V	s	inferred
+ad	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+ad	<init>	(Lfb;DDDDDDF)V	level,x,y,z,xa,ya,za,scale	official,official,official,official,official,official,official,official
+ad	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+ae	<init>	(DDDDZ)V	x,y,yView,z,onGround	inferred,inferred,inferred,inferred,inferred
+ae	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ae	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+af	a	(Lcw;DDDF)V	spawner,x,y,z,a	official,official,official,official,official
+ag	<init>	(II)V	id,tex	pe,pe
+ag	a	(I)I	face	pe
+ag	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+ag	a	(Ljava/util/Random;)I	random	pe
+ag	c	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+ag	b	(Lfb;IIII)V	level,x,y,z,data	pe,pe,pe,pe,pe
+ah	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ah	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ah	a	(Ltd;)V	listener	inferred
+aj	<init>	(II)V	id,tex	inferred,inferred
+aj	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+aj	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+aj	a_	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+aj	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+aj	b	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+aj	a	(Ljava/util/Random;)I	random	inferred
+aj	a	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+aj	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+al	<init>	(Ljava/util/Random;)V	random	pe
+al	a	(DDD)D	x,y,z	pe,pe,pe
+al	b	(DDD)D	t,a,b	pe,pe,pe
+al	a	(IDD)D	hash,x,z	pe,pe,pe
+al	a	(IDDD)D	hash,x,y,z	pe,pe,pe,pe
+al	a	(DD)D	x,y	pe,pe
+al	a	([DDDDIIIDDDD)V	buffer,x,y,z,xSize,ySize,zSize,xs,ys,zs,pow	pe,pe,pe,pe,pe,pe,pe,pe,pe,pe,pe
+am	a	(Ljava/io/Reader;Lvy;)V	in,jsonListener	inferred,inferred
+am	a	(Llf;Lvy;)V	pushbackReader,jsonListener	inferred,inferred
+am	b	(Llf;Lvy;)V	pushbackReader,jsonListener	inferred,inferred
+am	c	(Llf;Lvy;)V	pushbackReader,jsonListener	inferred,inferred
+am	d	(Llf;Lvy;)V	pushbackReader,jsonListener	inferred,inferred
+am	a	(Llf;)Ljava/lang/String;	in	inferred
+am	b	(Llf;)Ljava/lang/String;	in	inferred
+am	c	(Llf;)C	in	inferred
+am	d	(Llf;)C	in	inferred
+am	e	(Llf;)Ljava/lang/String;	in	inferred
+am	f	(Llf;)Ljava/lang/String;	pushbackReader	inferred
+am	g	(Llf;)Ljava/lang/String;	pushbackReader	inferred
+am	h	(Llf;)Ljava/lang/String;	pushbackReader	inferred
+am	i	(Llf;)Ljava/lang/String;	in	inferred
+am	j	(Llf;)C	in	inferred
+am	k	(Llf;)I	in	inferred
+am	l	(Llf;)I	in	inferred
+an	a	(Lmv;[Ljava/lang/Object;Lqa;)Lan;	delegate,pathElements,rootNode	inferred,inferred,inferred
+an	<init>	(Lmv;[Ljava/lang/Object;Lqa;)V	delegate,pathElements,rootNode	inferred,inferred,inferred
+an	b	(Lmv;[Ljava/lang/Object;Lqa;)Ljava/lang/String;	delegate,pathElements,rootNode	inferred,inferred,inferred
+an	a	([Ljava/lang/Object;)Ljava/lang/String;	pathElements	inferred
+ao	<init>	(II)V	tile,type	pe,pe
+ao	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+ap	<init>	(Ldv;)V	tint	inferred
+aq	<init>	(Lfb;)V	level	pe
+aq	b	(Lnq;)V	entityTag	pe
+aq	a	(Lnq;)V	tag	pe
+ar	a	(Ljava/io/InputStream;)Lnq;	in	inferred
+ar	a	(Lnq;Ljava/io/OutputStream;)V	tag,outputStream	inferred,inferred
+ar	a	(Ljava/io/DataInput;)Lnq;	dis	pe
+ar	a	(Lnq;Ljava/io/DataOutput;)V	tag,dos	pe,pe
+at	<init>	(ILbs;)V	id,tier	pe,pe
+at	a	(Lun;)Z	tile	pe
+au	<init>	(Lnet/minecraft/client/Minecraft;)V	mc	official
+av	<init>	(I)V	tex	official
+av	a	(Ljf;)V	textures	official
+ax	a	(JF)F	time,a	inferred,inferred
+ax	a	(FF)[F	td,a	inferred,inferred
+ax	b	(FF)Lbr;	td,a	inferred,inferred
+ax	a	(II)Z	x,z	inferred,inferred
+ay	d_	(I)Liw;	slot	inferred
+ay	a	(II)Liw;	slot,count	inferred,inferred
+ay	a	(ILiw;)V	slot,item	inferred,inferred
+ay	a	(Lnq;)V	tag	inferred
+ay	b	(Lnq;)V	tag	inferred
+ay	a_	(Lgq;)Z	player	inferred
+az	b	(Ljava/lang/Object;)Ljava/lang/Object;	jsonNode	inferred
+az	c	(Ljava/lang/Object;)Ljava/lang/Object;	jsonNode	inferred
+b	a	(I)Ljava/lang/String;	id	inferred
+ba	a	(Lhj;DDDFF)V	itemEntity,x,y,z,rot,a	official,official,official,official,official,official
+ba	a	(Lse;Ljf;IIIII)V	font,textures,id,data,icon,x,y	official,official,inferred,inferred,inferred,official,official
+ba	a	(Lse;Ljf;Liw;II)V	font,textures,item,x,y	official,official,official,official,official
+ba	b	(Lse;Ljf;Liw;II)V	font,textures,item,x,y	official,official,official,official,official
+ba	a	(Lns;IIIII)V	t,x,y,w,h,c	official,official,official,official,official,official
+ba	a	(IIIIII)V	x,y,sx,sy,w,h	official,official,official,official,official,official
+bb	<init>	(II)V	id,content	inferred,inferred
+bb	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	inferred,inferred,inferred
+bc	a	(Ljava/lang/String;)Ljava/io/File;	applicationName	official
+bc	b	(Ljava/lang/String;)V	levelName	official
+bc	a	(I)V	i	official
+bc	a	(II)Lqz;	x,y	official,official
+bc	update	(Ljava/awt/Graphics;)V	g	official
+bc	paint	(Ljava/awt/Graphics;)V	_g	official
+bc	a	(Ljava/awt/Graphics2D;)V	g	official
+bc	mouseDragged	(Ljava/awt/event/MouseEvent;)V	m	official
+bc	mouseMoved	(Ljava/awt/event/MouseEvent;)V	arg0	official
+bc	mouseClicked	(Ljava/awt/event/MouseEvent;)V	m	official
+bc	mouseEntered	(Ljava/awt/event/MouseEvent;)V	arg0	official
+bc	mouseExited	(Ljava/awt/event/MouseEvent;)V	arg0	official
+bc	mousePressed	(Ljava/awt/event/MouseEvent;)V	m	official
+bc	mouseReleased	(Ljava/awt/event/MouseEvent;)V	arg0	official
+bc	keyPressed	(Ljava/awt/event/KeyEvent;)V	ke	official
+bc	keyReleased	(Ljava/awt/event/KeyEvent;)V	arg0	official
+bc	keyTyped	(Ljava/awt/event/KeyEvent;)V	arg0	official
+bd	<init>	(I)V	tile	pe
+bd	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+be	a	(Lfb;II)Lli;	level,x,z	pe,pe,pe
+be	a	(Lfb;Lli;)V	level,levelChunk	pe,pe
+be	b	(Lfb;Lli;)V	level,levelChunk	pe,pe
+bf	<init>	(Lfb;)V	level	pe
+bf	a	(III)F	x,y,z	pe,pe,pe
+bf	b	(Lnq;)V	entityTag	inferred
+bf	a	(Lnq;)V	tag	inferred
+bg	<init>	(Ljava/lang/String;Ljava/net/URL;)V	name,url	official,official
+bh	<init>	(I)V	id	pe
+bh	a	(I)I	itemAuxValue	pe
+bh	b	(I)I	auxValue	pe
+bh	a	(Liw;)Ljava/lang/String;	instance	pe
+bi	<init>	(Ljava/lang/Class;I)V	mobClass,randomWeight	inferred,inferred
+bj	<init>	(II)V	id,tex	pe,pe
+bj	b	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+bj	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+bj	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+bj	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+bj	a	(Ljava/util/Random;)I	random	pe
+bj	a	(ILjava/util/Random;)I	data,random	pe,pe
+bj	b	(I)I	data	pe
+bj	a	(II)I	face,data	inferred,inferred
+bj	a	(Z)V	fancyGraphics	pe
+bj	b	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+bk	<init>	(Liu;Lsf;)V	inventory,furnace	inferred,inferred
+bk	a	(II)V	id,value	pe,pe
+bk	b	(Lgq;)Z	player	inferred
+bk	a	(I)Liw;	slotIndex	inferred
+bl	a	(I)Ljava/lang/String;	value	inferred
+bm	a	(I)Ljava/lang/String;	value	inferred
+bn	<init>	(Lfb;)V	level	inferred
+bn	a	(DDDD)Z	x,y,z,dist	inferred,inferred,inferred,inferred
+bo	a	(I)Ljava/lang/String;	value	inferred
+bp	<init>	(III)V	x,y,z	pe,pe,pe
+bp	<init>	(Lbp;)V	position	pe
+bp	equals	(Ljava/lang/Object;)Z	that	inferred
+bp	a	(Lbp;)I	pos	pe
+bp	a	(III)D	x,y,z	inferred,inferred,inferred
+bq	<init>	(IIZ)V	id,tex,lit	pe,pe,pe
+bq	b	(Lfb;IIILgq;)V	level,x,y,z,player	pe,pe,pe,pe,pe
+bq	b	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+bq	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+bq	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+bq	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+bq	a	(ILjava/util/Random;)I	data,random	pe,pe
+bq	a	(Ljava/util/Random;)I	random	pe
+bq	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+bq	i	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+br	a	(DDD)Lbr;	x,y,z	inferred,inferred,inferred
+br	b	(DDD)Lbr;	x,y,z	inferred,inferred,inferred
+br	<init>	(DDD)V	x,y,z	pe,pe,pe
+br	e	(DDD)Lbr;	x,y,z	pe,pe,pe
+br	a	(Lbr;)Lbr;	p	inferred
+br	b	(Lbr;)Lbr;	p	pe
+br	c	(DDD)Lbr;	x,y,z	pe,pe,pe
+br	c	(Lbr;)D	p	pe
+br	d	(Lbr;)D	p	pe
+br	d	(DDD)D	x2,y2,z2	pe,pe,pe
+br	a	(Lbr;D)Lbr;	b,xt	pe,pe
+br	b	(Lbr;D)Lbr;	b,yt	pe,pe
+br	c	(Lbr;D)Lbr;	b,zt	pe,pe
+br	a	(F)V	degs	pe
+br	b	(F)V	degs	pe
+bt	<init>	(IILro;Llj;)V	id,tex,sensitivity,material	inferred,inferred,inferred,inferred
+bt	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+bt	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+bt	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+bt	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+bt	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+bt	a	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+bt	h	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+bt	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+bt	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+bt	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+bt	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+bu	a	(Lsi;DDDFF)V	entity,x,y,z,rot,a	pe,pe,pe,pe,pe,pe
+bu	a	(Ljava/lang/String;)V	resourceName	official
+bu	a	(Ljava/lang/String;Ljava/lang/String;)Z	urlTexture,backupTexture	official,official
+bu	a	(Lsi;DDDF)V	e,x,y,z,a	official,official,official,official,official
+bu	c	(Lsi;DDDFF)V	e,x,y,z,pow,a	official,official,official,official,official,official
+bu	a	(Lun;DDDIIIFFDDD)V	tt,x,y,z,xt,yt,zt,pow,r,xo,yo,zo	official,official,official,official,official,official,official,official,official,official,official,official
+bu	a	(Leo;DDD)V	bb,xo,yo,zo	official,official,official,official
+bu	a	(Leo;)V	bb	official
+bu	a	(Ltc;)V	entityRenderDispatcher	official
+bu	b	(Lsi;DDDFF)V	entity,x,y,z,rot,a	official,official,official,official,official,official
+bv	<init>	(Lfb;)V	level	pe
+bv	b	(Lnq;)V	tag	pe
+bv	a	(Lnq;)V	tag	pe
+bv	a	(Lgq;)Z	player	pe
+bw	<init>	(Lfb;)V	level	pe
+bw	a	(D)Z	distance	inferred
+bw	<init>	(Lfb;Llo;)V	level,mob	pe,pe
+bw	<init>	(Lfb;DDD)V	level,x,y,z	pe,pe,pe,pe
+bw	a	(DDDFF)V	xd,yd,zd,pow,uncertainty	inferred,inferred,inferred,inferred,inferred
+bw	a	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+bw	b	(Lnq;)V	entityTag	inferred
+bw	a	(Lnq;)V	tag	inferred
+bw	b	(Lgq;)V	player	inferred
+bx	<init>	(II)V	id,nutrition	pe,pe
+bx	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	inferred,inferred,inferred
+by	a	(Ljava/io/DataInputStream;)V	dis	inferred
+by	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+by	a	(Ltd;)V	listener	inferred
+bz	<init>	(Lmc;)V	report	official
+c	<init>	(Lfb;DDD)V	level,x,y,z	inferred,inferred,inferred,inferred
+c	a	(Lnq;)V	tag	inferred
+c	b	(Lnq;)V	entityTag	inferred
+c	a	(Lbr;)Z	c	inferred
+ca	<init>	(Ljava/util/Random;)V	random	inferred
+ca	a	(D)I	x	inferred
+ca	a	([IDD)D	g,x,y	inferred,inferred,inferred
+ca	a	([DDDIIDDD)V	buffer,x,y,xSize,ySize,xs,ys,pow	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+cb	<init>	(Lls;Lls;)V	inventory,container	inferred,inferred
+cb	b	(Lgq;)Z	player	inferred
+cb	a	(I)Liw;	slotIndex	inferred
+cc	a	(IIF)V	xm,ym,a	official,official,official
+cc	a	(CI)V	eventCharacter,eventKey	official,official
+cd	<init>	(Lfb;)V	level	inferred
+cd	a	(D)Z	distance	inferred
+cd	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+cd	<init>	(Lfb;Llo;DDD)V	level,owner,xa,ya,za	inferred,inferred,inferred,inferred,inferred
+cd	b	(Lnq;)V	entityTag	inferred
+cd	a	(Lnq;)V	tag	inferred
+cd	a	(Lsi;I)Z	source,dmg	inferred,inferred
+cf	a	(CI)V	eventCharacter,eventKey	official,official
+cf	a	(Lka;)V	button	official
+cf	a	(IIF)V	xm,ym,a	official,official,official
+cg	a	(IILns;)V	x,y,t	inferred,inferred,inferred
+cg	a	(IIIILns;)V	i,x,y,h,t	inferred,inferred,inferred,inferred,inferred
+cg	a	(I)Ljava/lang/String;	face	inferred
+ch	<init>	(Lgp;Lwy;Ljava/io/File;)V	user,playerStats,dir	inferred,inferred,inferred
+ch	a	(Ljava/io/File;Ljava/lang/String;Ljava/io/File;)V	dir,oldName,file	inferred,inferred,inferred
+ch	a	(Ljava/io/File;Ljava/io/File;Ljava/io/File;)Ljava/util/Map;	file,tmp,old	inferred,inferred,inferred
+ch	a	(Ljava/io/File;)Ljava/util/Map;	file	inferred
+ch	a	(Ljava/util/Map;Ljava/io/File;Ljava/io/File;Ljava/io/File;)V	map,file,tmp,old	inferred,inferred,inferred,inferred
+ch	a	(Ljava/util/Map;)V	map	inferred
+ch	b	(Ljava/util/Map;)V	map	inferred
+ci	<init>	(I)V	id	pe
+ci	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+ci	a	(Liw;)Ljava/lang/String;	instance	pe
+cj	a	(II)Z	x,y	pe,pe
+cj	b	(II)Lli;	x,z	pe,pe
+cj	c	(II)Lli;	x,z	pe,pe
+cj	a	(Lcj;II)V	parent,x,z	pe,pe,pe
+cj	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+ck	accept	(Ljava/io/File;)Z	file	inferred
+cl	<init>	(Lfb;)V	level	pe
+cl	a	(Lsi;F)V	target,d	pe,pe
+cl	b	(Lnq;)V	entityTag	inferred
+cl	a	(Lnq;)V	tag	inferred
+cm	<init>	(Lcy;Lkr;)V	lastScreen,options	official,official
+cm	a	(Lka;)V	button	official
+cm	a	(IIF)V	xm,ym,a	official,official,official
+cn	<init>	(I)V	id	inferred
+co	a	(Lfb;II)Lvx;	level,xo,zo	pe,pe,pe
+co	a	(Lfb;ZZ)I	level,spawnEnemies,spawnFriendlies	pe,pe,pe
+co	a	(Llg;Lfb;III)Z	category,level,x,y,z	pe,pe,pe,pe,pe
+co	a	(Llo;Lfb;FFF)V	mob,level,xx,yy,zz	pe,pe,pe,pe,pe
+co	a	(Lfb;Ljava/util/List;)Z	level,players	inferred,inferred
+cp	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+cq	<init>	(I)V	id	inferred
+cq	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	inferred,inferred,inferred
+cr	<init>	(Ljava/lang/String;FF)V	name,volume,pitch	pe,pe,pe
+cs	a	(FF)F	deltaValue,accelerationAmount	pe,pe
+ct	<init>	(Lxf;)V	level	official
+ct	a	(Lun;IIII)V	tile,x,y,z,fixedTexture	official,official,official,official,official
+ct	a	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	o	(Lun;III)Z	tt,x,y,z	pe,pe,pe,pe
+ct	b	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	p	(Lun;III)Z	tt,x,y,z	inferred,inferred,inferred,inferred
+ct	c	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	d	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	e	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	a	(Loy;III)Z	railTile,x,y,z	inferred,official,official,official
+ct	f	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	g	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	h	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	a	(Lun;DDDDD)V	tt,x,y,z,xxa,zza	official,official,official,official,official,official
+ct	a	(Lun;IDDD)V	tt,data,x,y,z	official,official,official,official,official
+ct	b	(Lun;IDDD)V	tt,data,x,y,z	official,official,official,official,official
+ct	i	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	a	(IIILlj;)F	x,y,z,m	official,official,official,official
+ct	a	(Lun;Lfb;III)V	tt,level,x,y,z	official,official,official,official,official
+ct	j	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	a	(Lun;IIIFFF)Z	tt,pX,pY,pZ,pBaseRed,pBaseGreen,pBaseBlue	pe,pe,pe,pe,pe,pe,pe
+ct	b	(Lun;IIIFFF)Z	tt,x,y,z,r,g,b	official,official,official,official,official,official,official
+ct	k	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	c	(Lun;IIIFFF)Z	tt,x,y,z,r,g,b	official,official,official,official,official,official,official
+ct	l	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	m	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	n	(Lun;III)Z	tt,x,y,z	official,official,official,official
+ct	a	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	b	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	c	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	d	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	e	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	f	(Lun;DDDI)V	tt,x,y,z,tex	official,official,official,official,official
+ct	a	(Lun;I)V	tile,data	official,official
+ct	a	(I)Z	renderShape	official
+cw	a	(Ljava/lang/String;)V	entityId	inferred
+cw	a	(Lnq;)V	tag	inferred
+cw	b	(Lnq;)V	tag	inferred
+cx	<init>	(Ljava/io/File;Lnet/minecraft/client/Minecraft;)V	workDir,minecraft	official,official
+cx	a	(Ljava/io/File;Ljava/lang/String;)V	dir,prefix	official,official
+cx	a	(Ljava/net/URL;Ljava/lang/String;JI)V	resourceUrl,name,size,pass	official,official,official,official
+cx	a	(Ljava/net/URL;Ljava/io/File;J)V	url,file,length	official,official,official
+cy	a	(IIF)V	xm,ym,a	official,official,official
+cy	a	(CI)V	eventCharacter,eventKey	official,official
+cy	a	(III)V	x,y,buttonNum	official,official,official
+cy	b	(III)V	x,y,buttonNum	official,official,official
+cy	a	(Lka;)V	button	official
+cy	a	(Lnet/minecraft/client/Minecraft;II)V	minecraft,width,height	official,official,official
+cy	a	(I)V	vo	official
+cy	b	(I)V	vo	official
+cy	a	(ZI)V	result,id	official,official
+cz	a	(II)I	face,data	inferred,inferred
+cz	a	(Lfb;IIIZ)Z	level,x,y,z,add	inferred,inferred,inferred,inferred,inferred
+cz	<init>	(IIZ)V	id,tex,on	inferred,inferred,inferred
+cz	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+cz	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+cz	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+cz	h	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+cz	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+cz	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+cz	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+cz	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+cz	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+d	<init>	(III)V	x,y,z	pe,pe,pe
+d	a	(III)I	x,y,z	pe,pe,pe
+d	a	(Ld;)F	to	pe
+d	equals	(Ljava/lang/Object;)Z	that	inferred
+da	<init>	(Lnet/minecraft/client/Minecraft;Lfb;Lgp;I)V	minecraft,level,user,dimension	official,official,official,official
+da	b	(DDD)V	xa,ya,za	pe,pe,pe
+da	a	(IZ)V	eventKey,eventKeyState	official,official
+da	b	(Lnq;)V	entityTag	official
+da	a	(Lnq;)V	entityTag	official
+da	a	(Lya;)V	sign	official
+da	a	(Lls;)V	container	official
+da	a	(III)V	x,y,z	official,official,official
+da	a	(Lsf;)V	furnace	official
+da	a	(Lay;)V	trap	official
+da	b	(Lsi;I)V	e,orgCount	official,official
+da	a	(Ljava/lang/String;)V	message	official
+da	b_	(I)V	newHealth	official
+da	b	(Ljava/lang/String;)V	messageId	pe
+da	a	(Lvj;I)V	stat,count	pe,pe
+da	d	(III)Z	x,y,z	pe,pe,pe
+da	c	(DDD)Z	x,y,z	inferred,inferred,inferred
+db	<init>	(II)V	id,tex	inferred,inferred
+db	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+db	a	(Ljava/util/Random;)I	random	inferred
+dc	a	(IZ)V	item,doubleClick	inferred,inferred
+dc	a_	(I)Z	item	inferred
+dc	a	(IIIILns;)V	i,x,y,h,t	inferred,inferred,inferred,inferred,inferred
+de	<init>	(I)V	icon	official
+de	a	(Lsi;DDDFF)V	e,x,y,z,rot,a	official,official,official,official,official,official
+df	<init>	([Ld;)V	nodes	inferred
+df	a	(Lsi;)Lbr;	e	inferred
+dg	a	(Ljava/io/DataInputStream;)V	dis	inferred
+dg	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+dg	a	(Ltd;)V	listener	inferred
+dh	<init>	(I)V	tile	pe
+dh	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+di	<init>	(Lfb;Ljava/util/List;IIIII)V	level,globalRenderableTileEntities,x,y,z,size,lists	official,official,official,official,official,official,official
+di	a	(III)V	x,y,z	official,official,official
+di	a	(Lsi;)F	player	official
+di	a	(I)I	layer	official
+di	a	(Lyd;)V	culler	official
+dj	<init>	(Lfb;)V	level	pe
+dj	a	(Lsi;I)Z	source,dmg	inferred,inferred
+dj	b	(Lnq;)V	tag	pe
+dj	a	(Lnq;)V	tag	pe
+dj	c_	(I)V	color	pe
+dj	a	(Z)V	value	pe
+dj	a	(Ljava/util/Random;)I	random	pe
+dk	<init>	(I)V	id	pe
+dk	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	pe,pe,pe
+dl	<init>	(Lfb;Ljf;)V	level,textures	official,official
+dl	a	(Lxm;)V	p	official
+dl	a	(Lsi;F)V	player,a	official,official
+dl	b	(Lsi;F)V	player,a	official,official
+dl	a	(Lfb;)V	level	official
+dl	a	(IIIII)V	x,y,z,tid,data	official,official,official,inferred,inferred
+dl	a	(IIII)V	x,y,z,face	official,official,official,official
+dm	a	(Ljava/lang/String;)Ljava/lang/String;	id	pe
+dm	a	(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;	id,objects	inferred,inferred
+dn	<init>	(II)V	id,tex	pe,pe
+dn	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+dn	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+dn	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+dn	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+dn	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+dn	a	(Ljava/util/Random;)I	random	pe
+do	<init>	(IILbs;[Lun;)V	id,attackDamage,tier,tiles	pe,pe,pe,inferred
+do	a	(Liw;Lun;)F	itemInstance,tile	pe,pe
+do	a	(Liw;Llo;Llo;)Z	itemInstance,mob,attacker	inferred,inferred,inferred
+do	a	(Liw;IIIILlo;)Z	itemInstance,tile,x,y,z,attacker	pe,pe,pe,pe,pe,inferred
+do	a	(Lsi;)I	entity	pe
+dp	a	(DDDDDD)Z	x1,y1,z1,x2,y2,z2	official,official,official,official,official,official
+dq	a	(Lgq;IF)Z	player,layer,a	official,official,official
+dq	a	(Lgq;DDDFF)V	mob,x,y,z,rot,a	official,official,official,official,official,official
+dq	a	(Lgq;DDD)V	mob,x,y,z	pe,inferred,inferred,inferred
+dq	a	(Lgq;F)V	mob,a	official,official
+dq	b	(Lgq;F)V	player,a	official,official
+dq	b	(Lgq;DDD)V	mob,x,y,z	inferred,pe,pe,pe
+dq	a	(Lgq;FFF)V	mob,bob,bodyRot,a	inferred,pe,pe,pe
+dr	a	(Lmm;)Z	craftSlots	inferred
+dr	b	(Lmm;)Liw;	craftingContainer	inferred
+ds	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	inferred
+ds	a	(F)V	a	inferred
+dt	<init>	(Lcy;Lwy;)V	lastScreen,stats	inferred,inferred
+dt	a	(Lka;)V	button	inferred
+dt	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+dt	c	(III)V	x,y,id	inferred,inferred,inferred
+dt	a	(II)V	x,y	inferred,inferred
+dt	c	(IIII)V	x,y,sx,sy	inferred,inferred,inferred,inferred
+du	a	(Lgn;)V	slot	inferred
+du	b	(I)Lgn;	index	inferred
+du	a	(I)Liw;	slotIndex	inferred
+du	a	(IIZLgq;)Liw;	slotIndex,buttonNum,shiftDown,player	inferred,inferred,inferred,inferred
+du	a	(Lgq;)V	player	inferred
+du	a	(Lls;)V	container	inferred
+du	a	(ILiw;)V	index,item	inferred,inferred
+du	a	([Liw;)V	items	inferred
+du	a	(II)V	id,value	inferred,inferred
+du	a	(Liu;)S	inventory	inferred
+du	a	(S)V	changeUid	inferred
+du	b	(S)V	changeUid	inferred
+du	b	(Lgq;)Z	player	inferred
+du	a	(Liw;IIZ)V	source,startSlot,endSlot,backwards	inferred,inferred,inferred,inferred
+dv	<init>	(II)V	id,rgb	inferred,inferred
+dw	a	(Lqq;DDDFF)V	painting,x,y,z,rot,a	official,official,official,official,official,official
+dw	a	(Lqq;IIII)V	painting,w,h,uo,vo	official,official,official,official,official
+dw	a	(Lqq;FF)V	painting,ss,ya	official,official,official
+dx	<init>	(Ljava/io/File;)V	file	inferred
+dx	a	(Ldx;)I	that	inferred
+e	<init>	(I)V	id	pe
+e	a	(Lxf;IIII)I	level,x,y,z,face	pe,pe,pe,pe,pe
+e	a	(I)I	face	pe
+e	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+e	h	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+e	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+e	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+ea	a	(Ldu;ILiw;)V	menu,slotIndex,item	inferred,inferred,inferred
+ea	a	(Ldu;II)V	menu,id,value	inferred,inferred,inferred
+eb	a	(Lkx;)Leb;	elementBuilder	inferred
+ec	a	(II)I	face,data	inferred,inferred
+ec	b	(I)I	data	pe
+ec	c	(I)I	auxValue	pe
+ec	d	(I)I	data	pe
+ed	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ed	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ed	a	(Ltd;)V	listener	inferred
+ee	a	(Lnq;)V	tag	inferred
+ee	b	(Lnq;)V	tag	inferred
+ef	<init>	(F)V	grow	official
+eg	<init>	(Lnq;)V	tag	pe
+eg	<init>	(JLjava/lang/String;)V	seed,levelName	inferred,inferred
+eg	<init>	(Leg;)V	rhs	pe
+eg	a	(Ljava/util/List;)Lnq;	players	pe
+eg	a	(Lnq;Lnq;)V	tag,playerTag	pe,pe
+eg	a	(I)V	xSpawn	pe
+eg	b	(I)V	ySpawn	pe
+eg	c	(I)V	zSpawn	pe
+eg	a	(J)V	time	pe
+eg	b	(J)V	sizeOnDisk	pe
+eg	a	(Lnq;)V	playerTag	pe
+eg	a	(III)V	xSpawn,ySpawn,zSpawn	pe,pe,pe
+eg	a	(Ljava/lang/String;)V	levelName	pe
+eg	d	(I)V	version	pe
+eg	a	(Z)V	thundering	inferred
+eg	e	(I)V	thunderTime	inferred
+eg	b	(Z)V	raining	inferred
+eg	f	(I)V	rainTime	inferred
+eh	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ei	<init>	(Ljava/lang/String;Lnb;)V	_url,processor	official,official
+ej	a	(Lqa;)Ljava/lang/String;	jsonNode	inferred
+ej	a	(Lqa;Ljava/io/Writer;)V	jsonNode,writer	inferred,inferred
+ej	a	(Lgs;Ljava/io/Writer;)V	jsonNode,writer	inferred,inferred
+ek	<init>	(Lfb;Lsi;Lsi;F)V	level,item,target,yOffs	official,official,official,official
+ek	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+el	<init>	(I)V	id	pe
+el	a	(I)I	itemAuxValue	pe
+el	b	(I)I	auxValue	pe
+el	a	(Liw;)Ljava/lang/String;	instance	pe
+em	<init>	(II)V	id,tex	pe,pe
+em	a	(ILjava/util/Random;)I	data,random	pe,pe
+eo	a	(DDDDDD)Leo;	x0,y0,a,b,c,d	inferred,inferred,inferred,inferred,inferred,inferred
+eo	b	(DDDDDD)Leo;	x0,y0,z0,x1,y1,z1	inferred,inferred,inferred,inferred,inferred,inferred
+eo	<init>	(DDDDDD)V	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+eo	c	(DDDDDD)Leo;	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+eo	a	(DDD)Leo;	xa,ya,za	pe,pe,pe
+eo	b	(DDD)Leo;	xa,ya,za	pe,pe,pe
+eo	c	(DDD)Leo;	xa,ya,za	pe,pe,pe
+eo	a	(Leo;D)D	c,xa	pe,pe
+eo	b	(Leo;D)D	c,ya	pe,pe
+eo	c	(Leo;D)D	c,za	pe,pe
+eo	a	(Leo;)Z	c	pe
+eo	d	(DDD)Leo;	xa,ya,za	pe,pe,pe
+eo	a	(Lbr;)Z	p	pe
+eo	e	(DDD)Leo;	xa,ya,za	pe,pe,pe
+eo	a	(Lbr;Lbr;)Lux;	a,b	pe,pe
+eo	b	(Lbr;)Z	v	pe
+eo	c	(Lbr;)Z	v	pe
+eo	d	(Lbr;)Z	v	pe
+eo	b	(Leo;)V	b	pe
+ep	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+ep	a	(Ljava/util/Random;)Liw;	random	inferred
+ep	b	(Ljava/util/Random;)Ljava/lang/String;	random	inferred
+eq	<init>	(Lkk;F)V	model,shadow	official,official
+eq	a	(Lxj;DDDFF)V	mob,x,y,z,rot,a	official,official,official,official,official,official
+eq	a	(Lxj;FFF)V	mob,bob,bodyRot,a	official,official,official,official
+eq	a	(Lxj;F)V	mob,a	official,official
+eq	b	(Lxj;F)F	mob,a	official,official
+es	a	(Ljava/io/DataInputStream;)V	dis	inferred
+es	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+es	a	(Ltd;)V	listener	inferred
+et	<init>	(DDDDFFZ)V	x,y,yView,z,yRot,xRot,onGround	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+et	a	(Ljava/io/DataInputStream;)V	dis	inferred
+et	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+eu	<init>	(Lfb;IIIIII)V	level,x1,y1,z1,x2,y2,z2	pe,pe,pe,pe,pe,pe,pe
+eu	a	(III)I	x,y,z	pe,pe,pe
+eu	b	(III)Los;	x,y,z	inferred,inferred,inferred
+eu	a	(IIII)F	x,y,z,min	pe,pe,inferred,inferred
+eu	c	(III)F	x,y,z	pe,pe,pe
+eu	d	(III)I	x,y,z	pe,pe,pe
+eu	a	(IIIZ)I	x,y,z,propagate	pe,pe,pe,pe
+eu	e	(III)I	x,y,z	pe,pe,pe
+eu	f	(III)Llj;	x,y,z	pe,pe,pe
+eu	g	(III)Z	x,y,z	pe,pe,pe
+eu	h	(III)Z	x,y,z	inferred,inferred,inferred
+ev	<init>	(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V	title,reason,reasonObjects	official,official,official
+ev	a	(CI)V	eventCharacter,eventKey	official,official
+ev	a	(Lka;)V	button	official
+ev	a	(IIF)V	xm,ym,a	official,official,official
+ew	a	(ILiw;)V	itemId,item	inferred,inferred
+ew	a	(I)Liw;	itemId	pe
+ex	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ex	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ey	<init>	(Lsi;)V	e	inferred
+ey	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ey	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ey	a	(Ltd;)V	listener	inferred
+ez	<init>	(II)V	id,tex	pe,pe
+ez	a	(Ljava/util/Random;)I	random	pe
+ez	a	(ILjava/util/Random;)I	data,random	pe,pe
+f	<init>	(Ljava/lang/String;)V	value	inferred
+fa	<init>	(IIZ)V	id,tex,lit	inferred,inferred,inferred
+fa	a	(II)I	face,data	inferred,inferred
+fa	a	(I)I	face	inferred
+fa	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+fa	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+fa	a	(Lfb;IIILlo;)V	level,x,y,z,by	inferred,inferred,inferred,inferred,inferred
+fb	<init>	(Lwk;Ljava/lang/String;Lwr;J)V	levelStorage,levelName,dimension,seed	inferred,inferred,inferred,inferred
+fb	<init>	(Lfb;Lwr;)V	levelName,dimension	inferred,inferred
+fb	<init>	(Lwk;Ljava/lang/String;J)V	levelStorage,levelName,seed	inferred,inferred,inferred
+fb	<init>	(Lwk;Ljava/lang/String;JLwr;)V	levelStorage,levelName,seed,dimension	inferred,inferred,inferred,inferred
+fb	a	(II)I	x,z	pe,pe
+fb	a	(Lgq;)V	player	pe
+fb	a	(ZLxr;)V	force,progressListener	inferred,inferred
+fb	a	(I)Z	step	inferred
+fb	a	(III)I	x,y,z	pe,pe,pe
+fb	d	(III)Z	x,y,z	pe,pe,pe
+fb	i	(III)Z	x,y,z	pe,pe,pe
+fb	b	(IIII)Z	x,y,z,r	pe,pe,pe,pe
+fb	a	(IIIIII)Z	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+fb	f	(II)Z	x,z	pe,pe
+fb	b	(II)Lli;	x,z	pe,pe
+fb	c	(II)Lli;	x,z	pe,pe
+fb	a	(IIIII)Z	x,y,z,tile,data	pe,pe,pe,pe,pe
+fb	c	(IIII)Z	x,y,z,tile	pe,pe,pe,pe
+fb	f	(III)Llj;	x,y,z	pe,pe,pe
+fb	e	(III)I	x,y,z	pe,pe,pe
+fb	d	(IIII)V	x,y,z,data	pe,pe,pe,pe
+fb	e	(IIII)Z	x,y,z,data	pe,pe,pe,pe
+fb	f	(IIII)Z	x,y,z,tile	pe,pe,pe,pe
+fb	b	(IIIII)Z	x,y,z,tile,data	pe,pe,pe,pe,pe
+fb	j	(III)V	x,y,z	pe,pe,pe
+fb	g	(IIII)V	x,y,z,tile	pe,pe,pe,pe
+fb	h	(IIII)V	x,z,y0,y1	pe,pe,pe,pe
+fb	k	(III)V	x,y,z	pe,pe,pe
+fb	b	(IIIIII)V	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+fb	i	(IIII)V	x,y,z,tile	pe,pe,pe,pe
+fb	l	(IIII)V	x,y,z,type	pe,pe,pe,pe
+fb	l	(III)Z	x,y,z	pe,pe,pe
+fb	m	(III)I	x,y,z	inferred,inferred,inferred
+fb	n	(III)I	x,y,z	pe,pe,pe
+fb	a	(IIIZ)I	x,y,z,propagate	pe,pe,pe,pe
+fb	o	(III)Z	x,y,z	pe,pe,pe
+fb	d	(II)I	x,z	pe,pe
+fb	a	(Ldz;IIII)V	layer,x,y,z,expected	pe,pe,pe,pe,pe
+fb	a	(Ldz;III)I	layer,x,y,z	pe,pe,pe,pe
+fb	b	(Ldz;IIII)V	layer,x,y,z,brightness	pe,pe,pe,pe,pe
+fb	a	(IIII)F	x,y,z,min	pe,pe,pe,inferred
+fb	c	(III)F	x,y,z	pe,pe,pe
+fb	a	(Lbr;Lbr;)Lux;	a,b	inferred,inferred
+fb	a	(Lbr;Lbr;Z)Lux;	a,b,liquid	inferred,inferred,inferred
+fb	a	(Lbr;Lbr;ZZ)Lux;	a,b,liquid,solidOnly	pe,pe,pe,pe
+fb	a	(Lsi;Ljava/lang/String;FF)V	entity,name,volume,pitch	pe,pe,pe,pe
+fb	a	(DDDLjava/lang/String;FF)V	x,y,z,name,volume,pitch	pe,pe,pe,pe,pe,pe
+fb	a	(Ljava/lang/String;III)V	name,x,y,z	inferred,inferred,inferred,inferred
+fb	a	(Ljava/lang/String;DDDDDD)V	id,x,y,z,xd,yd,zd	pe,pe,pe,pe,pe,pe,pe
+fb	a	(Lsi;)Z	e	inferred
+fb	b	(Lsi;)Z	e	pe
+fb	c	(Lsi;)V	e	pe
+fb	d	(Lsi;)V	e	pe
+fb	e	(Lsi;)V	e	pe
+fb	a	(Lpi;)V	listener	pe
+fb	b	(Lpi;)V	listener	pe
+fb	a	(Lsi;Leo;)Ljava/util/List;	source,box	pe,pe
+fb	a	(F)I	a	pe
+fb	a	(Lsi;F)Lbr;	source,a	pe,pe
+fb	b	(F)F	a	pe
+fb	c	(F)Lbr;	a	pe
+fb	d	(F)Lbr;	a	pe
+fb	e	(II)I	x,z	pe,pe
+fb	e	(F)F	a	pe
+fb	c	(IIIII)V	x,y,z,tileId,tickDelay	pe,pe,pe,pe,pe
+fb	f	(Lsi;)V	e	pe
+fb	a	(Lsi;Z)V	e,actual	pe,pe
+fb	a	(Leo;)Z	aabb	pe
+fb	b	(Leo;)Z	box	pe
+fb	c	(Leo;)Z	box	pe
+fb	a	(Leo;Llj;Lsi;)Z	box,material,e	pe,pe,pe
+fb	a	(Leo;Llj;)Z	box,material	pe,pe
+fb	b	(Leo;Llj;)Z	box,material	pe,pe
+fb	a	(Lsi;DDDF)Lqs;	source,x,y,z,r	pe,pe,pe,pe,pe
+fb	a	(Lsi;DDDFZ)Lqs;	source,x,y,z,r,fire	pe,pe,pe,pe,pe,pe
+fb	a	(Lbr;Leo;)F	center,bb	pe,pe
+fb	a	(Lgq;IIII)V	source,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+fb	a	(Ljava/lang/Class;)Lsi;	e	inferred
+fb	b	(III)Los;	x,y,z	pe,pe,pe
+fb	a	(IIILos;)V	x,y,z,tileEntity	pe,pe,pe,pe
+fb	p	(III)V	x,y,z	pe,pe,pe
+fb	g	(III)Z	x,y,z	pe,pe,pe
+fb	h	(III)Z	x,y,z	inferred,inferred,inferred
+fb	a	(Lxr;)V	progressListener	inferred
+fb	a	(Ldz;IIIIII)V	layer,x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe,pe
+fb	a	(Ldz;IIIIIIZ)V	layer,x0,y0,z0,x1,y1,z1,join	pe,pe,pe,pe,pe,pe,pe,pe
+fb	a	(ZZ)V	spawnEnemies,spawnFriendlies	pe,pe
+fb	a	(Z)Z	force	pe
+fb	q	(III)V	xt,yt,zt	pe,pe,pe
+fb	b	(Lsi;Leo;)Ljava/util/List;	except,bb	pe,pe
+fb	a	(Ljava/lang/Class;Leo;)Ljava/util/List;	except,bb	inferred,pe
+fb	b	(IIILos;)V	x,y,z,te	pe,pe,pe,pe
+fb	b	(Ljava/lang/Class;)I	e	inferred
+fb	a	(Ljava/util/List;)V	entities	inferred
+fb	b	(Ljava/util/List;)V	entities	inferred
+fb	a	(IIIIZI)Z	tileId,x,y,z,ignoreEntities,face	pe,pe,pe,pe,pe,pe
+fb	a	(Lsi;Lsi;F)Ldf;	from,to,maxDist	inferred,inferred,inferred
+fb	a	(Lsi;IIIF)Ldf;	from,xBest,yBest,zBest,maxDist	pe,inferred,inferred,inferred,inferred
+fb	j	(IIII)Z	x,y,z,dir	pe,pe,pe,pe
+fb	r	(III)Z	x,y,z	pe,pe,pe
+fb	k	(IIII)Z	x,y,z,dir	pe,pe,pe,pe
+fb	s	(III)Z	x,y,z	pe,pe,pe
+fb	a	(Lsi;D)Lgq;	source,maxDist	pe,pe
+fb	a	(DDDD)Lgq;	x,y,z,maxDist	pe,pe,pe,pe
+fb	a	(Ljava/lang/String;)Lgq;	name	inferred
+fb	a	(IIIIII[B)V	x,y,z,xs,ys,zs,data	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+fb	a	(J)V	time	pe
+fb	a	(Lbp;)V	spawnPos	pe
+fb	g	(Lsi;)V	e	inferred
+fb	a	(Lgq;III)Z	player,xt,yt,zt	pe,pe,pe,pe
+fb	a	(Lsi;B)V	e,eventId	pe,pe
+fb	d	(IIIII)V	x,y,z,b0,b1	pe,pe,pe,pe,pe
+fb	f	(F)F	a	inferred
+fb	g	(F)F	a	inferred
+fb	h	(F)V	level	inferred
+fb	t	(III)Z	x,y,z	inferred,inferred,inferred
+fb	a	(Ljava/lang/String;Lhk;)V	id,savedData	inferred,inferred
+fb	a	(Ljava/lang/Class;Ljava/lang/String;)Lhk;	clazz,id	inferred,inferred
+fb	b	(Ljava/lang/String;)I	id	inferred
+fb	e	(IIIII)V	type,x,y,z,data	inferred,inferred,inferred,inferred,inferred
+fb	a	(Lgq;IIIII)V	source,type,x,y,z,data	pe,pe,pe,pe,pe,pe
+fc	a	(Lfx;DDDFF)V	boat,x,y,z,rot,a	official,official,official,official,official,official
+fe	<init>	(Lfb;DDD)V	level,x,y,z	official,official,official,official
+fe	a	(F)F	a	official
+fe	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+ff	<init>	(F)V	g	official
+ff	<init>	(FF)V	g,yOffset	official,official
+ff	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ff	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ff	a	(F)V	scale	official
+ff	b	(F)V	scale	official
+fg	<init>	(I)V	id	pe
+fg	a	(I)I	face	pe
+fg	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+fh	<init>	(Lcy;)V	lastScreen	inferred
+fh	a	(Lnh;Ljava/lang/String;)Ljava/lang/String;	levelStorageSource,levelId	inferred,inferred
+fh	a	(Lka;)V	button	inferred
+fh	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+fh	a	(III)V	x,y,buttonNum	inferred,inferred,inferred
+fh	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+fi	<init>	(IILlj;Z)V	id,tex,material,allowSame	pe,pe,pe,pe
+fi	a	(Ljava/util/Random;)I	random	pe
+fj	<init>	(II)V	tile,count	pe,pe
+fj	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+fk	<init>	(Ljava/io/File;Ljava/lang/String;Z)V	workDir,levelId,createPlayerDir	inferred,inferred,inferred
+fk	a	(Lwr;)Lbe;	dimension	inferred
+fk	a	(Leg;Ljava/util/List;)V	levelData,players	inferred,inferred
+fk	a	(Leg;)V	levelData	inferred
+fk	a	(Ljava/lang/String;)Ljava/io/File;	id	inferred
+fl	a	(Ljava/io/DataInputStream;)V	dis	inferred
+fl	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+fl	a	(Ltd;)V	listener	inferred
+fm	<init>	(II)V	id,tex	inferred,inferred
+fm	a	(I)I	face	inferred
+fm	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+fm	a_	(Lfb;IIII)V	level,x,y,z,record	inferred,inferred,inferred,inferred,inferred
+fm	b_	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+fm	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+fm	a	(Lfb;IIIIF)V	level,x,y,z,data,odds	inferred,inferred,inferred,inferred,inferred,inferred
+fp	<init>	(Lfb;)V	level	pe
+fp	a	(Lsi;F)V	target,d	pe,pe
+fp	b	(Lnq;)V	entityTag	inferred
+fp	a	(Lnq;)V	tag	inferred
+fq	<init>	(Lcy;)V	lastScreen	official
+fq	a	(Lka;)V	button	official
+fq	a	(III)V	x,y,buttonNum	official,official,official
+fq	b	(III)V	x,y,buttonNum	official,official,official
+fq	a	(IIF)V	xm,ym,a	official,official,official
+fs	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+fs	a	(Lka;)V	button	inferred
+fs	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+ft	a	(Lcj;Lfb;II[B)V	chunkSource,level,xOffs,zOffs,blocks	pe,pe,pe,pe,pe
+ft	a	(Lfb;IIII[B)V	level,x,z,xOffs,zOffs,blocks	inferred,inferred,inferred,inferred,inferred,inferred
+fu	<init>	(Lxf;)V	level	pe
+fu	a	(Lsi;Lsi;F)Ldf;	from,to,maxDist	pe,pe,pe
+fu	a	(Lsi;IIIF)Ldf;	from,x,y,z,maxDist	pe,pe,pe,pe,pe
+fu	a	(Lsi;DDDF)Ldf;	e,xt,yt,zt,maxDist	pe,pe,pe,pe,pe
+fu	a	(Lsi;Ld;Ld;Ld;F)Ldf;	e,from,to,size,maxDist	pe,pe,pe,pe,pe
+fu	b	(Lsi;Ld;Ld;Ld;F)I	entity,pos,size,target,maxDist	pe,pe,pe,pe,pe
+fu	a	(Lsi;IIILd;I)Ld;	entity,x,y,z,size,jumpSize	pe,pe,pe,pe,pe,pe
+fu	a	(III)Ld;	x,y,z	pe,pe,pe
+fu	a	(Lsi;IIILd;)I	entity,x,y,z,size	pe,pe,pe,pe,pe
+fu	a	(Ld;Ld;)Ldf;	from,to	inferred,inferred
+fv	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+fw	paint	(Ljava/awt/Graphics;)V	g	official
+fx	<init>	(Lfb;)V	level	inferred
+fx	a	(Lsi;)Leo;	e	inferred
+fx	<init>	(Lfb;DDD)V	level,xo,yo,zo	inferred,inferred,inferred,inferred
+fx	a	(Lsi;I)Z	source,dmg	inferred,inferred
+fx	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	inferred,inferred,inferred,inferred,inferred,inferred
+fx	a	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+fx	b	(Lnq;)V	entityTag	inferred
+fx	a	(Lnq;)V	tag	inferred
+fx	a	(Lgq;)Z	player	inferred
+fy	a	(IILns;)V	x,y,t	inferred,inferred,inferred
+fy	a	(IIIILns;)V	i,x,y,h,t	inferred,inferred,inferred,inferred,inferred
+fy	a	(I)Ljava/lang/String;	face	inferred
+fz	<init>	(Lfb;)V	level	pe
+fz	b	(Lnq;)V	entityTag	inferred
+fz	a	(Lnq;)V	tag	inferred
+fz	b	(Lsi;F)V	target,d	pe,pe
+fz	b	(Lsi;)V	source	inferred
+fz	a	(Lsi;F)V	target,d	pe,pe
+fz	a_	(F)F	a	pe
+fz	e	(I)V	dir	pe
+fz	a	(Lc;)V	lightning	inferred
+g	a	(Ljava/util/Random;)Lpc;	random	pe
+ga	a	(CI)V	ch,eventKey	official,official
+ga	a	(IIF)V	xm,ym,a	official,official,official
+ga	a	(III)V	x,y,buttonNum	official,official,official
+gb	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+gc	a	(I)I	count	official
+gc	a	(Ljava/nio/IntBuffer;)V	ib	official
+gc	b	(I)V	id	inferred
+gc	c	(I)Ljava/nio/ByteBuffer;	size	official
+gc	d	(I)Ljava/nio/IntBuffer;	size	official
+gc	e	(I)Ljava/nio/FloatBuffer;	size	official
+gd	a	(Ltr;Ltr;)I	s0,s1	inferred,inferred
+ge	<init>	(Lmx;)V	connection	official
+ge	a	(CI)V	eventCharacter,eventKey	official,official
+ge	a	(Lka;)V	button	official
+ge	a	(IIF)V	xm,ym,a	official,official,official
+gf	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+gf	a	(IIF)V	xm,ym,a	pe,pe,pe
+gf	a	(Lka;)V	button	pe
+gg	<init>	(Lfb;)V	level	inferred
+gg	b	(Lnq;)V	entityTag	inferred
+gg	a	(Lnq;)V	tag	inferred
+gg	b_	(F)F	a	inferred
+gg	a	(FF)F	a,offs	inferred,inferred
+gg	c	(F)F	a	inferred
+gg	c	(Lsi;F)V	e,dist	inferred,inferred
+gg	a	(Lsi;I)Z	source,dmg	inferred,inferred
+gg	a	(Lsi;F)V	target,d	inferred,inferred
+gg	a	(Lgq;)Z	player	inferred
+gg	a	(Z)V	tamed	inferred
+gg	a	(B)V	eventId	inferred
+gg	a	(Ljava/lang/String;)V	name	inferred
+gg	b	(Z)V	value	inferred
+gg	c	(Z)V	value	inferred
+gg	d	(Z)V	value	inferred
+gh	<init>	(Lsi;)V	e	pe
+gh	<init>	(IDDD)V	id,xd,yd,zd	pe,pe,pe,pe
+gh	a	(Ljava/io/DataInputStream;)V	dis	inferred
+gh	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+gh	a	(Ltd;)V	listener	inferred
+gi	<init>	(II)V	type,tex	pe,pe
+gi	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+gi	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+gi	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+gi	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+gi	c_	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+gj	<init>	(Ljf;Lfb;DDD)V	textures,level,x,y,z	inferred,inferred,inferred,inferred,inferred
+gj	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+gk	<init>	(I)V	id	pe
+gk	c	(I)Lgk;	icon	pe
+gk	d	(I)Lgk;	max	pe
+gk	a	(II)Lgk;	column,row	pe,pe
+gk	a	(I)I	auxValue	pe
+gk	b	(Liw;)I	item	inferred
+gk	a	(Liw;Lgq;Lfb;IIII)Z	itemInstance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+gk	a	(Liw;Lun;)F	itemInstance,tile	pe,pe
+gk	a	(Liw;Lfb;Lgq;)Liw;	itemInstance,level,player	pe,pe,pe
+gk	b	(I)I	auxValue	pe
+gk	a	(Z)Lgk;	isStackedByData	pe
+gk	e	(I)Lgk;	maxDamage	pe
+gk	a	(Liw;Llo;Llo;)Z	itemInstance,mob,attacker	inferred,inferred,inferred
+gk	a	(Liw;IIIILlo;)Z	itemInstance,tile,x,y,z,attacker	pe,pe,pe,pe,pe,inferred
+gk	a	(Lsi;)I	entity	pe
+gk	a	(Lun;)Z	tile	pe
+gk	a	(Liw;Llo;)V	itemInstance,mob	pe,pe
+gk	a	(Ljava/lang/String;)Lgk;	id	pe
+gk	a	(Liw;)Ljava/lang/String;	instance	pe
+gk	a	(Lgk;)Lgk;	craftingRemainingItem	pe
+gk	f	(I)I	data	inferred
+gk	a	(Liw;Lfb;Lsi;IZ)V	item,level,e,slot,selected	inferred,inferred,inferred,inferred,inferred
+gk	b	(Liw;Lfb;Lgq;)V	item,level,player	inferred,inferred,inferred
+gl	a	(Ljq;DDDFF)V	tile,x,y,z,rot,a	official,official,official,official,official,official
+gm	<init>	(I)V	id	pe
+gm	a	(I)I	itemAuxValue	inferred
+gm	b	(I)I	auxValue	pe
+gn	<init>	(Lls;III)V	container,slot,x,y	inferred,inferred,inferred,inferred
+gn	a	(Liw;)V	carried	inferred
+gn	b	(Liw;)Z	item	inferred
+gn	c	(Liw;)V	item	inferred
+gn	a	(I)Liw;	i	inferred
+go	<init>	(Liu;Lay;)V	inventory,trap	official,official
+go	a	(F)V	a	official
+gp	<init>	(Ljava/lang/String;Ljava/lang/String;)V	name,sessionId	official,official
+gq	<init>	(Lfb;)V	level	pe
+gq	j	(Lsi;)V	entity	pe
+gq	b	(Lsi;)V	source	pe
+gq	c	(Lsi;I)V	victim,score	pe,pe
+gq	a	(Liw;)V	item	pe
+gq	a	(Liw;Z)V	item,randomly	pe,pe
+gq	a	(Lhj;)V	thrownItem	pe
+gq	a	(Lun;)F	tile	pe
+gq	b	(Lun;)Z	tile	pe
+gq	a	(Lnq;)V	entityTag	pe
+gq	b	(Lnq;)V	entityTag	pe
+gq	a	(Lls;)V	container	pe
+gq	a	(III)V	x,y,z	pe,pe,pe
+gq	b	(Lsi;I)V	e,orgCount	pe,pe
+gq	a	(Lsi;I)Z	source,dmg	pe,pe
+gq	a	(Llo;Z)V	attacker,skipSitting	inferred,inferred
+gq	b	(I)V	dmg	inferred
+gq	a	(Lsf;)V	e	pe
+gq	a	(Lay;)V	trap	inferred
+gq	a	(Lya;)V	tileEntity	pe
+gq	c	(Lsi;)V	entity	pe
+gq	d	(Lsi;)V	entity	pe
+gq	b	(Liw;)V	item	inferred
+gq	b	(III)Lcu;	x,y,z	pe,pe,pe
+gq	e	(I)V	bedDirection	pe
+gq	a	(ZZZ)V	forcefulWakeUp,updateLevelList,saveRespawnPoint	pe,pe,pe
+gq	a	(Lfb;Lbp;)Lbp;	level,pos	inferred,inferred
+gq	b	(Ljava/lang/String;)V	messageId	pe
+gq	a	(Lbp;)V	respawnPosition	pe
+gq	a	(Lvj;)V	stat	inferred
+gq	a	(Lvj;I)V	stat,count	inferred,inferred
+gq	a_	(FF)V	xa,ya	pe,pe
+gq	i	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+gq	j	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+gq	b	(F)V	distance	inferred
+gq	a	(Llo;)V	mob	inferred
+gq	c	(Liw;)I	item	pe
+gr	a	(Ljava/lang/String;)Ljava/lang/String;	description	inferred
+gs	a	([Ljava/lang/Object;)Ljava/lang/String;	pathElements	inferred
+gs	b	([Ljava/lang/Object;)Ljava/util/List;	pathElements	inferred
+gs	a	(Ljp;Lgs;[Ljava/lang/Object;)Ljava/lang/Object;	value,node,pathElements	inferred,inferred,inferred
+gt	<init>	(Lkk;F)V	model,shadow	official,official
+gt	a	(Lkk;)V	armor	official
+gt	a	(Llo;DDDFF)V	mob,x,y,z,rot,a	official,official,official,official,official,official
+gt	b	(Llo;DDD)V	mob,x,y,z	pe,pe,pe,pe
+gt	a	(Llo;FFF)V	mob,bob,bodyRot,a	official,official,official,official
+gt	d	(Llo;F)F	mob,a	official,official
+gt	c	(Llo;F)F	mob,a	official,official
+gt	b	(Llo;F)V	mob,a	official,official
+gt	b	(Llo;IF)Z	mob,layer,a	inferred,inferred,inferred
+gt	a	(Llo;IF)Z	mob,layer,a	official,official,official
+gt	a	(Llo;)F	mob	official
+gt	a	(Llo;FF)I	mob,br,a	official,official,official
+gt	a	(Llo;F)V	mob,a	official,official
+gt	a	(Llo;DDD)V	mob,x,y,z	pe,pe,pe,pe
+gt	a	(Llo;Ljava/lang/String;DDDI)V	mob,name,x,y,z,maxDist	pe,pe,pe,pe,pe,pe
+gv	<init>	(IIIILiw;)V	x,y,z,face,item	pe,pe,pe,pe,pe
+gv	a	(Ljava/io/DataInputStream;)V	dis	inferred
+gv	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+gv	a	(Ltd;)V	listener	inferred
+gw	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+gw	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+gx	<init>	(Lfb;)V	level	pe
+gx	a	(Lsi;I)Z	sourceEntity,dmg	pe,pe
+gx	a	(Lsi;F)V	target,distance	pe,pe
+gx	a	(III)F	x,y,z	pe,pe,pe
+gx	b	(Lnq;)V	entityTag	inferred
+gx	a	(Lnq;)V	tag	inferred
+gy	a	(Lhi;)V	r	inferred
+gz	<init>	(II)V	id,tex	pe,pe
+gz	a	(I)I	face	pe
+gz	a	(Ljava/util/Random;)I	random	pe
+h	a	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+h	b	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+h	c	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+h	a	(Ljava/lang/String;)Ljava/io/InputStream;	name	official
+ha	<init>	(Lwk;)V	levelStorage	inferred
+ha	a	(Ljava/lang/Class;Ljava/lang/String;)Lhk;	clazz,id	inferred,inferred
+ha	a	(Ljava/lang/String;Lhk;)V	id,savedData	inferred,inferred
+ha	a	(Lhk;)V	savedData	inferred
+ha	a	(Ljava/lang/String;)I	id	inferred
+hb	<init>	(Ljz;DD)V	biome,temperature,downfall	inferred,inferred,inferred
+hb	a	(Lyo;)Ljz;	chunk	inferred
+hb	a	(II)Ljz;	x,z	inferred,inferred
+hb	b	(II)D	x,z	inferred,inferred
+hb	a	(IIII)[Ljz;	x,z,w,h	inferred,inferred,inferred,inferred
+hb	a	([DIIII)[D	temperatures,x,z,w,h	inferred,inferred,inferred,inferred,inferred
+hb	a	([Ljz;IIII)[Ljz;	biomes,x,z,w,h	inferred,inferred,inferred,inferred,inferred
+hc	<init>	(II)V	id,tex	pe,pe
+hc	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+hc	a	(II)I	face,data	inferred,inferred
+hc	c	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+hc	b	(I)I	data	pe
+hd	<init>	(Ljava/lang/String;)V	salt	inferred
+hd	a	(Ljava/lang/String;)Ljava/lang/String;	str	inferred
+he	a	(Ljava/io/DataInputStream;)V	dis	inferred
+he	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+he	a	(Ltd;)V	listener	inferred
+hf	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+hf	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+hg	<init>	(Ljava/io/File;)V	dir	inferred
+hg	a	(Ljava/lang/String;Z)Lwk;	levelId,createPlayerDir	inferred,inferred
+hg	a	(Ljava/lang/String;)Z	levelId	inferred
+hg	a	(Ljava/lang/String;Lxr;)Z	levelId,progress	inferred,inferred
+hg	a	(Ljava/io/File;Ljava/util/ArrayList;Ljava/util/ArrayList;)V	dir,chunkFiles,folders	inferred,inferred,inferred
+hg	a	(Ljava/io/File;Ljava/util/ArrayList;IILxr;)V	dir,chunkFiles,progress,total,progressListener	inferred,inferred,inferred,inferred,inferred
+hg	a	(Ljava/util/ArrayList;IILxr;)V	folders,progress,total,progressListener	inferred,inferred,inferred,inferred
+hh	a	(Ljava/io/File;II)Ljava/lang/String;	workDir,width,height	official,official,official
+hi	a	(Liw;[Ljava/lang/Object;)V	item,args	inferred,inferred
+hi	b	(Liw;[Ljava/lang/Object;)V	item,args	inferred,inferred
+hi	a	(Lmm;)Liw;	craftSlots	pe
+hj	<init>	(Lfb;DDDLiw;)V	level,x,y,z,item	pe,pe,pe,pe,pe
+hj	<init>	(Lfb;)V	level	pe
+hj	a	(I)V	dmg	pe
+hj	a	(Lsi;I)Z	source,damage	pe,pe
+hj	b	(Lnq;)V	entityTag	pe
+hj	a	(Lnq;)V	tag	pe
+hj	b	(Lgq;)V	player	pe
+hk	<init>	(Ljava/lang/String;)V	id	inferred
+hk	a	(Lnq;)V	tag	inferred
+hk	b	(Lnq;)V	tag	inferred
+hk	a	(Z)V	dirty	inferred
+hl	<init>	([B)V	data	inferred
+hl	a	(Ljava/io/DataOutput;)V	dos	pe
+hl	a	(Ljava/io/DataInput;)V	dis	pe
+hm	<init>	(I)V	slot	inferred
+hm	a	(Ljava/io/DataInputStream;)V	dis	inferred
+hm	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+hm	a	(Ltd;)V	listener	inferred
+hn	<init>	(Lls;Lls;)V	inventory,container	official,official
+hn	a	(F)V	a	official
+ho	a	(Ltd;)V	listener	inferred
+ho	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ho	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+hp	a	(Ljava/lang/String;Ljava/io/File;)Lbg;	name,file	official,official
+hp	a	(Ljava/lang/String;)Lbg;	name	official
+hr	a	(I)Lhr;	id	inferred
+hs	<init>	(ILlj;)V	id,material	pe,pe
+hs	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+ht	a	(Lqk;)V	simpleContainer	inferred
+hu	a	([I)V	newPixels	inferred
+hv	a	(Ljava/io/Reader;)Lqa;	reader	inferred
+hv	a	(Ljava/lang/String;)Lqa;	json	inferred
+hx	a	([I)V	newPixels	inferred
+hx	a	(DD)I	temperature,downfall	inferred,inferred
+hy	<init>	(FFFFF)V	x,y,z,u,v	official,official,official,official,official
+hy	a	(FF)Lhy;	u,v	official,official
+hy	<init>	(Lhy;FF)V	vertex,u,v	official,official,official
+hy	<init>	(Lbr;FF)V	pos,u,v	official,official,official
+i	<init>	(Ljp;Ljp;)V	parentJsonNodeSelector,childJsonNodeSelector	inferred,inferred
+i	a	(Ljava/lang/Object;)Z	jsonNode	inferred
+i	b	(Ljava/lang/Object;)Ljava/lang/Object;	jsonNode	inferred
+ia	<init>	(Ldu;)V	menu	inferred
+ia	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+ia	a	(F)V	a	inferred
+ia	a	(Lgn;)V	slot	inferred
+ia	a	(II)Lgn;	x,y	inferred,inferred
+ia	a	(Lgn;II)Z	slot,xm,ym	inferred,inferred,inferred
+ia	a	(III)V	x,y,buttonNum	inferred,inferred,inferred
+ia	b	(III)V	x,y,buttonNum	inferred,inferred,inferred
+ia	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+ib	<init>	(I)V	id	inferred
+ib	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+id	<init>	(Z)V	onGround	inferred
+id	a	(Ltd;)V	listener	inferred
+id	a	(Ljava/io/DataInputStream;)V	dis	inferred
+id	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ie	a	(IIIFBI)V	x,y,z,radius,axis,tile	inferred,inferred,inferred,inferred,inferred,inferred
+ie	a	(I)F	y	inferred
+ie	b	(I)F	y	inferred
+ie	a	(III)V	x,y,z	inferred,inferred,inferred
+ie	a	([I[II)V	start,end,tile	inferred,inferred,inferred
+ie	c	(I)Z	y	inferred
+ie	a	([I[I)I	start,end	inferred,inferred
+ie	a	(DDD)V	v1,v2,v3	inferred,inferred,inferred
+ie	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+if	<init>	(Lfb;)V	level	pe
+if	a	(Lsi;F)V	target,d	pe,pe
+if	b	(Lsi;F)V	target,d	pe,pe
+if	a	(III)F	x,y,z	pe,pe,pe
+if	a	(Ldf;)V	path	pe
+if	c	(Lsi;)V	attacker	pe
+ig	a	(Ljava/io/DataOutput;)V	dos	inferred
+ig	a	(Ljava/io/DataInput;)V	dis	inferred
+ig	a	(Ljava/lang/String;)Lig;	name	pe
+ig	b	(Ljava/io/DataInput;)Lig;	dis	pe
+ig	a	(Lig;Ljava/io/DataOutput;)V	tag,dos	pe,pe
+ig	a	(B)Lig;	type	pe
+ig	b	(B)Ljava/lang/String;	type	pe
+ih	<init>	(Lnet/minecraft/client/Minecraft;Ljava/io/File;)V	minecraft,workingDirectory	official,official
+ih	a	(Lh;)Z	skin	official
+ii	<init>	(F)V	g	pe
+ii	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ii	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ij	<init>	(Lfb;DDDFFF)V	level,x,y,z,r,g,b	official,inferred,inferred,inferred,inferred,inferred,inferred
+ij	<init>	(Lfb;DDDFFFF)V	level,x,y,z,rCol,gCol,bCol,scale	pe,pe,pe,pe,pe,pe,pe,pe
+ij	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+ik	a	(F)F	i	inferred
+ik	b	(F)F	i	inferred
+ik	c	(F)F	x	inferred
+ik	a	(D)F	x	inferred
+ik	d	(F)I	v	inferred
+ik	b	(D)I	v	inferred
+ik	e	(F)F	v	inferred
+ik	a	(DD)D	a,b	inferred,inferred
+ik	a	(II)I	a,b	inferred,inferred
+ik	a	(Ljava/lang/String;)Z	s	inferred
+im	<init>	(Lkk;F)V	model,shadow	official,official
+im	a	(Lwn;DDDFF)V	mob,x,y,z,rot,a	official,official,official,official,official,official
+im	a	(Lwn;F)F	mob,a	official,official
+io	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+ip	<init>	(II[Liw;Liw;)V	width,height,recipeItems,result	inferred,inferred,inferred,inferred
+ip	a	(Lmm;)Z	craftSlots	inferred
+ip	a	(Lmm;IIZ)Z	craftSlots,xOffs,yOffs,xFlip	inferred,inferred,inferred,inferred
+ip	b	(Lmm;)Liw;	craftingContainer	inferred
+iq	<init>	(Liu;Lfb;III)V	inventory,level,x,y,z	inferred,inferred,inferred,inferred,inferred
+iq	a	(Lls;)V	container	inferred
+iq	a	(Lgq;)V	player	inferred
+iq	b	(Lgq;)Z	player	inferred
+iq	a	(I)Liw;	slotIndex	inferred
+ir	<init>	(Ljava/lang/String;)V	id	inferred
+ir	a	(Lnq;)V	tag	inferred
+ir	b	(Lnq;)V	tag	inferred
+ir	a	(Lgq;Liw;)V	player,item	inferred,inferred
+ir	a	(III)V	x,y0,y1	inferred,inferred,inferred
+ir	a	([B)V	data	inferred
+is	a	(IZ)V	item,doubleClick	inferred,inferred
+is	a_	(I)Z	item	inferred
+is	a	(IILns;)V	x,y,t	inferred,inferred,inferred
+is	a	(II)V	headerMouseX,headerMouseY	inferred,inferred
+is	b	(I)Ltr;	i	inferred
+is	a	(I)Ljava/lang/String;	face	inferred
+is	a	(Ltr;IIZ)V	stat,x,y,bright	inferred,inferred,inferred,inferred
+is	b	(II)V	mouseX,mouseY	inferred,inferred
+is	a	(Ltr;II)V	stat,xm,ym	inferred,inferred,inferred
+is	c	(I)V	sortColumn	inferred
+it	a	(Ltd;)V	listener	inferred
+it	a	(Ljava/io/DataInputStream;)V	dis	inferred
+it	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+iu	<init>	(Lgq;)V	player	pe
+iu	f	(I)I	tileId	inferred
+iu	d	(Liw;)I	item	inferred
+iu	a	(IZ)V	tileId,creative	inferred,inferred
+iu	b	(I)V	wheel	inferred
+iu	e	(Liw;)I	itemInstance	inferred
+iu	c	(I)Z	type	inferred
+iu	a	(Liw;)Z	item	pe
+iu	a	(II)Liw;	slot,count	inferred,inferred
+iu	a	(ILiw;)V	slot,item	inferred,inferred
+iu	a	(Lun;)F	tile	pe
+iu	a	(Lsk;)Lsk;	listTag	inferred
+iu	b	(Lsk;)V	inventoryList	inferred
+iu	d_	(I)Liw;	slot	inferred
+iu	a	(Lsi;)I	entity	pe
+iu	b	(Lun;)Z	tile	pe
+iu	d	(I)Liw;	layer	inferred
+iu	e	(I)V	i	inferred
+iu	b	(Liw;)V	carried	inferred
+iu	a_	(Lgq;)Z	player	pe
+iu	c	(Liw;)Z	b	inferred
+iv	<init>	(Lse;Lkr;Ljf;)V	font,options,textures	inferred,inferred,inferred
+iv	a	(Lgq;Ljf;Lir;)V	player,textures,data	inferred,inferred,inferred
+iw	<init>	(Lun;)V	tile	pe
+iw	<init>	(Lun;I)V	tile,count	pe,pe
+iw	<init>	(Lun;II)V	tile,count,auxValue	pe,pe,pe
+iw	<init>	(Lgk;)V	item	pe
+iw	<init>	(Lgk;I)V	item,count	pe,pe
+iw	<init>	(Lgk;II)V	item,count,auxValue	pe,pe,pe
+iw	<init>	(III)V	id,count,damage	pe,pe,pe
+iw	<init>	(Lnq;)V	compoundTag	inferred
+iw	a	(I)Liw;	count	pe
+iw	a	(Lgq;Lfb;IIII)Z	player,level,x,y,z,face	pe,pe,pe,pe,pe,pe
+iw	a	(Lun;)F	tile	pe
+iw	a	(Lfb;Lgq;)Liw;	level,player	pe,pe
+iw	a	(Lnq;)Lnq;	compoundTag	pe
+iw	b	(Lnq;)V	compoundTag	pe
+iw	b	(I)V	value	pe
+iw	a	(ILsi;)V	i,e	pe,inferred
+iw	a	(Llo;Lgq;)V	mob,player	pe,inferred
+iw	a	(IIIILgq;)V	tile,x,y,z,player	pe,pe,pe,pe,inferred
+iw	a	(Lsi;)I	entity	pe
+iw	b	(Lun;)Z	tile	pe
+iw	a	(Lgq;)V	player	pe
+iw	a	(Llo;)V	mob	pe
+iw	a	(Liw;Liw;)Z	a,b	pe,pe
+iw	c	(Liw;)Z	b	pe
+iw	a	(Liw;)Z	b	pe
+iw	a	(Lfb;Lsi;IZ)V	level,e,slot,selected	inferred,inferred,inferred,inferred
+iw	b	(Lfb;Lgq;)V	level,player	inferred,inferred
+iw	b	(Liw;)Z	b	inferred
+ix	<init>	(Ljava/lang/String;)V	value	inferred
+ix	equals	(Ljava/lang/Object;)Z	that	inferred
+iy	<init>	(II)V	id,tex	inferred,inferred
+iy	c	(I)Z	tile	inferred
+iy	a	(II)I	face,data	inferred,inferred
+iy	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+iz	a	(Ljava/lang/Class;Ljava/lang/String;I)V	clazz,id,idNum	inferred,inferred,inferred
+iz	a	(Ljava/lang/String;Lfb;)Lsi;	tag,level	inferred,inferred
+iz	a	(Lnq;Lfb;)Lsi;	tag,level	inferred,inferred
+iz	a	(ILfb;)Lsi;	id,level	inferred,inferred
+iz	a	(Lsi;)I	e	inferred
+iz	b	(Lsi;)Ljava/lang/String;	e	inferred
+j	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+ja	<init>	(Lfb;J)V	level,seed	inferred,inferred
+ja	a	(II[B[Ljz;[D)V	xOffs,zOffs,blocks,biomes,temperatures	inferred,inferred,inferred,inferred,inferred
+ja	a	(II[B[Ljz;)V	xOffs,zOffs,blocks,biomes	inferred,inferred,inferred,inferred
+ja	c	(II)Lli;	x,z	inferred,inferred
+ja	b	(II)Lli;	x,z	inferred,inferred
+ja	a	([DIIIIII)[D	buffer,x,y,z,xSize,ySize,zSize	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+ja	a	(II)Z	x,z	inferred,inferred
+ja	a	(Lcj;II)V	parent,xt,zt	inferred,inferred,inferred
+ja	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+jb	a	(Los;DDDF)V	entity,x,y,z,a	pe,pe,pe,pe,pe
+jb	a	(Ljava/lang/String;)V	resourceName	official
+jb	a	(Llh;)V	tileEntityRenderDispatcher	official
+jc	a	(Ljava/io/DataInputStream;)V	dis	inferred
+jc	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+jc	a	(Ltd;)V	listener	inferred
+je	a	([I)V	newPixels	inferred
+je	a	(DD)I	temperature,downfall	inferred,inferred
+jf	<init>	(Lih;Lkr;)V	skins,options	official,official
+jf	a	(Ljava/lang/String;)[I	resourceName	inferred
+jf	b	(Ljava/awt/image/BufferedImage;)[I	img	inferred
+jf	a	(Ljava/awt/image/BufferedImage;[I)[I	img,pixels	inferred,inferred
+jf	b	(Ljava/lang/String;)I	resourceName	official
+jf	c	(Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;	source	official
+jf	a	(Ljava/awt/image/BufferedImage;)I	img	official
+jf	a	(Ljava/awt/image/BufferedImage;I)V	img,id	official,official
+jf	a	([IIII)V	rawPixels,w,h,id	inferred,inferred,inferred,official
+jf	a	(I)V	id	official
+jf	a	(Ljava/lang/String;Ljava/lang/String;)I	url,backup	official,official
+jf	a	(Ljava/lang/String;Lnb;)Lei;	url,processor	official,official
+jf	c	(Ljava/lang/String;)V	url	official
+jf	a	(Lav;)V	dynamicTexture	official
+jf	a	(II)I	c0,c1	official,official
+jf	b	(II)I	c0,c1	official,official
+jf	a	(Ljava/io/InputStream;)Ljava/awt/image/BufferedImage;	in	official
+jf	b	(I)V	id	official
+jh	<init>	(Lcy;Ljava/lang/String;)V	lastScreen,levelId	inferred,inferred
+jh	a	(Lka;)V	button	inferred
+jh	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+jh	a	(III)V	x,y,buttonNum	inferred,inferred,inferred
+jh	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+ji	a	(Ljava/lang/String;I)[Lvj;	id,baseId	inferred,inferred
+ji	a	([Lvj;Ljava/lang/String;III)[Lvj;	stats,id,baseId,from,to	inferred,inferred,inferred,inferred,inferred
+ji	b	([Lvj;Ljava/lang/String;III)[Lvj;	stats,id,baseId,from,to	inferred,inferred,inferred,inferred,inferred
+ji	a	([Lvj;)V	stats	inferred
+ji	a	([Lvj;II)V	stats,from,to	inferred,inferred,inferred
+ji	a	(I)Lvj;	id	inferred
+jj	<init>	(Llo;)V	mob	pe
+jj	a	(Ljava/io/DataInputStream;)V	dis	inferred
+jj	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+jj	a	(Ltd;)V	listener	inferred
+jl	<init>	(Lsi;)V	player	official
+jl	a	(Ldi;Ldi;)I	c0,c1	official,official
+jm	<init>	(IILlj;Z)V	id,tex,material,allowSame	pe,pe,pe,pe
+jm	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+jn	<init>	(II)V	id,tex	pe,pe
+jn	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+jn	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+jn	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+jn	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+jn	h	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+jn	a	(Lfb;Lgq;IIII)V	level,player,x,y,z,data	pe,pe,pe,pe,pe,pe
+jn	a	(ILjava/util/Random;)I	data,random	pe,pe
+jn	a	(Ljava/util/Random;)I	random	pe
+jn	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+jn	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+jo	d_	(I)Liw;	slot	pe
+jo	a	(II)Liw;	slot,count	inferred,inferred
+jo	a	(ILiw;)V	slot,item	inferred,inferred
+jo	a	(Lnq;)V	base	pe
+jo	b	(Lnq;)V	base	pe
+jo	a_	(Lgq;)Z	player	pe
+jp	<init>	(Lyf;)V	valueGetter	inferred
+jp	a	(Ljava/lang/Object;)Z	jsonNode	inferred
+jp	b	(Ljava/lang/Object;)Ljava/lang/Object;	argument	inferred
+jp	a	(Ljp;)Ljp;	childJsonNodeSelector	inferred
+jq	<init>	(Lfb;)V	level	pe
+jq	<init>	(Lfb;DDDI)V	level,x,y,z,tile	pe,pe,pe,pe,pe
+jq	b	(Lnq;)V	tag	pe
+jq	a	(Lnq;)V	tag	pe
+jr	<init>	(IIIII)V	action,x,y,z,face	pe,pe,pe,pe,pe
+jr	a	(Ljava/io/DataInputStream;)V	dis	inferred
+jr	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+jr	a	(Ltd;)V	listener	inferred
+js	<init>	(II)V	id,tex	pe,pe
+js	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+js	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+jt	e	(I)I	h	inferred
+jt	a	(II)I	hash,length	inferred,inferred
+jt	a	(I)Ljava/lang/Object;	key	inferred
+jt	a	(ILjava/lang/Object;)V	key,value	inferred,inferred
+jt	f	(I)V	newCapacity	inferred
+jt	a	([Lwd;)V	newTable	inferred
+jt	b	(I)Ljava/lang/Object;	key	inferred
+jt	c	(I)Lwd;	key	inferred
+jt	a	(IILjava/lang/Object;I)V	hash,key,value,bucketIndex	inferred,inferred,inferred,inferred
+ju	a	(Lhi;)V	r	inferred
+jv	a	(Ljava/io/DataInputStream;)V	dis	inferred
+jv	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+jv	a	(Ltd;)V	listener	inferred
+jw	a	([Ljava/lang/Object;)Ljp;	pathElements	inferred
+jw	b	([Ljava/lang/Object;)Ljp;	pathElements	inferred
+jw	c	([Ljava/lang/Object;)Ljp;	pathElements	inferred
+jw	a	(Ljava/lang/String;)Ljp;	fieldName	inferred
+jw	a	(Lpw;)Ljp;	fieldName	inferred
+jw	b	(Ljava/lang/String;)Ljp;	fieldName	inferred
+jw	a	(I)Ljp;	index	inferred
+jw	b	(I)Ljp;	index	inferred
+jw	a	([Ljava/lang/Object;Ljp;)Ljp;	pathElements,parentSelector	inferred,inferred
+jw	a	(Ljp;Ljp;)Ljp;	parent,child	inferred,inferred
+jx	a	(Ljava/io/DataInputStream;)V	dis	inferred
+jx	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+jx	a	(Ltd;)V	listener	inferred
+jy	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+jy	<init>	(Lfb;DDDDDDF)V	level,x,y,z,xa,ya,za,scale	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+jy	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+jz	a	(Ljava/util/Random;)Lpc;	random	pe
+jz	a	(Ljava/lang/String;)Ljz;	name	pe
+jz	a	(I)Ljz;	leafColor	pe
+jz	b	(I)Ljz;	color	pe
+jz	a	(DD)Ljz;	temperature,downfall	pe,pe
+jz	a	(FF)Ljz;	temperature,downfall	pe,pe
+jz	a	(F)I	temp	pe
+jz	a	(Llg;)Ljava/util/List;	category	pe
+k	<init>	(II)V	id,tex	pe,pe
+k	a	(I)I	face	pe
+ka	<init>	(IIILjava/lang/String;)V	id,x,y,msg	official,official,official,official
+ka	<init>	(IIIIILjava/lang/String;)V	id,x,y,w,h,msg	official,official,official,official,official,official
+ka	a	(Z)I	hovered	official
+ka	a	(Lnet/minecraft/client/Minecraft;II)V	minecraft,xm,ym	official,official,official
+ka	b	(Lnet/minecraft/client/Minecraft;II)V	minecraft,xm,ym	official,official,official
+ka	a	(II)V	mx,my	official,official
+ka	c	(Lnet/minecraft/client/Minecraft;II)Z	minecraft,mx,my	official,official,official
+ke	a	(IZZLjava/lang/Class;)V	id,toClient,toServer,clazz	inferred,inferred,inferred,inferred
+ke	a	(I)Lke;	id	inferred
+ke	a	(Ljava/io/DataInputStream;Z)Lke;	dis,isServer	inferred,inferred
+ke	a	(Lke;Ljava/io/DataOutputStream;)V	packet,dos	inferred,inferred
+ke	a	(Ljava/lang/String;Ljava/io/DataOutputStream;)V	str,dos	inferred,inferred
+ke	a	(Ljava/io/DataInputStream;I)Ljava/lang/String;	dis,maxLength	inferred,inferred
+ke	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ke	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ke	a	(Ltd;)V	listener	inferred
+kg	a	(Lgs;)Z	jsonNode	inferred
+kh	a	(Lcd;DDDFF)V	snowball,x,y,z,rot,a	official,official,official,official,official,official
+ki	<init>	(I)V	id	pe
+ki	a	(I)I	itemAuxValue	pe
+ki	a	(Liw;)Ljava/lang/String;	itemInstance	pe
+ki	a	(Liw;Lgq;Lfb;IIII)Z	itemInstance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+ki	a	(Liw;Llo;)V	itemInstance,mob	pe,pe
+kk	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+kk	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+kk	a	(Llo;FFF)V	mob,time,r,a	pe,pe,pe,pe
+kn	<init>	(Ljava/util/Map;)V	fields	inferred
+kn	equals	(Ljava/lang/Object;)Z	that	inferred
+ko	<init>	(I)V	id	inferred
+ko	a	(Lxf;IIII)I	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+ko	a	(I)I	face	inferred
+ko	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+ko	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+kp	<init>	(I)V	tile	inferred
+kp	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+kq	<init>	(Lnet/minecraft/client/Minecraft;)V	mc	official
+kr	<init>	(Lnet/minecraft/client/Minecraft;Ljava/io/File;)V	minecraft,workingDirectory	pe,inferred
+kr	a	(I)Ljava/lang/String;	i	pe
+kr	b	(I)Ljava/lang/String;	i	pe
+kr	a	(II)V	i,key	pe,pe
+kr	a	(Lhr;F)V	item,value	pe,pe
+kr	a	(Lhr;I)V	option,dir	pe,pe
+kr	a	(Lhr;)F	item	pe
+kr	b	(Lhr;)Z	item	pe
+kr	c	(Lhr;)Ljava/lang/String;	item	pe
+kr	a	(Ljava/lang/String;)F	value	inferred
+ks	a	(Lds;)V	screenParticleEngine	inferred
+kt	d	(II)V	xCenter,yCenter	inferred,inferred
+kt	e	(II)Z	x,z	pe,pe
+kt	a	(II)Z	x,z	pe,pe
+kt	c	(II)Lli;	x,z	pe,pe
+kt	b	(II)Lli;	x,z	pe,pe
+kt	f	(II)Lli;	x,z	pe,pe
+kt	a	(Lli;)V	levelChunk	pe
+kt	b	(Lli;)V	levelChunk	pe
+kt	a	(Lcj;II)V	parent,x,z	pe,pe,pe
+kt	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+ku	a	(Ldr;Ldr;)I	r0,r1	inferred,inferred
+kw	<init>	(ILbs;)V	id,tier	pe,pe
+kw	a	(Liw;Lgq;Lfb;IIII)Z	itemInstance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+kz	<init>	(Ljava/io/File;)V	baseDir	inferred
+kz	a	(Lfb;II)Lli;	level,x,z	inferred,inferred,inferred
+kz	a	(Lfb;Lli;)V	level,levelChunk	inferred,inferred
+kz	b	(Lfb;Lli;)V	level,levelChunk	inferred,inferred
+l	a	(Lfz;F)V	mob,a	official,official
+l	a	(Lfz;FF)I	mob,br,a	official,official,official
+l	a	(Lfz;IF)Z	mob,layer,a	inferred,inferred,inferred
+l	b	(Lfz;IF)Z	mob,layer,a	inferred,inferred,inferred
+la	<init>	(ILlj;)V	id,material	pe,pe
+la	a	(II)I	face,data	inferred,inferred
+la	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+la	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+la	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+la	c	(I)V	compositeData	pe
+la	b	(Lfb;IIILgq;)V	level,x,y,z,player	pe,pe,pe,pe,pe
+la	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+la	a	(Lfb;IIIZ)V	level,x,y,z,shouldOpen	pe,pe,pe,pe,pe
+la	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+la	a	(ILjava/util/Random;)I	data,random	pe,pe
+la	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b	pe,pe,pe,pe,pe,pe
+la	d	(I)I	data	inferred
+la	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+la	e	(I)Z	data	inferred
+lb	a	(Ld;)Ld;	node	pe
+lb	a	(Ld;F)V	node,newCost	pe,pe
+lb	a	(I)V	idx	pe
+lb	b	(I)V	idx	pe
+lc	<init>	(Lnet/minecraft/client/Minecraft;IIIII)V	minecraft,width,height,y0,y1,itemHeight	pe,pe,pe,pe,pe,pe
+lc	a	(Z)V	renderSelection	pe
+lc	a	(ZI)V	renderHeader,headerHeight	pe,pe
+lc	a	(IZ)V	item,doubleClick	pe,pe
+lc	a_	(I)Z	item	pe
+lc	a	(IIIILns;)V	i,x,y,h,t	pe,pe,pe,pe,pe
+lc	a	(IILns;)V	x,y,t	pe,pe,pe
+lc	a	(II)V	headerMouseX,headerMouseY	pe,pe
+lc	b	(II)V	mouseX,mouseY	pe,pe
+lc	c	(II)I	x,y	pe,pe
+lc	a	(Ljava/util/List;II)V	buttons,upId,downId	inferred,inferred,inferred
+lc	a	(Lka;)V	button	inferred
+lc	a	(IIF)V	xm,ym,a	pe,pe,pe
+lc	a	(IIII)V	y0,y1,a0,a1	inferred,inferred,pe,pe
+ld	a	(Ljava/io/DataInput;)V	dis	inferred
+ld	a	(Ljava/io/DataOutput;)V	dos	inferred
+le	<init>	(Lfb;II)V	level,x,z	pe,pe,pe
+le	<init>	(Lfb;[BII)V	level,blocks,x,z	pe,pe,pe,pe
+le	a	(II)Z	x,z	pe,pe
+le	b	(II)I	x,z	pe,pe
+le	a	(III)I	x,y,z	pe,pe,pe
+le	a	(IIIII)Z	x,y,z,tile,data	pe,pe,pe,pe,pe
+le	a	(IIII)Z	x,y,z,tile	pe,pe,pe,pe
+le	b	(III)I	x,y,z	pe,pe,pe
+le	b	(IIII)V	x,y,z,val	pe,pe,pe,pe
+le	a	(Ldz;III)I	layer,x,y,z	pe,pe,pe,pe
+le	a	(Ldz;IIII)V	layer,x,y,z,brightness	pe,pe,pe,pe,pe
+le	c	(IIII)I	x,y,z,skyDampen	pe,pe,pe,pe
+le	a	(Lsi;)V	e	pe
+le	b	(Lsi;)V	e	pe
+le	a	(Lsi;I)V	e,yc	pe,pe
+le	c	(III)Z	x,y,z	pe,pe,pe
+le	d	(III)Los;	x,y,z	inferred,inferred,inferred
+le	a	(Los;)V	te	inferred
+le	a	(IIILos;)V	x,y,z,tileEntity	inferred,inferred,inferred,inferred
+le	e	(III)V	x,y,z	inferred,inferred,inferred
+le	a	(Lsi;Leo;Ljava/util/List;)V	except,bb,es	pe,pe,pe
+le	a	(Ljava/lang/Class;Leo;Ljava/util/List;)V	except,bb,list	inferred,inferred,inferred
+le	a	(Z)Z	force	inferred
+le	a	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p	pe,pe,pe,pe,pe,pe,pe,pe
+le	a	(J)Ljava/util/Random;	l	pe
+lf	<init>	(Ljava/io/Reader;)V	in	inferred
+lf	a	(C)V	c	inferred
+lf	a	([C)V	resultCharArray	inferred
+lf	b	([C)I	buffer	inferred
+lf	a	(I)V	result	inferred
+lh	a	(Ljava/lang/Class;)Ljb;	e	official
+lh	a	(Los;)Z	e	official
+lh	b	(Los;)Ljb;	e	official
+lh	a	(Lfb;Ljf;Lse;Llo;F)V	level,textures,font,player,a	pe,pe,pe,pe,pe
+lh	a	(Los;F)V	e,a	official,official
+lh	a	(Los;DDDF)V	entity,x,y,z,a	official,official,official,official,official
+li	<init>	(Lfb;II)V	level,x,z	pe,pe,pe
+li	<init>	(Lfb;[BII)V	level,blocks,x,z	pe,pe,pe,pe
+li	a	(II)Z	x,z	pe,pe
+li	b	(II)I	x,z	pe,pe
+li	c	(II)V	x,z	pe,pe
+li	f	(III)V	x,z,source	pe,pe,pe
+li	g	(III)V	x,yStart,z	pe,pe,pe
+li	a	(III)I	x,y,z	pe,pe,pe
+li	a	(IIIII)Z	x,y,z,tile,data	pe,pe,pe,pe,pe
+li	a	(IIII)Z	x,y,z,tile	pe,pe,pe,pe
+li	b	(III)I	x,y,z	pe,pe,pe
+li	b	(IIII)V	x,y,z,val	pe,pe,pe,pe
+li	a	(Ldz;III)I	layer,x,y,z	pe,pe,pe,pe
+li	a	(Ldz;IIII)V	layer,x,y,z,brightness	pe,pe,pe,pe,pe
+li	c	(IIII)I	x,y,z,skyDampen	pe,pe,pe,pe
+li	a	(Lsi;)V	e	pe
+li	b	(Lsi;)V	e	pe
+li	a	(Lsi;I)V	e,yc	pe,pe
+li	c	(III)Z	x,y,z	pe,pe,pe
+li	d	(III)Los;	x,y,z	pe,pe,pe
+li	a	(Los;)V	te	pe
+li	a	(IIILos;)V	x,y,z,tileEntity	pe,pe,pe,pe
+li	e	(III)V	x,y,z	pe,pe,pe
+li	a	(Lsi;Leo;Ljava/util/List;)V	except,bb,es	pe,pe,pe
+li	a	(Ljava/lang/Class;Leo;Ljava/util/List;)V	except,bb,list	inferred,pe,pe
+li	a	(Z)Z	force	pe
+li	a	([BIIIIIII)I	data,x0,y0,z0,x1,y1,z1,p	pe,pe,pe,pe,pe,pe,pe,pe
+li	a	(J)Ljava/util/Random;	l	pe
+lj	<init>	(Ldv;)V	tint	inferred
+lk	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+lk	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ll	<init>	(I)V	id	pe
+ll	a	(Liw;Lgq;Lfb;IIII)Z	itemInstance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+lm	<init>	(Lcy;)V	lastScreen	official
+lm	a	(Lka;)V	button	official
+lm	a	(Ljava/lang/String;I)I	str,def	official,official
+lm	a	(CI)V	ch,eventKey	official,official
+lm	a	(III)V	x,y,buttonNum	inferred,inferred,inferred
+lm	a	(IIF)V	xm,ym,a	official,official,official
+ln	<init>	(Lkr;)V	options	official
+ln	a	(IZ)V	key,state	official,official
+ln	a	(Lgq;)V	player	official
+lo	<init>	(Lfb;)V	level	pe
+lo	e	(Lsi;)Z	target	pe
+lo	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	pe,pe,pe,pe,pe,pe
+lo	b	(FF)V	w,h	pe,pe
+lo	c	(I)V	heal	pe
+lo	a	(Lsi;I)Z	source,dmg	pe,pe
+lo	b	(I)V	dmg	pe
+lo	a	(Lsi;IDD)V	source,dmg,xd,zd	pe,pe,pe,pe
+lo	b	(Lsi;)V	source	pe
+lo	b	(F)V	distance	pe
+lo	a_	(FF)V	xa,ya	pe,pe
+lo	b	(Lnq;)V	entityTag	pe
+lo	a	(Lnq;)V	tag	pe
+lo	a	(Lsi;FF)V	e,yMax,xMax	pe,pe,pe
+lo	b	(FFF)F	a,b,max	pe,pe,pe
+lo	d	(F)F	a	pe
+lo	e	(F)Lbr;	a	pe
+lo	f	(F)Lbr;	a	pe
+lo	a	(DF)Lux;	range,a	pe,pe
+lo	a	(B)V	id	pe
+lo	c	(Liw;)I	item	pe
+lp	a	(Ljava/lang/String;)V	name	inferred
+lp	b	(Ljava/lang/String;)V	value	inferred
+lp	c	(Ljava/lang/String;)V	value	inferred
+lp	a	(Lkx;)V	rootNodeBuilder	inferred
+lp	b	(Lkx;)V	nodeBuilder	inferred
+lq	<init>	(Ldv;)V	tint	inferred
+lr	<init>	(ILun;)V	id,tile	pe,pe
+lr	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+ls	d_	(I)Liw;	slot	pe
+ls	a	(II)Liw;	slot,i	pe,pe
+ls	a	(ILiw;)V	slot,item	pe,pe
+ls	a_	(Lgq;)Z	player	pe
+lt	<init>	(Lfb;)V	level	inferred
+lt	<init>	(Lfb;DDD)V	level,x,y,z	inferred,inferred,inferred,inferred
+lt	<init>	(Lfb;Lgq;)V	level,owner	inferred,inferred
+lt	a	(D)Z	distance	inferred
+lt	a	(DDDFF)V	xd,yd,zd,pow,uncertainty	inferred,inferred,inferred,inferred,inferred
+lt	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	inferred,inferred,inferred,inferred,inferred,inferred
+lt	a	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+lt	b	(Lnq;)V	entityTag	inferred
+lt	a	(Lnq;)V	tag	inferred
+lu	<init>	(IILlj;)V	id,tex,material	pe,pe,pe
+lu	a	(ILjava/util/Random;)I	data,random	pe,pe
+lv	a	(Ltd;)V	listener	inferred
+lv	a	(Ljava/io/DataInputStream;)V	dis	inferred
+lv	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+lw	<init>	(IILjava/lang/Object;)V	type,id,value	pe,pe,inferred
+lw	a	(Ljava/lang/Object;)V	value	inferred
+lw	a	(Z)V	dirty	pe
+lx	a	(Lsi;DDDFF)V	entity,x,y,z,rot,a	official,official,official,official,official,official
+ly	a	(Lsg;DDDFF)V	arrow,x,y,z,rot,a	official,official,official,official,official,official
+lz	<init>	(Llo;)V	cameraEntity	pe
+lz	a	(Ldi;Ldi;)I	c0,c1	official,official
+m	<init>	(Lnet/minecraft/client/Minecraft;Ljf;)V	mc,textures	official,official
+m	a	(Lfb;)V	level	official
+m	a	(Lbr;Lyd;F)V	cam,culler,a	official,official,official
+m	b	(III)V	xc,yc,zc	official,official,official
+m	a	(Llo;ID)I	player,layer,alpha	pe,pe,pe
+m	a	(II)V	from,to	official,official
+m	a	(IIID)I	from,to,layer,alpha	official,official,official,official
+m	a	(ID)V	layer,alpha	official,official
+m	a	(F)V	alpha	official
+m	b	(F)V	alpha	official
+m	a	(DDDF)Z	x,y,z,a	inferred,inferred,inferred,inferred
+m	c	(F)V	alpha	official
+m	a	(Llo;Z)Z	player,force	pe,pe
+m	a	(Lgq;Lux;ILiw;F)V	player,h,mode,inventoryItem,a	official,official,official,official,official
+m	b	(Lgq;Lux;ILiw;F)V	player,h,mode,inventoryItem,a	official,official,official,official,official
+m	a	(Leo;)V	b	official
+m	a	(IIIIII)V	x0,y0,z0,x1,y1,z1	official,official,official,official,official,official
+m	a	(III)V	x,y,z	official,official,official
+m	b	(IIIIII)V	x0,y0,z0,x1,y1,z1	official,official,official,official,official,official
+m	a	(Lyd;F)V	culler,a	official,official
+m	a	(Ljava/lang/String;III)V	name,x,y,z	official,official,official,official
+m	a	(Ljava/lang/String;DDDFF)V	name,x,y,z,volume,pitch	official,official,official,official,official,official
+m	a	(Ljava/lang/String;DDDDDD)V	name,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+m	a	(Lsi;)V	entity	official
+m	b	(Lsi;)V	entity	official
+m	a	(IIILos;)V	x,y,z,te	official,official,official,official
+m	a	(Lgq;IIIII)V	source,type,x,y,z,data	pe,pe,pe,pe,pe,pe
+ma	<init>	(Lkk;Lkk;F)V	model,armor,shadow	official,official,official
+ma	a	(Lvz;IF)Z	pig,layer,a	official,official,official
+mb	a	(IZ)V	item,doubleClick	pe,pe
+mb	a_	(I)Z	item	pe
+mb	a	(IIIILns;)V	i,x,y,h,t	pe,pe,pe,pe,pe
+mc	<init>	(Ljava/lang/String;Ljava/lang/Throwable;)V	title,e	official,official
+md	<init>	(J)V	data	inferred
+md	a	(Ljava/io/DataOutput;)V	dos	pe
+md	a	(Ljava/io/DataInput;)V	dis	pe
+me	<init>	(Lgq;)V	p	pe
+me	a	(Ljava/io/DataInputStream;)V	dis	inferred
+me	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+me	a	(Ltd;)V	listener	inferred
+mf	a	(Lqa;)Ljava/lang/String;	jsonNode	inferred
+mg	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+mg	a	(Ljava/lang/String;)V	title	official
+mg	b	(Ljava/lang/String;)V	string	official
+mg	c	(Ljava/lang/String;)V	title	official
+mg	d	(Ljava/lang/String;)V	status	official
+mg	a	(I)V	i	official
+mh	<init>	(Lkk;Lkk;F)V	model,armor,shadow	official,official,official
+mh	a	(Lup;IF)Z	slime,layer,a	official,official,official
+mh	a	(Lup;F)V	slime,a	official,official
+mi	<init>	(Lmx;JI)V	connection,seed,dimension	official,official,official
+mi	c	(IIIIII)V	x0,y0,z0,x1,y1,z1	official,official,official,official,official,official
+mi	c	(IIIII)V	x,y,z,tileId,tickDelay	pe,pe,pe,pe,pe
+mi	a	(Z)Z	force	official
+mi	a	(IIZ)V	x,z,visible	official,official,official
+mi	b	(Lsi;)Z	e	official
+mi	e	(Lsi;)V	e	official
+mi	c	(Lsi;)V	e	official
+mi	d	(Lsi;)V	e	official
+mi	a	(ILsi;)V	id,e	official,official
+mi	b	(I)Lsi;	id	official
+mi	c	(I)Lsi;	id	official
+mi	e	(IIII)Z	x,y,z,data	official,official,official,official
+mi	a	(IIIII)Z	x,y,z,tile,data	official,official,official,official,official
+mi	c	(IIII)Z	x,y,z,tile	official,official,official,official
+mi	f	(IIIII)Z	x,y,z,tile,data	official,official,official,official,official
+mj	<init>	(I)V	containerId	pe
+mj	a	(Ltd;)V	listener	inferred
+mj	a	(Ljava/io/DataInputStream;)V	dis	inferred
+mj	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+mk	<init>	(I)V	id	pe
+mk	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	pe,pe,pe
+ml	<init>	(Ljava/lang/String;)V	userName	inferred
+ml	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ml	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ml	a	(Ltd;)V	listener	inferred
+mm	<init>	(Ldu;II)V	menu,w,h	inferred,inferred,inferred
+mm	d_	(I)Liw;	slot	pe
+mm	b	(II)Liw;	x,y	pe,pe
+mm	a	(II)Liw;	slot,count	pe,pe
+mm	a	(ILiw;)V	slot,item	pe,pe
+mm	a_	(Lgq;)Z	player	pe
+mn	<init>	(I)V	id	pe
+mn	b	(I)I	auxValue	pe
+mn	a	(I)I	itemAuxValue	pe
+mo	<init>	(I)V	count	pe
+mo	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+mp	<init>	(II)V	id,tex	pe,pe
+mp	a	(ILjava/util/Random;)I	data,random	pe,pe
+mp	a	(Ljava/util/Random;)I	random	pe
+mp	b	(I)I	data	pe
+mq	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+mq	<init>	(Lfb;DDDDDDF)V	level,x,y,z,xa,ya,za,scale	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+mq	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+mr	a	(Ltd;)V	listener	inferred
+mr	a	(Ljava/io/DataInputStream;)V	dis	inferred
+mr	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+mt	<init>	(Ljava/io/File;Ljava/lang/String;Z)V	workDir,levelId,createPlayerDir	inferred,inferred,inferred
+mt	a	(Lwr;)Lbe;	dimension	inferred
+mt	a	(Leg;Ljava/util/List;)V	levelData,players	inferred,inferred
+mu	a	(Lkx;)V	jsonNodeBuilder	inferred
+mu	a	(Lpj;)V	jsonFieldBuilder	inferred
+mv	a	(Lyf;)Lac;	failedNode	inferred
+mv	a	(Lmv;Ljp;)Lac;	e,parentJsonNodeSelector	inferred,inferred
+mv	b	(Lmv;Ljp;)Lac;	e,parentJsonNodeSelector	inferred,inferred
+mv	<init>	(Lyf;Ljava/util/List;)V	failedNode,failPath	inferred,inferred
+mv	a	(Ljava/util/List;)Ljava/lang/String;	failPath	inferred
+mw	a	(Lkx;)V	jsonNodeBuilder	inferred
+mw	a	(Lpj;)V	jsonFieldBuilder	inferred
+mx	<init>	(Lnet/minecraft/client/Minecraft;Ljava/lang/String;I)V	minecraft,ip,port	official,official,official
+mx	a	(Lnv;)V	packet	official
+mx	a	(Lmz;)V	packet	official
+mx	a	(Lsj;)V	packet	official
+mx	a	(Ley;)V	packet	inferred
+mx	a	(Lvl;)V	packet	official
+mx	a	(Lgh;)V	packet	official
+mx	a	(Luq;)V	packet	official
+mx	a	(Lme;)V	packet	official
+mx	a	(Lrb;)V	packet	official
+mx	a	(Luc;)V	packet	official
+mx	a	(Lrq;)V	packet	official
+mx	a	(Lid;)V	packet	official
+mx	a	(Lrz;)V	packet	official
+mx	a	(Lwl;)V	packet	official
+mx	a	(Led;)V	packet	official
+mx	a	(Ltq;)V	packet	official
+mx	a	(Lyh;)V	packet	official
+mx	a	(Ljava/lang/String;[Ljava/lang/Object;)V	reason,reasonObjects	official,official
+mx	a	(Lke;)V	packet	official
+mx	a	(Ldg;)V	packet	official
+mx	a	(Lpa;)V	packet	official
+mx	a	(Lni;)V	packet	official
+mx	a	(Ljv;)V	packet	inferred
+mx	a	(Lml;)V	packet	official
+mx	a	(Ljj;)V	packet	official
+mx	a	(Lhe;)V	packet	official
+mx	a	(Lqx;)V	packet	official
+mx	a	(Lno;)V	packet	official
+mx	a	(Ljc;)V	packet	official
+mx	a	(I)Lsi;	entityId	official
+mx	a	(Les;)V	packet	official
+mx	a	(Lot;)V	packet	official
+mx	a	(Lrh;)V	packet	official
+mx	a	(Lit;)V	packet	official
+mx	a	(Lho;)V	packet	official
+mx	a	(Lof;)V	packet	official
+mx	a	(Ljx;)V	packet	official
+mx	a	(Lud;)V	packet	official
+mx	a	(Lmr;)V	packet	official
+mx	a	(Lr;)V	packet	official
+mx	a	(Lmj;)V	packet	official
+mx	a	(Lvo;)V	packet	official
+mx	a	(Lby;)V	levelNoticePacket	inferred
+mx	a	(Lah;)V	itemDataPacket	inferred
+mx	a	(Lfl;)V	packet	inferred
+mx	a	(Lob;)V	increaseStatPacket	inferred
+my	a	(Lkx;)V	jsonNodeBuilder	inferred
+my	a	(Lpj;)V	jsonFieldBuilder	inferred
+mz	<init>	(Lhj;)V	itemEntity	pe
+mz	a	(Ljava/io/DataInputStream;)V	dis	inferred
+mz	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+mz	a	(Ltd;)V	listener	inferred
+n	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	inferred,inferred,inferred,inferred,inferred,inferred
+n	a	(Llo;FFF)V	mob,time,r,a	inferred,inferred,inferred,inferred
+n	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	inferred,inferred,inferred,inferred,inferred,inferred
+na	<init>	(II)V	type,tex	pe,pe
+na	a	(ILjava/util/Random;)I	data,random	pe,pe
+nb	a	(Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;	in	inferred
+nc	a	(Lhi;)V	r	pe
+nd	a	(Ljava/lang/String;)Ljava/lang/String;	elementId	official
+nd	a	(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;	elementId,objects	official,official
+nd	b	(Ljava/lang/String;)Ljava/lang/String;	elementId	official
+ne	<init>	(II)V	id,tex	pe,pe
+ne	c	(I)Z	tile	pe
+ne	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+ne	d_	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+ne	i	(Lfb;III)F	level,x,y,z	pe,pe,pe,pe
+ne	a	(II)I	face,data	inferred,inferred
+ne	a	(Lfb;IIIIF)V	level,x,y,z,data,odds	pe,pe,pe,pe,pe,pe
+ne	a	(ILjava/util/Random;)I	data,random	pe,pe
+ne	a	(Ljava/util/Random;)I	random	pe
+net/minecraft/client/Minecraft	<init>	(Ljava/awt/Component;Ljava/awt/Canvas;Lnet/minecraft/client/MinecraftApplet;IIZ)V	component,parent,minecraftApplet,width,height,fullscreen	inferred,inferred,inferred,inferred,inferred,inferred
+net/minecraft/client/Minecraft	b	(Lmc;)V	report	inferred
+net/minecraft/client/Minecraft	a	(Lmc;)V	crashReport	inferred
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;I)V	connectToIp,connectToPort	inferred,inferred
+net/minecraft/client/Minecraft	a	(IIIIII)V	x,y,sx,sy,w,h	inferred,inferred,inferred,inferred,inferred,inferred
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;)Ljava/io/File;	applicationName	inferred
+net/minecraft/client/Minecraft	a	(Lcy;)V	screen	pe
+net/minecraft/client/Minecraft	c	(Ljava/lang/String;)V	s	inferred
+net/minecraft/client/Minecraft	a	(J)V	tickTime	inferred
+net/minecraft/client/Minecraft	a	(IZ)V	button,down	pe,pe
+net/minecraft/client/Minecraft	a	(I)V	button	pe
+net/minecraft/client/Minecraft	a	(II)V	width,height	inferred,inferred
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;Ljava/lang/String;J)V	levelId,levelName,seed	inferred,inferred,inferred
+net/minecraft/client/Minecraft	a	(Lfb;)V	level	inferred
+net/minecraft/client/Minecraft	a	(Lfb;Ljava/lang/String;)V	level,message	inferred,inferred
+net/minecraft/client/Minecraft	a	(Lfb;Ljava/lang/String;Lgq;)V	level,message,player	pe,inferred,inferred
+net/minecraft/client/Minecraft	b	(Ljava/lang/String;Ljava/lang/String;)V	levelId,levelName	inferred,inferred
+net/minecraft/client/Minecraft	d	(Ljava/lang/String;)V	message	pe
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;Ljava/io/File;)V	name,file	inferred,inferred
+net/minecraft/client/Minecraft	a	(ZI)V	skipBed,dimension	inferred,inferred
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;Ljava/lang/String;)V	name,sessionId	inferred,inferred
+net/minecraft/client/Minecraft	a	(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V	userName,sessionId,ip	inferred,inferred,inferred
+net/minecraft/client/Minecraft	main	([Ljava/lang/String;)V	args	inferred
+net/minecraft/client/Minecraft	b	(Ljava/lang/String;)Z	message	inferred
+nf	<init>	(Lcy;Lkr;)V	lastScreen,options	inferred,inferred
+nf	a	(Lka;)V	button	inferred
+nf	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+ng	<init>	(II)V	id,tex	pe,pe
+ng	b	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+ng	a	(Ljava/util/Random;)I	random	pe
+ng	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+nh	a	(Ljava/lang/String;Z)Lwk;	levelId,createPlayerDir	pe,pe
+nh	b	(Ljava/lang/String;)Leg;	levelId	pe
+nh	c	(Ljava/lang/String;)V	levelId	pe
+nh	a	(Ljava/lang/String;Ljava/lang/String;)V	levelId,newLevelName	pe,pe
+nh	a	(Ljava/lang/String;)Z	levelId	pe
+nh	a	(Ljava/lang/String;Lxr;)Z	levelId,progress	pe,pe
+ni	<init>	(Lsi;I)V	e,action	inferred,inferred
+ni	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ni	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ni	a	(Ltd;)V	listener	inferred
+nj	<init>	(IF)V	legSize,g	official,official
+nj	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nj	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nk	<init>	(I)V	vOffs	official
+nk	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nk	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nl	read	([BII)I	buff,off,len	official,official,official
+nm	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nm	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+nn	<init>	(IILlj;Z)V	id,tex,material,allowSame	pe,pe,pe,pe
+nn	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+no	a	(Ljava/io/DataInputStream;)V	dis	inferred
+no	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+no	a	(Ltd;)V	listener	inferred
+np	<init>	(Lfb;)V	level	inferred
+np	a	(III)F	x,y,z	inferred,inferred,inferred
+nq	a	(Ljava/io/DataOutput;)V	dos	pe
+nq	a	(Ljava/io/DataInput;)V	dis	pe
+nq	a	(Ljava/lang/String;Lig;)V	name,tag	pe,pe
+nq	a	(Ljava/lang/String;B)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;S)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;I)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;J)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;F)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;D)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;Ljava/lang/String;)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;[B)V	name,value	pe,inferred
+nq	a	(Ljava/lang/String;Lnq;)V	name,value	pe,pe
+nq	a	(Ljava/lang/String;Z)V	string,val	pe,pe
+nq	b	(Ljava/lang/String;)Z	name	pe
+nq	c	(Ljava/lang/String;)B	name	pe
+nq	d	(Ljava/lang/String;)S	name	pe
+nq	e	(Ljava/lang/String;)I	name	pe
+nq	f	(Ljava/lang/String;)J	name	pe
+nq	g	(Ljava/lang/String;)F	name	pe
+nq	h	(Ljava/lang/String;)D	name	pe
+nq	i	(Ljava/lang/String;)Ljava/lang/String;	name	pe
+nq	j	(Ljava/lang/String;)[B	name	pe
+nq	k	(Ljava/lang/String;)Lnq;	name	pe
+nq	l	(Ljava/lang/String;)Lsk;	name	pe
+nq	m	(Ljava/lang/String;)Z	string	pe
+nr	a	(I)V	bytes	inferred
+ns	<init>	(I)V	size	official
+ns	a	(I)V	mode	official
+ns	a	(DD)V	u,v	official,official
+ns	a	(FFF)V	r,g,b	official,official,official
+ns	a	(FFFF)V	r,g,b,a	official,official,official,official
+ns	a	(III)V	r,g,b	official,official,official
+ns	a	(IIII)V	r,g,b,a	official,official,official,official
+ns	a	(DDDDD)V	x,y,z,u,v	official,official,official,official,official
+ns	a	(DDD)V	x,y,z	official,official,official
+ns	b	(I)V	c	official
+ns	a	(II)V	c,alpha	official,official
+ns	b	(FFF)V	x,y,z	official,official,official
+ns	b	(DDD)V	xo,yo,zo	official,official,official
+ns	c	(FFF)V	x,y,z	official,official,official
+nt	<init>	(ILlj;)V	id,material	pe,pe
+nt	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+nt	j	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+nt	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+nt	k	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+nu	<init>	(ILjava/lang/String;IILgk;Lnu;)V	id,name,x,y,item,achievement	inferred,inferred,inferred,inferred,inferred,inferred
+nu	<init>	(ILjava/lang/String;IILun;Lnu;)V	id,name,x,y,tile,achievement	inferred,inferred,inferred,inferred,inferred,inferred
+nu	<init>	(ILjava/lang/String;IILiw;Lnu;)V	id,name,x,y,icon,parent	inferred,inferred,inferred,inferred,inferred,inferred
+nu	a	(Lgr;)Lnu;	descriptionFormatter	inferred
+nv	<init>	(Ljava/lang/String;I)V	clientName,clientVersion	pe,pe
+nv	a	(Ljava/io/DataInputStream;)V	dis	inferred
+nv	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+nv	a	(Ltd;)V	listener	inferred
+nw	<init>	(II)V	id,tex	inferred,inferred
+nw	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+nw	a	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+nx	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+nx	a	(Lfb;)V	level	official
+nx	a	(IIII)V	x,y,z,face	official,official,official,official
+nx	b	(IIII)Z	x,y,z,face	official,official,official,official
+nx	c	(IIII)V	x,y,z,face	official,official,official,official
+nx	a	(F)V	a	official
+nx	a	(Lgq;Lfb;Liw;)Z	player,level,item	official,official,official
+nx	a	(Lgq;)V	player	official
+nx	b	(Lgq;)V	player	official
+nx	a	(Lgq;Lfb;Liw;IIII)Z	player,level,item,x,y,z,face	official,official,official,official,official,official,official
+nx	b	(Lfb;)Lgq;	level	official
+nx	a	(Lgq;Lsi;)V	player,entity	official,official
+nx	b	(Lgq;Lsi;)V	player,entity	official,official
+nx	a	(IIIZLgq;)Liw;	containerId,slotNum,buttonNum,shiftDown,player	official,official,official,inferred,official
+nx	a	(ILgq;)V	containerId,player	official,official
+ny	<init>	(Ljava/lang/String;)V	value	inferred
+nz	a	(Lhi;)V	r	inferred
+o	<init>	(F)V	data	inferred
+o	a	(Ljava/io/DataOutput;)V	dos	pe
+o	a	(Ljava/io/DataInput;)V	dis	pe
+oa	<init>	(Ljava/lang/Iterable;)V	elements	inferred
+oa	equals	(Ljava/lang/Object;)Z	that	inferred
+oa	a	(Ljava/lang/Iterable;)Ljava/util/List;	elements	inferred
+ob	a	(Ltd;)V	listener	inferred
+ob	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ob	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+oc	<init>	(Ljava/lang/String;Lls;Lls;)V	name,c1,c2	inferred,inferred,inferred
+oc	d_	(I)Liw;	slot	inferred
+oc	a	(II)Liw;	slot,count	inferred,inferred
+oc	a	(ILiw;)V	slot,item	inferred,inferred
+oc	a_	(Lgq;)Z	player	inferred
+oe	<init>	(II)V	id,tex	inferred,inferred
+oe	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+oe	e	(Lfb;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+oe	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+oe	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+oe	h	(Lfb;III)I	level,x,y,z	inferred,inferred,inferred,inferred
+oe	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+oe	i	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+oe	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+oe	b	(Lfb;IIILgq;)V	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+oe	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+oe	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+oe	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+oe	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+oe	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+of	<init>	(ISZ)V	containerId,uid,accepted	pe,pe,pe
+of	a	(Ltd;)V	listener	inferred
+of	a	(Ljava/io/DataInputStream;)V	dis	inferred
+of	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+og	<init>	(Lfb;Lbe;Lcj;)V	level,storage,source	inferred,inferred,inferred
+og	a	(II)Z	x,z	inferred,inferred
+og	c	(II)Lli;	x,z	inferred,inferred
+og	b	(II)Lli;	x,z	inferred,inferred
+og	d	(II)Lli;	x,z	inferred,inferred
+og	a	(Lli;)V	levelChunk	inferred
+og	b	(Lli;)V	levelChunk	inferred
+og	a	(Lcj;II)V	parent,x,z	inferred,inferred,inferred
+og	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+oh	a	(Ljava/lang/String;)Lpw;	value	inferred
+oh	b	(Ljava/lang/String;)Lgs;	value	inferred
+oh	a	(Ljava/lang/Iterable;)Lqa;	elements	inferred
+oh	a	([Lgs;)Lqa;	nodes	inferred
+oh	a	(Ljava/util/Map;)Lqa;	fields	inferred
+oi	<init>	(ILlj;)V	id,material	pe,pe
+oi	j	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+oi	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+oi	g	(Lfb;IIII)V	level,x,y,z,neighbor	pe,pe,pe,pe,pe
+oi	b	(Lfb;IIIII)I	level,x,y,z,pass,from	pe,pe,pe,pe,pe,pe
+oi	k	(Lfb;III)[Z	level,x,y,z	pe,pe,pe,pe
+oi	l	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+oi	f	(Lfb;IIII)I	level,x,y,z,current	pe,pe,pe,pe,pe
+oi	m	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+oi	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+oj	a	(Lqr;DDDFF)V	tnt,x,y,z,rot,a	official,official,official,official,official,official
+ok	<init>	(Liu;Lfb;III)V	inventory,level,x,y,z	official,official,official,official,official
+ok	a	(F)V	a	official
+ol	<init>	(Lfb;DDDDDD)V	level,x,y,z,xd,yd,zd	official,official,official,official,official,official,official
+ol	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+ol	a	(F)F	a	official
+om	<init>	(ILlj;)V	id,material	pe,pe
+om	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+om	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+om	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+om	c	(I)V	data	pe
+om	b	(Lfb;IIILgq;)V	level,x,y,z,player	pe,pe,pe,pe,pe
+om	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+om	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+om	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b	pe,pe,pe,pe,pe,pe
+om	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+om	e	(Lfb;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+om	d	(I)Z	data	pe
+on	<init>	(II)V	id,tex	pe,pe
+on	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+on	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+on	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+on	a	(I)I	face	pe
+on	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+on	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+on	g	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+on	a	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+oo	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+oo	a	(Lgq;)V	player	official
+oo	b	(IIII)Z	x,y,z,face	official,official,official,official
+oo	a	(IIII)V	x,y,z,face	official,official,official,official
+oo	c	(IIII)V	x,y,z,face	official,official,official,official
+oo	a	(F)V	a	official
+oo	a	(Lfb;)V	level	official
+op	<init>	(II)V	id,tex	pe,pe
+oq	<init>	(Ldv;)V	tint	inferred
+or	<init>	(Liu;Lsf;)V	inventory,furnace	official,official
+or	a	(F)V	a	official
+os	a	(Ljava/lang/Class;Ljava/lang/String;)V	clazz,id	inferred,inferred
+os	a	(Lnq;)V	tag	pe
+os	b	(Lnq;)V	tag	pe
+os	c	(Lnq;)Los;	tag	pe
+os	a	(DDD)D	xPlayer,yPlayer,zPlayer	pe,pe,pe
+ot	<init>	(B)V	dimension	inferred
+ot	a	(Ltd;)V	listener	inferred
+ot	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ot	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ov	a	(Lka;)V	button	official
+ov	a	(IIF)V	xm,ym,a	official,official,official
+ow	b	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+ow	c	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+ox	<init>	(Lfb;DDDLgk;)V	level,x,y,z,item	official,official,official,official,official
+ox	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+oy	h	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+oy	c	(I)Z	tile	inferred
+oy	<init>	(IIZ)V	id,tex,straightOnly	inferred,inferred,inferred
+oy	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+oy	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b	inferred,inferred,inferred,inferred,inferred,inferred
+oy	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+oy	a	(II)I	face,data	inferred,inferred
+oy	a	(Ljava/util/Random;)I	random	inferred
+oy	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+oy	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+oy	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+oy	a	(Lfb;IIIZ)V	level,x,y,z,first	inferred,inferred,inferred,inferred,inferred
+oy	a	(Lfb;IIIIZI)Z	level,x,y,z,data,forward,searchDepth	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+oy	a	(Lfb;IIIZII)Z	level,x,y,z,forward,searchDepth,dir	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+p	a	(Lmc;)V	crashReport	official
+pa	<init>	(Ljava/lang/String;)V	message	pe
+pa	a	(Ljava/io/DataInputStream;)V	dis	inferred
+pa	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+pa	a	(Ltd;)V	listener	inferred
+pb	<init>	(Ljava/net/Socket;Ljava/lang/String;Ltd;)V	socket,name,packetListener	inferred,inferred,inferred
+pb	a	(Lke;)V	packet	inferred
+pb	a	(Ljava/lang/Exception;)V	e	inferred
+pb	a	(Ljava/lang/String;[Ljava/lang/Object;)V	disconnectReason,disconnectReasonObjects	inferred,inferred
+pc	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+pc	a	(DDD)V	v1,v2,v3	pe,pe,pe
+pd	<init>	(II)V	id,tex	inferred,inferred
+pd	a	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+pd	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+pd	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+pd	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+pd	g	(Lfb;IIII)V	level,x,y,z,data	inferred,inferred,inferred,inferred,inferred
+pe	a	(Lc;DDDFF)V	lightning,x,y,z,rot,a	inferred,inferred,inferred,inferred,inferred,inferred
+pf	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+pf	b	(Lgq;)V	player	official
+pf	a	(Lfb;)V	level	official
+pg	a	(II[BDDD)V	xOffs,zOffs,blocks,xRoom,yRoom,zRoom	inferred,inferred,inferred,inferred,inferred,inferred
+pg	a	(II[BDDDFFFIID)V	xOffs,zOffs,blocks,xCave,yCave,zCave,thickness,yRot,xRot,step,dist,yScale	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+pg	a	(Lfb;IIII[B)V	level,x,z,xOffs,zOffs,blocks	inferred,inferred,inferred,inferred,inferred,inferred
+ph	a	(Llt;DDDFF)V	hook,x,y,z,rot,a	official,official,official,official,official,official
+pi	a	(III)V	x,y,z	pe,pe,pe
+pi	b	(IIIIII)V	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+pi	a	(Ljava/lang/String;DDDFF)V	name,x,y,z,volume,pitch	pe,pe,pe,pe,pe,pe
+pi	a	(Ljava/lang/String;DDDDDD)V	name,x,y,z,xa,ya,za	pe,pe,pe,pe,pe,pe,pe
+pi	a	(Lsi;)V	entity	pe
+pi	b	(Lsi;)V	entity	pe
+pi	a	(Ljava/lang/String;III)V	name,x,y,z	pe,pe,pe,pe
+pi	a	(IIILos;)V	x,y,z,te	pe,pe,pe,pe
+pi	a	(Lgq;IIIII)V	source,type,x,y,z,data	pe,pe,pe,pe,pe,pe
+pj	a	(Lkx;)Lpj;	jsonStringNode	inferred
+pj	b	(Lkx;)Lpj;	jsonNodeBuilder	inferred
+pk	a	(Lya;DDDF)V	sign,x,y,z,a	official,official,official,official,official
+pl	<init>	(I)V	data	inferred
+pl	a	(Ljava/io/DataOutput;)V	dos	pe
+pl	a	(Ljava/io/DataInput;)V	dis	pe
+pm	a	(Lbn;F)V	mob,a	official,official
+pn	a	(Ltr;Ltr;)I	s0,s1	inferred,inferred
+po	<init>	(II)V	xTexOffs,yTexOffs	official,official
+po	a	(FFFIII)V	x0,y0,z0,w,h,d	official,official,official,official,official,official
+po	a	(FFFIIIF)V	x0,y0,z0,w,h,d,g	official,official,official,official,official,official,official
+po	a	(FFF)V	x,y,z	official,official,official
+po	a	(F)V	scale	official
+po	b	(F)V	scale	inferred
+po	c	(F)V	scale	official
+po	d	(F)V	scale	official
+pp	<init>	(I)V	id	inferred
+pp	a	(I)I	face	inferred
+pp	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+pp	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+pp	b	(Lfb;IIILgq;)V	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+pp	a	(Lfb;IIIII)V	level,x,y,z,b0,b1	inferred,inferred,inferred,inferred,inferred,inferred
+pq	a	(Lkx;)V	jsonNodeBuilder	inferred
+pq	a	(Lpj;)V	jsonFieldBuilder	inferred
+pr	b	(Liw;)Z	item	inferred
+ps	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+pt	<init>	(Lnet/minecraft/client/Minecraft;)V	mc	pe
+pt	a	(F)V	a	pe
+pt	e	(F)F	a	pe
+pt	f	(F)V	a	pe
+pt	g	(F)V	a	pe
+pt	h	(F)V	a	pe
+pt	a	(FI)V	a,eye	pe,pe
+pt	b	(FI)V	a,eye	pe,pe
+pt	b	(F)V	a	pe
+pt	c	(F)V	a	pe
+pt	d	(F)V	a	inferred
+pt	i	(F)V	a	pe
+pt	a	(IF)V	i,a	pe,inferred
+pt	a	(FFFF)Ljava/nio/FloatBuffer;	a,b,c,d	inferred,inferred,inferred,inferred
+pu	<init>	(F)V	ticksPerSecond	official
+pv	a	(Ljava/io/DataInputStream;)V	dis	inferred
+pv	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+pw	<init>	(Ljava/lang/String;)V	value	inferred
+pw	equals	(Ljava/lang/Object;)Z	that	inferred
+pw	a	(Lpw;)I	that	inferred
+px	<init>	(Ljava/lang/String;I)V	name,key	official,official
+py	<init>	(I)V	tile	inferred
+py	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+pz	<init>	(ILbs;)V	id,tier	pe,pe
+pz	a	(Liw;Lun;)F	itemInstance,tile	pe,pe
+pz	a	(Liw;Llo;Llo;)Z	itemInstance,mob,attacker	inferred,inferred,inferred
+pz	a	(Liw;IIIILlo;)Z	itemInstance,tile,x,y,z,attacker	pe,pe,pe,pe,pe,inferred
+pz	a	(Lsi;)I	entity	pe
+qd	a	(Lka;)V	button	official
+qd	a	(IIF)V	xm,ym,a	official,official,official
+qf	<init>	(Ljava/io/File;)V	filename	inferred
+qf	a	(Ljava/lang/String;)V	msg	inferred
+qf	b	(Ljava/lang/String;)V	msg	inferred
+qf	a	(Ljava/lang/String;IILjava/lang/String;)V	type,x,z,msg	inferred,inferred,inferred,inferred
+qf	a	(Ljava/lang/String;IIILjava/lang/String;)V	type,x,z,size,msg	inferred,inferred,inferred,inferred,inferred
+qf	b	(Ljava/lang/String;IILjava/lang/String;)V	type,x,y,msg	inferred,inferred,inferred,inferred
+qf	a	(II)Ljava/io/DataInputStream;	x,z	inferred,inferred
+qf	b	(II)Ljava/io/DataOutputStream;	x,z	inferred,inferred
+qf	a	(II[BI)V	x,z,data,size	pe,pe,inferred,inferred
+qf	a	(I[BI)V	sectorNum,data,size	inferred,inferred,inferred
+qf	d	(II)Z	x,z	inferred,inferred
+qf	e	(II)I	x,z	inferred,inferred
+qf	c	(II)Z	x,z	inferred,inferred
+qf	a	(III)V	x,z,offset	inferred,inferred,inferred
+qf	b	(III)V	x,z,time	inferred,inferred,inferred
+qg	<init>	(IIZI)V	id,nutrition,isMeat,maxStackSize	inferred,inferred,inferred,inferred
+qh	a	(Ljava/io/DataInputStream;)V	dis	inferred
+qh	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+qh	a	(Ltd;)V	listener	inferred
+qi	<init>	(Lfb;DDDDDDLun;)V	level,x,y,z,xa,ya,za,tile	official,official,official,official,official,official,official,official
+qi	a	(III)Lqi;	x,y,z	official,official,official
+qi	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+qj	<init>	(Lfb;J)V	level,seed	inferred,inferred
+qj	a	(II[B)V	xOffs,zOffs,blocks	inferred,inferred,inferred
+qj	b	(II[B)V	xOffs,zOffs,blocks	inferred,inferred,inferred
+qj	c	(II)Lli;	x,z	inferred,inferred
+qj	b	(II)Lli;	x,z	inferred,inferred
+qj	a	([DIIIIII)[D	buffer,x,y,z,xSize,ySize,zSize	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+qj	a	(II)Z	x,z	inferred,inferred
+qj	a	(Lcj;II)V	parent,x,z	inferred,inferred,inferred
+qj	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+qk	<init>	(Ljava/lang/String;I)V	name,size	inferred,inferred
+qk	d_	(I)Liw;	slot	inferred
+qk	a	(II)Liw;	slot,count	inferred,inferred
+qk	a	(ILiw;)V	slot,item	inferred,inferred
+qk	a_	(Lgq;)Z	player	inferred
+ql	<init>	(B)V	data	inferred
+ql	a	(Ljava/io/DataOutput;)V	dos	pe
+ql	a	(Ljava/io/DataInput;)V	dis	pe
+qm	<init>	(Lkr;II)V	options,width,height	inferred,official,official
+qn	<init>	(IIIZLiw;S)V	containerId,slotNum,buttonNum,shiftDown,item,uid	inferred,inferred,inferred,inferred,inferred,inferred
+qn	a	(Ltd;)V	listener	inferred
+qn	a	(Ljava/io/DataInputStream;)V	dis	inferred
+qn	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+qo	<init>	(Lcy;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V	parent,title1,title2,yesButton,noButton,id	pe,pe,pe,pe,pe,pe
+qo	a	(Lka;)V	button	official
+qo	a	(IIF)V	xm,ym,a	official,official,official
+qp	<init>	(Lfb;DDDDDD)V	level,x,y,z,xd,yd,zd	official,official,official,official,official,official,official
+qp	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+qp	a	(F)F	a	official
+qq	<init>	(Lfb;)V	level	pe
+qq	<init>	(Lfb;IIII)V	level,xTile,yTile,zTile,dir	pe,pe,pe,pe,pe
+qq	<init>	(Lfb;IIIILjava/lang/String;)V	level,x,y,z,dir,motiveName	pe,pe,pe,pe,pe,pe
+qq	b	(I)V	dir	inferred
+qq	c	(I)F	size	inferred
+qq	a	(Lsi;I)Z	source,dmg	inferred,inferred
+qq	b	(Lnq;)V	tag	pe
+qq	a	(Lnq;)V	tag	pe
+qr	<init>	(Lfb;)V	level	pe
+qr	<init>	(Lfb;DDD)V	level,x,y,z	pe,pe,pe,pe
+qr	b	(Lnq;)V	entityTag	pe
+qr	a	(Lnq;)V	tag	pe
+qs	<init>	(Lfb;Lsi;DDDF)V	level,source,x,y,z,r	pe,pe,pe,pe,pe,pe
+qs	a	(Z)V	particles	inferred
+qt	<init>	(IIII)V	x,y,z,tileId	pe,pe,pe,pe
+qt	equals	(Ljava/lang/Object;)Z	that	inferred
+qt	a	(J)Lqt;	delay	inferred
+qt	a	(Lqt;)I	that	inferred
+qu	<init>	(I)V	id	pe
+qu	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	pe,pe,pe
+qv	<init>	(Lnet/minecraft/client/Minecraft;)V	mc	official
+qv	a	(Llo;Liw;)V	player,item	pe,pe
+qv	a	(F)V	a	official
+qv	b	(F)V	a	official
+qv	a	(FI)V	a,tex	official,official
+qv	c	(F)V	a	official
+qv	d	(F)V	a	official
+qw	a	(Ljava/util/Random;)Lpc;	random	pe
+qx	a	(Ljava/io/DataInputStream;)V	dis	inferred
+qx	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+qx	a	(Ltd;)V	listener	inferred
+qy	<init>	(I)V	id	pe
+qy	a	(I)I	face	inferred
+qz	<init>	(Lfb;II)V	level,x,y	official,official,official
+qz	a	(II)V	x,y	official,official
+qz	a	(Lfb;II)V	level,x,y	official,official,official
+r	a	(Ljava/io/DataInputStream;)V	dis	inferred
+r	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+r	a	(Ltd;)V	listener	inferred
+rb	<init>	(Lsi;)V	e	pe
+rb	a	(Ljava/io/DataInputStream;)V	dis	inferred
+rb	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+rb	a	(Ltd;)V	listener	inferred
+rd	<init>	(II)V	id,tex	pe,pe
+rd	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+rd	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+rd	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+rd	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rd	g	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+rd	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+rd	a	(ILjava/util/Random;)I	data,random	pe,pe
+re	a	(Ljava/io/File;II)Lqf;	dir,x,z	inferred,inferred,inferred
+re	b	(Ljava/io/File;II)I	dir,x,z	inferred,inferred,inferred
+re	c	(Ljava/io/File;II)Ljava/io/DataInputStream;	dir,x,z	inferred,inferred,inferred
+re	d	(Ljava/io/File;II)Ljava/io/DataOutputStream;	dir,x,z	inferred,inferred,inferred
+rf	<init>	(II)V	id,resultId	pe,pe
+rf	a	(Liw;Lgq;Lfb;IIII)Z	itemInstance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+rg	<init>	(II)V	id,type	inferred,inferred
+rg	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+rh	a	(Ljava/io/DataInputStream;)V	dis	inferred
+rh	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+rh	a	(Ltd;)V	listener	inferred
+ri	<init>	(II)V	id,tex	pe,pe
+ri	a	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+ri	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+rj	<init>	(Lcy;Lse;IIIILjava/lang/String;)V	screen,font,x,y,w,h,msg	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+rj	a	(Ljava/lang/String;)V	text	inferred
+rj	a	(CI)V	ch,eventKey	inferred,inferred
+rj	a	(III)V	mx,my,buttonNum	inferred,inferred,inferred
+rj	a	(Z)V	focused	inferred
+rj	a	(I)V	maxLength	inferred
+rk	<init>	(ILlj;)V	id,material	pe,pe
+rk	b	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+rk	c	(I)F	d	pe
+rk	a	(I)I	face	pe
+rk	h	(Lfb;III)I	level,x,y,z	pe,pe,pe,pe
+rk	c	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+rk	a	(IZ)Z	data,liquid	pe,pe
+rk	d	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+rk	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+rk	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+rk	a	(ILjava/util/Random;)I	data,random	pe,pe
+rk	a	(Ljava/util/Random;)I	random	pe
+rk	e	(Lxf;III)Lbr;	level,x,y,z	pe,pe,pe,pe
+rk	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current	pe,pe,pe,pe,pe,pe
+rk	d	(Lxf;III)F	level,x,y,z	pe,pe,pe,pe
+rk	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+rk	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+rk	a	(Lxf;IIILlj;)D	level,x,y,z,m	pe,pe,pe,pe,pe
+rk	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rk	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+rk	j	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rk	i	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rl	<init>	(Lcy;)V	lastScreen	inferred
+rl	c	(I)Ljava/lang/String;	i	inferred
+rl	d	(I)Ljava/lang/String;	i	inferred
+rl	a	(Lka;)V	button	pe
+rl	e	(I)V	i	inferred
+rl	a	(ZI)V	result,id	inferred,inferred
+rl	a	(IIF)V	xm,ym,a	pe,pe,pe
+rm	a	(Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;	in	official
+rm	a	(IIII)V	x0,y0,x1,y1	official,official,official,official
+rm	b	(IIII)V	x0,y0,x1,y1	official,official,official,official
+rm	c	(IIII)Z	x0,y0,x1,y1	official,official,official,official
+rn	accept	(Ljava/io/File;Ljava/lang/String;)Z	dir,name	inferred,inferred
+rp	<init>	(II)V	id,tex	pe,pe
+rp	a	(II)I	face,data	inferred,inferred
+rp	b	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+rp	a	(ILjava/util/Random;)I	data,random	pe,pe
+rq	a	(Ljava/io/DataInputStream;)V	dis	inferred
+rq	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+rq	a	(Ltd;)V	listener	inferred
+rr	<init>	(ILlj;)V	id,material	pe,pe
+rr	<init>	(IILlj;)V	id,tex,material	pe,pe,pe
+rr	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rr	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+rs	<init>	(I)V	id	pe
+rs	a	(Liw;)Ljava/lang/String;	instance	pe
+rt	a	(F)I	temp	inferred
+ru	<init>	(II)V	id,tex	pe,pe
+ru	a	(ILjava/util/Random;)I	data,random	pe,pe
+ru	a	(Ljava/util/Random;)I	random	pe
+rv	<init>	(I)V	id	inferred
+rv	a	(Liw;Llo;)V	itemInstance,mob	inferred,inferred
+rv	a	(Liw;Llo;Llo;)Z	itemInstance,mob,attacker	inferred,inferred,inferred
+rw	a	(Ljava/io/DataInputStream;)V	dis	inferred
+rw	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+rx	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+rx	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+ry	<init>	(I)V	id	official
+rz	a	(Ljava/io/DataInputStream;)V	dis	inferred
+rz	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+rz	a	(Ltd;)V	listener	inferred
+sa	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+sb	<init>	(Ldv;)V	tint	inferred
+sc	<init>	(Lls;Lay;)V	inventory,trap	inferred,inferred
+sc	b	(Lgq;)Z	player	inferred
+se	<init>	(Lkr;Ljava/lang/String;Ljf;)V	options,name,textures	official,official,official
+se	a	(Ljava/lang/String;III)V	str,x,y,color	official,official,official,official
+se	b	(Ljava/lang/String;III)V	str,x,y,color	official,official,official,official
+se	a	(Ljava/lang/String;IIIZ)V	str,x,y,color,darken	official,official,official,official,official
+se	a	(Ljava/lang/String;)I	str	official
+se	a	(Ljava/lang/String;IIII)V	s,x,h,w,color	inferred,inferred,inferred,inferred,inferred
+se	a	(Ljava/lang/String;I)I	s,w	inferred,inferred
+sf	d_	(I)Liw;	slot	pe
+sf	a	(II)Liw;	slot,count	pe,pe
+sf	a	(ILiw;)V	slot,item	pe,pe
+sf	a	(Lnq;)V	base	pe
+sf	b	(Lnq;)V	base	pe
+sf	b	(I)I	max	pe
+sf	c	(I)I	max	pe
+sf	a	(Liw;)I	itemInstance	pe
+sf	a_	(Lgq;)Z	player	pe
+sg	<init>	(Lfb;)V	level	pe
+sg	<init>	(Lfb;DDD)V	level,x,y,z	pe,pe,pe,pe
+sg	<init>	(Lfb;Llo;)V	level,mob	pe,pe
+sg	a	(DDDFF)V	xd,yd,zd,pow,uncertainty	pe,pe,pe,pe,pe
+sg	a	(DDD)V	xd,yd,zd	pe,pe,pe
+sg	b	(Lnq;)V	tag	pe
+sg	a	(Lnq;)V	tag	pe
+sg	b	(Lgq;)V	player	pe
+sh	<init>	(II)V	id,tex	inferred,inferred
+sh	a	(II)I	face,data	inferred,inferred
+sh	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+sh	b	(Lxf;III)I	level,x,y,z	inferred,inferred,inferred,inferred
+sh	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+sh	h	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+sh	a	(Lfb;IIIIII)V	level,x,y,z,xFrom,yFrom,zFrom	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+sh	i	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+sh	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+sh	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+sh	g	(Lfb;IIII)I	level,x,y,z,odds	inferred,inferred,inferred,inferred,inferred
+sh	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+sh	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+sh	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+sh	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+sh	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+si	<init>	(Lfb;)V	level	pe
+si	equals	(Ljava/lang/Object;)Z	that	inferred
+si	b	(FF)V	w,h	pe,pe
+si	c	(FF)V	yRot,xRot	pe,pe
+si	d	(DDD)V	x,y,z	pe,pe,pe
+si	d	(FF)V	xo,yo	pe,pe
+si	e	(DDD)Z	xa,ya,za	pe,pe,pe
+si	b	(DDD)V	xa,ya,za	pe,pe,pe
+si	a	(DZ)V	ya,onGround	pe,pe
+si	a	(I)V	dmg	pe
+si	b	(F)V	fallDamage2	pe
+si	a	(Llj;)Z	material	pe
+si	a	(FFF)V	xa,za,speed	pe,pe,pe
+si	a	(F)F	a	pe
+si	a	(Lfb;)V	level	pe
+si	b	(DDDFF)V	x,y,z,yRot,xRot	inferred,inferred,inferred,inferred,inferred
+si	c	(DDDFF)V	x,y,z,yRot,xRot	pe,pe,pe,pe,pe
+si	f	(Lsi;)F	e	pe
+si	f	(DDD)D	x2,y2,z2	pe,pe,pe
+si	g	(DDD)D	x2,y2,z2	pe,pe,pe
+si	g	(Lsi;)D	e	pe
+si	b	(Lgq;)V	player	pe
+si	h	(Lsi;)V	e	pe
+si	h	(DDD)V	xa,ya,za	pe,pe,pe
+si	a	(Lsi;I)Z	source,damage	pe,pe
+si	c	(Lsi;I)V	victim,score	pe,pe
+si	a	(Lbr;)Z	c	pe
+si	a	(D)Z	distance	pe
+si	c	(Lnq;)Z	entityTag	pe
+si	d	(Lnq;)V	entityTag	pe
+si	e	(Lnq;)V	entityTag	pe
+si	a	(Lnq;)V	tag	pe
+si	b	(Lnq;)V	tag	pe
+si	a	([D)Lsk;	values	inferred
+si	a	([F)Lsk;	values	inferred
+si	b	(II)Lhj;	resource,count	pe,pe
+si	a	(IIF)Lhj;	resource,count,yOffs	pe,pe,pe
+si	a	(Liw;F)Lhj;	itemInstance,yOffs	pe,pe
+si	a	(Lgq;)Z	player	pe
+si	a	(Lsi;)Leo;	e	inferred
+si	i	(Lsi;)V	riding	inferred
+si	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	pe,pe,pe,pe,pe,pe
+si	a	(DDD)V	xd,yd,zd	pe,pe,pe
+si	a	(B)V	eventId	pe
+si	c	(III)V	slot,item,auxValue	pe,pe,pe
+si	d	(I)Z	flag	inferred
+si	b	(IZ)V	flag,value	inferred,inferred
+si	a	(Lc;)V	lightning	inferred
+si	a	(Llo;)V	mob	inferred
+si	c	(DDD)Z	x,y,z	inferred,inferred,inferred
+sj	a	(Ljava/io/DataInputStream;)V	dis	inferred
+sj	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+sj	a	(Ltd;)V	listener	inferred
+sk	a	(Ljava/io/DataOutput;)V	dos	pe
+sk	a	(Ljava/io/DataInput;)V	dis	pe
+sk	a	(Lig;)V	tag	pe
+sk	a	(I)Lig;	index	pe
+sl	a	(II[BDDD)V	xOffs,zOffs,blocks,xRoom,yRoom,zRoom	pe,pe,pe,pe,pe,pe
+sl	a	(II[BDDDFFFIID)V	xOffs,zOffs,blocks,xCave,yCave,zCave,thickness,yRot,xRot,step,dist,yScale	pe,pe,pe,pe,pe,pe,pe,pe,pe,pe,pe,pe
+sl	a	(Lfb;IIII[B)V	level,x,z,xOffs,zOffs,blocks	pe,pe,pe,pe,pe,pe
+sm	a	(DDD)V	xOff,yOff,zOff	official,official,official
+sm	a	(DDDDDD)Z	x0,y0,z0,x1,y1,z1	official,official,official,official,official,official
+sm	a	(Leo;)Z	bb	official
+sn	<init>	(ILun;)V	id,base	pe,pe
+sn	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+sn	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+sn	b	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+sn	a	(Lfb;IIILeo;Ljava/util/ArrayList;)V	level,x,y,z,box,boxes	pe,pe,pe,pe,pe,pe
+sn	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+sn	b	(Lfb;IIILgq;)V	level,x,y,z,player	pe,pe,pe,pe,pe
+sn	b	(Lfb;IIII)V	level,x,y,z,data	pe,pe,pe,pe,pe
+sn	d	(Lxf;III)F	level,x,y,z	pe,pe,pe,pe
+sn	a	(Lsi;)F	source	pe
+sn	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+sn	a	(Ljava/util/Random;)I	random	pe
+sn	a	(II)I	face,data	inferred,inferred
+sn	a	(I)I	face	pe
+sn	a	(Lxf;IIII)I	level,x,y,z,face	pe,pe,pe,pe,pe
+sn	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+sn	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current	pe,pe,pe,pe,pe,pe
+sn	a	(IZ)Z	data,liquid	pe,pe
+sn	a	(Lfb;III)Z	level,x,y,z	pe,inferred,inferred,inferred
+sn	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sn	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sn	a	(Lfb;IIIIF)V	level,x,y,z,data,odds	inferred,inferred,inferred,inferred,inferred,inferred
+sn	b	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+sn	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+sn	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+sn	c	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sn	a	(Lfb;IIILlo;)V	level,x,y,z,by	pe,pe,pe,pe,pe
+so	<init>	(Ldz;IIIIII)V	layer,x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe,pe
+so	a	(Lfb;)V	level	pe
+so	a	(IIIIII)Z	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+sp	a	(IZ)V	item,doubleClick	inferred,inferred
+sp	a_	(I)Z	item	inferred
+sp	a	(IIIILns;)V	i,x,y,h,t	inferred,inferred,inferred,inferred,inferred
+sq	a	(Ljava/io/DataInputStream;)V	dis	inferred
+sq	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+sr	<init>	(Ljava/lang/String;)V	string	official
+ss	a	(Lpj;)Lss;	jsonFieldBuilder	inferred
+st	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+su	<init>	(D)V	data	inferred
+su	a	(Ljava/io/DataOutput;)V	dos	pe
+su	a	(Ljava/io/DataInput;)V	dis	pe
+sv	<init>	(ILbs;)V	id,tier	pe,pe
+sw	a	(Lyb;DDDFF)V	cart,x,y,z,rot,a	official,official,official,official,official,official
+sx	<init>	(IZ)V	id,lit	pe,pe
+sx	a	(ILjava/util/Random;)I	data,random	pe,pe
+sx	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sx	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sx	a	(Lxf;IIII)I	level,x,y,z,face	pe,pe,pe,pe,pe
+sx	b	(Lfb;IIILjava/util/Random;)V	level,xt,yt,zt,random	pe,pe,pe,pe,pe
+sx	a	(I)I	face	pe
+sx	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+sx	a	(ZLfb;III)V	lit,level,x,y,z	pe,pe,pe,pe,pe
+sx	a	(Lfb;IIILlo;)V	level,x,y,z,by	pe,pe,pe,pe,pe
+sx	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+sy	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+sy	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+sz	a	(Ljava/lang/String;)Lkx;	value	inferred
+sz	b	(Ljava/lang/String;)Lf;	value	inferred
+t	a	(DDDD)Ljava/nio/FloatBuffer;	a,b,c,d	official,official,official,official
+t	a	(FFFF)Ljava/nio/FloatBuffer;	a,b,c,d	official,official,official,official
+tb	a	(IIIDDD)V	x,y,z,xOff,yOff,zOff	official,official,official,official,official,official
+tb	a	(III)Z	x,y,z	official,official,official
+tb	a	(I)V	list	official
+tc	a	(Ljava/lang/Class;)Lbu;	e	inferred
+tc	a	(Lsi;)Lbu;	entity	pe
+tc	a	(Lfb;Ljf;Lse;Llo;Lkr;F)V	level,textures,font,player,options,a	pe,inferred,inferred,inferred,inferred,inferred
+tc	a	(Lsi;F)V	entity,a	pe,pe
+tc	a	(Lsi;DDDFF)V	entity,x,y,z,rot,a	pe,pe,pe,pe,pe,pe
+tc	a	(Lfb;)V	level	pe
+tc	a	(DDD)D	x,y,z	pe,pe,pe
+td	a	(Led;)V	packet	inferred
+td	b	(Lke;)V	packet	inferred
+td	a	(Ljava/lang/String;[Ljava/lang/Object;)V	reason,reasonObjects	inferred,inferred
+td	a	(Lyh;)V	packet	inferred
+td	a	(Lnv;)V	packet	inferred
+td	a	(Lid;)V	packet	inferred
+td	a	(Lwl;)V	packet	inferred
+td	a	(Ljr;)V	playerActionPacket	inferred
+td	a	(Ltq;)V	packet	inferred
+td	a	(Lrz;)V	packet	inferred
+td	a	(Lme;)V	packet	inferred
+td	a	(Luc;)V	packet	inferred
+td	a	(Lrb;)V	packet	inferred
+td	a	(Lgv;)V	useItemPacket	inferred
+td	a	(Lhm;)V	setCarriedItemPacket	inferred
+td	a	(Lrq;)V	packet	inferred
+td	a	(Lmz;)V	packet	inferred
+td	a	(Ldg;)V	packet	inferred
+td	a	(Lpa;)V	packet	inferred
+td	a	(Lsj;)V	packet	inferred
+td	a	(Lni;)V	packet	inferred
+td	a	(Ltn;)V	playerCommandPacket	inferred
+td	a	(Lml;)V	packet	inferred
+td	a	(Ljj;)V	packet	inferred
+td	a	(Lhe;)V	packet	inferred
+td	a	(Lqx;)V	packet	inferred
+td	a	(Lgh;)V	packet	inferred
+td	a	(Luq;)V	packet	inferred
+td	a	(Lno;)V	packet	inferred
+td	a	(La;)V	interactPacket	inferred
+td	a	(Ljc;)V	packet	inferred
+td	a	(Les;)V	packet	inferred
+td	a	(Lot;)V	packet	inferred
+td	a	(Lrh;)V	packet	inferred
+td	a	(Lit;)V	packet	inferred
+td	a	(Lmj;)V	packet	inferred
+td	a	(Lqn;)V	containerClickPacket	inferred
+td	a	(Lho;)V	packet	inferred
+td	a	(Ljx;)V	packet	inferred
+td	a	(Lud;)V	packet	inferred
+td	a	(Lmr;)V	packet	inferred
+td	a	(Lr;)V	packet	inferred
+td	a	(Lof;)V	packet	inferred
+td	a	(Lvl;)V	packet	inferred
+td	a	(Lvo;)V	packet	inferred
+td	a	(Lob;)V	increaseStatPacket	inferred
+td	a	(Ljv;)V	packet	inferred
+td	a	(Lqh;)V	inputPacket	inferred
+td	a	(Lby;)V	levelNoticePacket	inferred
+td	a	(Ley;)V	packet	inferred
+td	a	(Lah;)V	itemDataPacket	inferred
+td	a	(Lfl;)V	packet	inferred
+tf	<init>	(Lnet/minecraft/client/Minecraft;Lfb;Lgp;Lmx;)V	minecraft,level,user,connection	official,official,official,official
+tf	a	(Lsi;I)Z	source,dmg	official,official
+tf	c	(I)V	heal	official
+tf	a	(Lhj;)V	itemEntity	official
+tf	a	(Ljava/lang/String;)V	message	official
+tf	b	(I)V	dmg	official
+tf	b_	(I)V	newHealth	official
+tf	a	(Lvj;I)V	stat,count	inferred,inferred
+tf	b	(Lvj;I)V	stat,count	inferred,inferred
+tg	<init>	(II)V	id,tex	pe,pe
+tg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+tg	c	(I)Z	tile	pe
+tg	g	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+ti	b	(Lnq;)V	tag	inferred
+ti	a	(Lnq;)V	tag	inferred
+ti	a	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+tj	<init>	(Ljava/io/File;Z)V	dir,create	inferred,inferred
+tj	a	(II)Ljava/io/File;	x,z	inferred,inferred
+tj	a	(Lfb;II)Lli;	level,x,z	inferred,inferred,inferred
+tj	a	(Lfb;Lli;)V	level,levelChunk	inferred,inferred
+tj	a	(Lli;Lfb;Lnq;)V	chunk,level,tag	inferred,inferred,inferred
+tj	a	(Lfb;Lnq;)Lli;	level,tag	inferred,inferred
+tj	b	(Lfb;Lli;)V	level,levelChunk	inferred,inferred
+tk	a	(Lhi;)V	r	inferred
+tl	<init>	(Ljava/io/File;)V	baseDir	inferred
+tl	b	(Ljava/lang/String;)Leg;	levelId	inferred
+tl	a	(Ljava/lang/String;Ljava/lang/String;)V	levelId,newLevelName	inferred,inferred
+tl	c	(Ljava/lang/String;)V	levelId	inferred
+tl	a	([Ljava/io/File;)V	files	inferred
+tl	a	(Ljava/lang/String;Z)Lwk;	levelId,createPlayerDir	inferred,inferred
+tl	a	(Ljava/lang/String;)Z	levelId	inferred
+tl	a	(Ljava/lang/String;Lxr;)Z	levelId,progress	inferred,inferred
+tm	<init>	(ILjava/lang/String;)V	id,recording	inferred,inferred
+tm	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+tn	<init>	(Lsi;I)V	e,action	inferred,inferred
+tn	a	(Ljava/io/DataInputStream;)V	dis	inferred
+tn	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+tn	a	(Ltd;)V	listener	inferred
+to	<init>	(Liw;Ljava/util/List;)V	result,ingredients	inferred,inferred
+to	a	(Lmm;)Z	craftSlots	inferred
+to	b	(Lmm;)Liw;	craftingContainer	inferred
+tq	a	(Ljava/io/DataInputStream;)V	dis	inferred
+tq	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+tq	a	(Ltd;)V	listener	inferred
+tr	<init>	(ILjava/lang/String;I)V	id,name,itemId	inferred,inferred,inferred
+tu	<init>	([Lhy;)V	vertices	official
+tu	<init>	([Lhy;IIII)V	vertices,u0,v0,u1,v1	official,official,official,official,official
+tu	a	(Lns;F)V	t,scale	official,official
+tw	a	(IIII)V	x0,x1,y,col	inferred,inferred,inferred,inferred
+tw	b	(IIII)V	x,y0,y1,col	inferred,inferred,inferred,inferred
+tw	a	(IIIII)V	x0,y0,x1,y1,col	official,official,official,official,official
+tw	a	(IIIIII)V	x0,y0,x1,y1,col1,col2	official,official,official,official,official,official
+tw	a	(Lse;Ljava/lang/String;III)V	font,str,x,y,color	official,official,official,official,official
+tw	b	(Lse;Ljava/lang/String;III)V	font,str,x,y,color	official,official,official,official,official
+tw	b	(IIIIII)V	x,y,sx,sy,w,h	official,official,official,official,official,official
+ty	a	(ILjava/lang/Object;)V	idd,value	pe,pe
+ty	a	(I)B	id	pe
+ty	b	(I)I	id	inferred
+ty	c	(I)Ljava/lang/String;	id	pe
+ty	b	(ILjava/lang/Object;)V	id,value	inferred,inferred
+ty	a	(Ljava/util/List;Ljava/io/DataOutputStream;)V	items,output	pe,pe
+ty	a	(Ljava/io/DataOutputStream;)V	output	pe
+ty	a	(Ljava/io/DataOutputStream;Llw;)V	output,dataItem	pe,pe
+ty	a	(Ljava/io/DataInputStream;)Ljava/util/List;	input	pe
+ty	a	(Ljava/util/List;)V	dataItems	inferred
+tz	<init>	(Lgq;)V	player	official
+tz	a	(IIF)V	xm,ym,a	official,official,official
+tz	a	(F)V	a	official
+tz	a	(Lka;)V	button	inferred
+u	<init>	(Lff;F)V	humanoidModel,shadow	official,official
+u	b	(Llo;F)V	mob,a	official,official
+ua	<init>	(Ljava/util/Random;I)V	random,levels	pe,pe
+ua	a	(DD)D	x,y	pe,pe
+ua	a	([DDDDIIIDDD)[D	buffer,x,y,z,xSize,ySize,zSize,xScale,yScale,zScale	pe,pe,pe,pe,pe,pe,pe,pe,pe,pe
+ua	a	([DIIIIDDD)[D	sr,x,z,xSize,zSize,xScale,zScale,pow	pe,pe,pe,pe,pe,pe,pe,pe
+ub	<init>	(Ljava/util/Random;I)V	random,levels	inferred,inferred
+ub	a	([DDDIIDDD)[D	sr,x,y,xSize,zSize,xScale,zScale,freqMul	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+ub	a	([DDDIIDDDD)[D	buffer,x,y,ySize,zSize,xScale,yScale,freqMul,ampMul	inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred,inferred
+uc	a	(Ljava/io/DataInputStream;)V	dis	inferred
+uc	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+uc	a	(Ltd;)V	listener	inferred
+ud	<init>	(III[Ljava/lang/String;)V	x,y,z,lines	pe,pe,pe,inferred
+ud	a	(Ljava/io/DataInputStream;)V	dis	inferred
+ud	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+ud	a	(Ltd;)V	listener	inferred
+ue	<init>	(ILjava/lang/Class;Z)V	id,clas,onGround	pe,inferred,pe
+ue	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+ue	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+ue	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+ue	a	(ILjava/util/Random;)I	data,random	pe,pe
+ue	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+uf	<init>	(S)V	data	inferred
+uf	a	(Ljava/io/DataOutput;)V	dos	pe
+uf	a	(Ljava/io/DataInput;)V	dis	pe
+ug	<init>	(II)V	id,tex	inferred,inferred
+ug	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+ug	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+ug	f	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+ug	a	(II)I	face,data	inferred,inferred
+ug	a	(I)I	face	inferred
+ug	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+ug	b	(Lfb;IIILgq;)V	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+ug	c	(Lfb;IIILgq;)V	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+ug	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+ug	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+ug	g	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+ug	a	(Ljava/util/Random;)I	random	inferred
+ug	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+uh	a	(Lqz;)V	zone	official
+ui	a	(Lgq;)V	player	official
+ui	a	(IZ)V	eventKey,eventKeyState	official,official
+uj	<init>	(Lcy;Lkr;)V	lastScreen,options	official,official
+uj	a	(Lka;)V	button	official
+uj	a	(CI)V	eventCharacter,eventKey	official,official
+uj	a	(IIF)V	xm,ym,a	official,official,official
+uk	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	pe
+uk	a	(FZII)V	a,mouseFree,xMouse,yMouse	pe,pe,pe,pe
+uk	a	(II)V	w,h	inferred,inferred
+uk	a	(FII)V	br,w,h	pe,pe,pe
+uk	b	(FII)V	br,w,h	inferred,inferred,inferred
+uk	a	(IIIF)V	slot,x,y,a	pe,pe,pe,pe
+uk	a	(Ljava/lang/String;)V	string	pe
+uk	b	(Ljava/lang/String;)V	string	pe
+uk	c	(Ljava/lang/String;)V	messageId	pe
+ul	a	(Lfb;Lsi;)V	level,e	inferred,inferred
+ul	b	(Lfb;Lsi;)Z	level,e	inferred,inferred
+ul	c	(Lfb;Lsi;)Z	level,e	inferred,inferred
+um	<init>	(Ljava/lang/String;)V	msg	inferred
+un	<init>	(ILlj;)V	id,material	pe,pe
+un	<init>	(IILlj;)V	id,tex,material	pe,pe,pe
+un	a	(Lcr;)Lun;	soundType	pe
+un	f	(I)Lun;	i	pe
+un	a	(F)Lun;	f	pe
+un	b	(F)Lun;	explosionResistance	pe
+un	c	(F)Lun;	destroySpeed	pe
+un	b	(Z)Lun;	tick	pe
+un	a	(FFFFFF)V	x0,y0,z0,x1,y1,z1	pe,pe,pe,pe,pe,pe
+un	d	(Lxf;III)F	level,x,y,z	pe,pe,pe,pe
+un	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+un	d	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+un	a	(Lxf;IIII)I	level,x,y,z,face	pe,pe,pe,pe,pe
+un	a	(II)I	face,data	inferred,inferred
+un	a	(I)I	face	pe
+un	f	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+un	a	(Lfb;IIILeo;Ljava/util/ArrayList;)V	level,x,y,z,box,boxes	pe,pe,pe,pe,pe,pe
+un	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+un	a	(IZ)Z	data,liquid	pe,pe
+un	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+un	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+un	b	(Lfb;IIII)V	level,x,y,z,data	pe,pe,pe,pe,pe
+un	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+un	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+un	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+un	a	(Ljava/util/Random;)I	random	pe
+un	a	(ILjava/util/Random;)I	data,random	pe,pe
+un	a	(Lgq;)F	player	pe
+un	b_	(Lfb;IIII)V	level,x,y,z,data	pe,pe,pe,pe,pe
+un	a	(Lfb;IIIIF)V	level,x,y,z,data,odds	pe,pe,pe,pe,pe,pe
+un	b	(I)I	data	pe
+un	a	(Lsi;)F	source	pe
+un	a	(Lfb;IIILbr;Lbr;)Lux;	level,xt,yt,zt,a,b	pe,pe,pe,pe,pe,pe
+un	a	(Lbr;)Z	v	pe
+un	b	(Lbr;)Z	v	pe
+un	c	(Lbr;)Z	v	pe
+un	c	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+un	e	(Lfb;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+un	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+un	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+un	b	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+un	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+un	b	(Lfb;IIILgq;)V	level,x,y,z,player	pe,pe,pe,pe,pe
+un	a	(Lfb;IIILsi;Lbr;)V	level,x,y,z,e,current	pe,pe,pe,pe,pe,pe
+un	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+un	b	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+un	c	(Lxf;IIII)Z	level,x,y,z,dir	pe,pe,pe,pe,pe
+un	a	(Lfb;IIILsi;)V	level,x,y,z,entity	pe,pe,pe,pe,pe
+un	c	(Lfb;IIII)Z	level,x,y,z,dir	pe,pe,pe,pe,pe
+un	a	(Lfb;Lgq;IIII)V	level,player,x,y,z,data	pe,pe,pe,pe,pe,pe
+un	g	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+un	a	(Lfb;IIILlo;)V	level,x,y,z,by	pe,pe,pe,pe,pe
+un	a	(Ljava/lang/String;)Lun;	id	pe
+un	a	(Lfb;IIIII)V	level,x,y,z,b0,b1	pe,pe,pe,pe,pe,pe
+uo	<init>	(Lfb;)V	level	official
+uo	a	(II)Z	x,z	official,official
+uo	d	(II)V	x,z	official,official
+uo	c	(II)Lli;	x,z	official,official
+uo	b	(II)Lli;	x,z	official,official
+uo	a	(ZLxr;)Z	force,progressListener	official,official
+uo	a	(Lcj;II)V	parent,x,z	official,official,official
+up	<init>	(Lfb;)V	level	inferred
+up	e	(I)V	size	inferred
+up	b	(Lnq;)V	entityTag	inferred
+up	a	(Lnq;)V	tag	inferred
+up	b	(Lgq;)V	player	inferred
+uq	a	(Ljava/io/DataInputStream;)V	dis	inferred
+uq	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+uq	a	(Ltd;)V	listener	inferred
+ur	<init>	(Lfb;)V	level	pe
+us	<init>	(Lkk;F)V	model,shadow	official,official
+us	a	(Lbv;DDDFF)V	mob,x,y,z,rot,a	official,official,official,official,official,official
+ut	<init>	(Ljava/lang/String;Ljava/lang/String;JJZ)V	id,name,lastPlayed,sizeOnDisk,requiresConversion	inferred,inferred,inferred,inferred,inferred
+ut	a	(Lut;)I	that	inferred
+uu	<init>	(I)V	id	pe
+uu	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	pe,pe,pe,pe,pe,pe,pe
+uv	<init>	(I)V	id	inferred
+uv	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	inferred,inferred,inferred
+uw	<init>	(I)V	id	pe
+uw	a	(Lfb;IIILgq;)Z	level,x,y,z,player	pe,pe,pe,pe,pe
+uw	a	(II)I	face,data	inferred,inferred
+uw	a	(Lxf;III)V	level,x,y,z	pe,pe,pe,pe
+uw	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+uw	a	(ILjava/util/Random;)I	data,random	pe,pe
+uw	c	(I)I	data	inferred
+uw	d	(I)Z	data	pe
+uw	e	(I)Z	data	pe
+uw	a	(Lfb;IIIZ)V	level,x,y,z,occupied	pe,pe,pe,pe,pe
+uw	g	(Lfb;IIII)Lbp;	level,x,y,z,skipCount	pe,pe,pe,pe,pe
+ux	<init>	(IIIILbr;)V	x,y,z,f,pos	pe,pe,pe,pe,pe
+ux	<init>	(Lsi;)V	entity	pe
+uy	<init>	(I)V	id	pe
+uy	a	(Ljava/util/Random;)I	random	pe
+uy	a	(ILjava/util/Random;)I	data,random	pe,pe
+uy	a	(Lfb;Lgq;IIII)V	level,player,x,y,z,data	inferred,inferred,inferred,inferred,inferred,inferred
+uy	b	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+uy	a	(II)I	face,data	inferred,inferred
+uy	b	(I)I	data	pe
+uz	<init>	(FFZ)V	yRot,xRot,onGround	inferred,inferred,inferred
+uz	a	(Ljava/io/DataInputStream;)V	dis	inferred
+uz	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+v	a	([[FI)V	frustum,side	official,official
+va	a	([B)V	blocks	inferred
+vd	<init>	(I)V	id	pe
+vd	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+vd	a	(II)I	face,data	inferred,inferred
+vd	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+vd	b	(Lfb;IIILsi;)V	level,x,y,z,entity	inferred,inferred,inferred,inferred,inferred
+vd	h	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+vd	i	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+vd	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+vd	a	(ILjava/util/Random;)I	data,random	pe,pe
+ve	<init>	(II)V	id,tex	pe,pe
+ve	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+ve	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+ve	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+ve	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+ve	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+ve	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+ve	h	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+ve	a	(Lfb;IIILbr;Lbr;)Lux;	level,x,y,z,a,b	pe,pe,pe,pe,pe,pe
+ve	b	(Lfb;IIILjava/util/Random;)V	level,xt,yt,zt,random	pe,pe,pe,pe,pe
+vf	<init>	(Las;)V	jsonNodeType	inferred
+vg	a	(I)V	direction	inferred
+vg	a	(III)Z	x,y,z	inferred,inferred,inferred
+vg	a	(Lvx;)Lvg;	tilePos	inferred
+vg	b	(Lvg;)Z	rail	inferred
+vg	b	(III)Z	x,y,z	inferred,inferred,inferred
+vg	c	(Lvg;)Z	rail	inferred
+vg	d	(Lvg;)V	rail	inferred
+vg	c	(III)Z	x,y,z	inferred,inferred,inferred
+vg	a	(ZZ)V	hasSignal,first	inferred,inferred
+vh	<init>	(Ljava/io/File;)V	file	official
+vh	b	(Ljava/lang/String;)Ljava/lang/String;	line	official
+vh	a	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+vh	b	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+vh	c	(Lnet/minecraft/client/Minecraft;)V	minecraft	official
+vh	a	(Ljava/lang/String;)Ljava/io/InputStream;	name	official
+vi	<init>	(Lgq;Lls;III)V	player,container,slot,x,y	inferred,inferred,inferred,inferred,inferred
+vi	b	(Liw;)Z	item	inferred
+vi	a	(Liw;)V	carried	inferred
+vj	<init>	(ILjava/lang/String;Lwb;)V	id,name,valueFormat	inferred,inferred,inferred
+vj	<init>	(ILjava/lang/String;)V	id,name	inferred,inferred
+vj	a	(I)Ljava/lang/String;	value	inferred
+vl	<init>	(Lqq;)V	painting	pe
+vl	a	(Ljava/io/DataInputStream;)V	dis	inferred
+vl	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+vl	a	(Ltd;)V	listener	inferred
+vm	<init>	(Lnet/minecraft/client/Minecraft;)V	minecraft	inferred
+vm	a	(Lnu;)V	achievement	inferred
+vm	b	(Lnu;)V	achievement	inferred
+vn	<init>	(Lfb;)V	level	pe
+vn	a	(D)Z	distance	inferred
+vn	<init>	(Lfb;Llo;)V	level,mob	pe,pe
+vn	<init>	(Lfb;DDD)V	level,x,y,z	pe,pe,pe,pe
+vn	a	(DDDFF)V	xd,yd,zd,pow,uncertainty	inferred,inferred,inferred,inferred,inferred
+vn	a	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+vn	b	(Lnq;)V	entityTag	inferred
+vn	a	(Lnq;)V	tag	inferred
+vn	b	(Lgq;)V	player	inferred
+vo	a	(Ljava/io/DataInputStream;)V	dis	inferred
+vo	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+vo	a	(Ltd;)V	listener	inferred
+vp	<init>	(Lnet/minecraft/client/Minecraft;Ljava/lang/String;I)V	minecraft,ip,port	official,official,official
+vp	a	(CI)V	eventCharacter,eventKey	official,official
+vp	a	(Lka;)V	button	official
+vp	a	(IIF)V	xm,ym,a	official,official,official
+vq	<init>	(Ljava/awt/Component;)V	parent	official
+vr	<init>	(IIILhr;Ljava/lang/String;F)V	id,x,y,option,msg,value	official,official,official,official,official,official
+vr	a	(Z)I	hovered	official
+vr	b	(Lnet/minecraft/client/Minecraft;II)V	minecraft,xm,ym	official,official,official
+vr	c	(Lnet/minecraft/client/Minecraft;II)Z	minecraft,mx,my	official,official,official
+vr	a	(II)V	mx,my	official,official
+vs	<init>	(IIII)V	id,tier,icon,slot	inferred,inferred,inferred,inferred
+vt	<init>	(II)V	id,tex	pe,pe
+vt	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+vt	c	(I)Z	tile	pe
+vt	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+vt	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+vt	h	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+vt	g	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+vt	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+vu	<init>	(ILbs;)V	id,tier	pe,pe
+vu	a	(Lun;)Z	tile	pe
+vv	b	(FF)Lbr;	td,a	inferred,inferred
+vv	a	(II)Z	x,z	inferred,inferred
+vv	a	(JF)F	time,a	inferred,inferred
+vw	<init>	(Lkk;F)V	model,shadow	inferred,inferred
+vw	a	(Lgg;DDDFF)V	mob,x,y,z,rot,a	inferred,inferred,inferred,inferred,inferred,inferred
+vw	a	(Lgg;F)F	wolf,a	inferred,inferred
+vw	b	(Lgg;F)V	wolf,a	inferred,inferred
+vx	<init>	(III)V	x,y,z	pe,pe,pe
+vx	equals	(Ljava/lang/Object;)Z	that	inferred
+vy	a	(Ljava/lang/String;)V	name	inferred
+vy	c	(Ljava/lang/String;)V	value	inferred
+vy	b	(Ljava/lang/String;)V	value	inferred
+vz	<init>	(Lfb;)V	level	pe
+vz	b	(Lnq;)V	entityTag	inferred
+vz	a	(Lnq;)V	tag	inferred
+vz	a	(Lgq;)Z	player	pe
+vz	a	(Z)V	value	pe
+vz	a	(Lc;)V	lightning	inferred
+vz	b	(F)V	distance	inferred
+w	a	(Lka;)V	button	inferred
+w	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+w	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+wa	<init>	(I)V	length	pe
+wa	<init>	([B)V	data	pe
+wa	a	(III)I	x,y,z	pe,pe,pe
+wa	a	(IIII)V	x,y,z,val	pe,pe,pe,pe
+wb	a	(I)Ljava/lang/String;	value	inferred
+wc	d_	(I)Liw;	slot	inferred
+wc	a	(II)Liw;	slot,count	inferred,inferred
+wc	a	(ILiw;)V	slot,item	inferred,inferred
+wc	a_	(Lgq;)Z	player	inferred
+wd	<init>	(IILjava/lang/Object;Lwd;)V	hash,key,value,next	inferred,inferred,inferred,inferred
+wd	equals	(Ljava/lang/Object;)Z	that	inferred
+we	b	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+we	a	(FFFFFF)V	time,r,bob,yRot,xRot,scale	official,official,official,official,official,official
+wf	<init>	(IZ)V	id,on	inferred,inferred
+wf	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+wf	g	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+wf	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+wf	a	(II)I	face,data	inferred,inferred
+wf	b	(Lxf;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+wf	a	(I)I	face	inferred
+wf	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+wf	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+wf	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+wf	g	(Lfb;IIII)Z	level,x,y,z,data	inferred,inferred,inferred,inferred,inferred
+wf	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+wf	a	(Lfb;IIILlo;)V	level,x,y,z,by	inferred,inferred,inferred,inferred,inferred
+wf	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+wf	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+wf	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+wg	<init>	(I)V	id	pe
+wg	a	(Lxf;IIII)I	level,x,y,z,face	pe,pe,pe,pe,pe
+wg	b	(Lxf;III)I	level,x,y,z	pe,pe,pe,pe
+wg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+wg	a	(ILjava/util/Random;)I	data,random	pe,pe
+wh	<init>	(Lfb;)V	level	pe
+wh	b	(F)V	distance	pe
+wh	a_	(FF)V	xa,ya	pe,pe
+wi	<init>	(I)V	id	inferred
+wi	a	(SLfb;)Lir;	mapId,level	inferred,inferred
+wi	a	(Liw;Lfb;)Lir;	item,level	inferred,inferred
+wi	a	(Lfb;Lsi;Lir;)V	level,e,data	inferred,inferred,inferred
+wi	a	(Liw;Lfb;Lsi;IZ)V	item,level,e,slot,selected	inferred,inferred,inferred,inferred,inferred
+wi	b	(Liw;Lfb;Lgq;)V	item,level,player	inferred,inferred,inferred
+wj	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+wk	a	(Lwr;)Lbe;	dimension	pe
+wk	a	(Leg;Ljava/util/List;)V	levelData,players	pe,inferred
+wk	a	(Leg;)V	levelData	pe
+wk	a	(Ljava/lang/String;)Ljava/io/File;	id	inferred
+wl	a	(Ljava/io/DataInputStream;)V	dis	inferred
+wl	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+wl	a	(Ltd;)V	listener	inferred
+wm	<init>	(I)V	size	official
+wn	<init>	(Lfb;)V	level	pe
+wn	b	(F)V	distance	pe
+wn	b	(Lnq;)V	tag	pe
+wn	a	(Lnq;)V	tag	pe
+wo	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+wp	a	(Lwr;)Lbe;	dimension	pe
+wp	a	(Leg;Ljava/util/List;)V	levelData,players	pe,pe
+wp	a	(Leg;)V	levelData	inferred
+wp	a	(Ljava/lang/String;)Ljava/io/File;	id	inferred
+wr	a	(Lfb;)V	level	pe
+wr	a	(II)Z	x,z	pe,pe
+wr	a	(JF)F	time,a	pe,pe
+wr	a	(FF)[F	td,a	pe,pe
+wr	b	(FF)Lbr;	td,a	pe,pe
+wr	a	(I)Lwr;	id	pe
+ws	<init>	(Ljava/lang/String;)V	name	pe
+ws	a	(Ljava/io/DataOutput;)V	dos	pe
+ws	a	(Ljava/io/DataInput;)V	dis	pe
+wt	a	(Lhi;)V	r	inferred
+wu	<init>	(Lfb;DDD)V	level,x,y,z	official,official,official,official
+wu	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+wv	<init>	(Ljava/lang/String;Ler;)V	s,thingWithPosition	inferred,inferred
+wv	<init>	(Ljava/lang/String;Ljava/lang/Throwable;Ler;)V	s,throwable,thingWithPosition	inferred,inferred,inferred
+ww	<init>	(I)V	id	inferred
+ww	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+ww	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+wy	<init>	(Lgp;Ljava/io/File;)V	user,workDir	inferred,inferred
+wy	a	(Lvj;I)V	stat,count	inferred,inferred
+wy	a	(Ljava/util/Map;Lvj;I)V	map,stat,count	inferred,inferred,inferred
+wy	a	(Ljava/util/Map;)V	map	inferred
+wy	b	(Ljava/util/Map;)V	map	inferred
+wy	c	(Ljava/util/Map;)V	map	inferred
+wy	a	(Ljava/lang/String;)Ljava/util/Map;	json	inferred
+wy	a	(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;	name,sessionId,map	inferred,inferred,inferred
+wy	a	(Lnu;)Z	achievement	inferred
+wy	b	(Lnu;)Z	achievement	inferred
+wy	a	(Lvj;)I	stat	inferred
+xa	<init>	(Lnet/minecraft/client/Minecraft;Lmx;)V	minecraft,connection	official,official
+xa	a	(Lgq;)V	player	official
+xa	b	(IIII)Z	x,y,z,face	official,official,official,official
+xa	a	(IIII)V	x,y,z,face	official,official,official,official
+xa	c	(IIII)V	x,y,z,face	official,official,official,official
+xa	a	(F)V	a	official
+xa	a	(Lfb;)V	level	official
+xa	a	(Lgq;Lfb;Liw;IIII)Z	player,level,item,x,y,z,face	official,official,official,official,official,official,official
+xa	a	(Lgq;Lfb;Liw;)Z	player,level,item	official,official,official
+xa	b	(Lfb;)Lgq;	level	official
+xa	b	(Lgq;Lsi;)V	player,entity	official,official
+xa	a	(Lgq;Lsi;)V	player,entity	official,official
+xa	a	(IIIZLgq;)Liw;	containerId,slotNum,buttonNum,shiftDown,player	official,official,official,inferred,official
+xa	a	(ILgq;)V	containerId,player	official,official
+xc	<init>	(Lwy;)V	stats	inferred
+xc	a	(Lka;)V	button	inferred
+xc	a	(CI)V	eventCharacter,eventKey	inferred,inferred
+xc	a	(IIF)V	xm,ym,a	inferred,inferred,inferred
+xc	b	(IIF)V	xm,ym,a	inferred,inferred,inferred
+xd	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+xd	<init>	(Lfb;DDDDDDF)V	level,x,y,z,xa,ya,za,scale	official,official,official,official,official,official,official,official
+xd	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+xe	<init>	(I)V	tile	pe
+xe	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+xf	a	(III)I	x,y,z	pe,pe,pe
+xf	b	(III)Los;	x,y,z	inferred,inferred,inferred
+xf	a	(IIII)F	x,y,z,min	inferred,inferred,inferred,inferred
+xf	c	(III)F	x,y,z	pe,pe,pe
+xf	e	(III)I	x,y,z	pe,pe,pe
+xf	f	(III)Llj;	xx,i,zz	pe,pe,pe
+xf	g	(III)Z	x,i,z	pe,pe,pe
+xf	h	(III)Z	x,y,z	inferred,inferred,inferred
+xg	<init>	(I)V	id	inferred
+xg	a	(ILjava/util/Random;)I	data,random	inferred,inferred
+xg	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+xg	h	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+xg	a	(Lxf;IIII)I	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+xg	a	(I)I	face	inferred
+xg	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+xg	c	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+xg	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+xg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	inferred,inferred,inferred,inferred,inferred
+xg	a	(Lfb;IIILlo;)V	level,x,y,z,by	inferred,inferred,inferred,inferred,inferred
+xg	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+xh	<init>	(II)V	id,tex	inferred,inferred
+xh	d	(Lfb;III)Leo;	level,x,y,z	inferred,inferred,inferred,inferred
+xh	e	(Lfb;IIII)Z	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+xh	a	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+xh	d	(Lfb;IIII)V	level,x,y,z,face	inferred,inferred,inferred,inferred,inferred
+xh	a	(Lfb;IIII)V	level,x,y,z,type	inferred,inferred,inferred,inferred,inferred
+xh	h	(Lfb;III)Z	level,x,y,z	inferred,inferred,inferred,inferred
+xh	a	(Lxf;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+xh	b	(Lfb;IIILgq;)V	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+xh	a	(Lfb;IIILgq;)Z	level,x,y,z,player	inferred,inferred,inferred,inferred,inferred
+xh	b	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+xh	c	(Lxf;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+xh	c	(Lfb;IIII)Z	level,x,y,z,dir	inferred,inferred,inferred,inferred,inferred
+xi	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	inferred,inferred,inferred,inferred,inferred
+xj	<init>	(Lfb;)V	level	inferred
+xj	b	(Lnq;)V	entityTag	inferred
+xj	a	(Lnq;)V	tag	inferred
+xj	a	(Lgq;)Z	player	inferred
+xj	a_	(FF)V	xa,ya	inferred,inferred
+xk	<init>	(IIIJ)V	x,y,z,when	inferred,inferred,inferred,inferred
+xl	<init>	(Lfb;)V	level	pe
+xl	a	(Lyo;)Ljz;	chunk	pe
+xl	a	(II)Ljz;	x,z	pe,pe
+xl	b	(II)D	x,z	inferred,inferred
+xl	a	(IIII)[Ljz;	x,z,w,h	pe,pe,pe,pe
+xl	a	([DIIII)[D	temperatures,x,z,w,h	inferred,inferred,inferred,inferred,inferred
+xl	a	([Ljz;IIII)[Ljz;	biomes,x,z,w,h	inferred,pe,pe,pe,pe
+xm	<init>	(Lfb;DDDDDD)V	level,x,y,z,xa,ya,za	official,official,official,official,official,official,official
+xm	c	(F)Lxm;	power	official
+xm	d	(F)Lxm;	scale	official
+xm	a	(Lns;FFFFFF)V	t,a,xa,ya,za,xa2,za2	official,official,official,official,official,official,official
+xm	b	(Lnq;)V	entityTag	official
+xm	a	(Lnq;)V	tag	official
+xo	<init>	(Lkk;Lkk;F)V	model,armor,shadow	official,official,official
+xo	a	(Ldj;IF)Z	sheep,layer,a	official,official,official
+xp	<init>	(Lfb;Ljava/lang/String;)V	level,name	official,official
+xp	a	(Lsi;I)Z	source,dmg	official,official
+xp	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	official,official,official,official,official,official
+xp	c	(III)V	slot,itemId,auxValue	official,official,official
+xq	<init>	(Lfb;)V	level	pe
+xq	b	(Lnq;)V	entityTag	pe
+xq	a	(Lnq;)V	tag	pe
+xq	a	(Lsi;I)Z	sourceEntity,dmg	pe,pe
+xq	d	(Lsi;)V	target	pe
+xr	b	(Ljava/lang/String;)V	string	inferred
+xr	d	(Ljava/lang/String;)V	status	inferred
+xr	a	(I)V	i	inferred
+xs	<init>	(Lya;)V	sign	official
+xs	a	(Lka;)V	button	official
+xs	a	(CI)V	ch,eventKey	official,official
+xs	a	(IIF)V	xm,ym,a	official,official,official
+xt	<init>	(ILjava/lang/String;Lwb;)V	id,name,statValueFormat	inferred,inferred,inferred
+xt	<init>	(ILjava/lang/String;)V	id,name	inferred,inferred
+xu	<init>	(I)V	id	pe
+xu	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+xv	<init>	(Lfb;J)V	level,seed	pe,pe
+xv	a	(II[B[Ljz;[D)V	xOffs,zOffs,blocks,biomes,temperatures	pe,pe,pe,inferred,pe
+xv	a	(II[B[Ljz;)V	xOffs,zOffs,blocks,biomes	pe,pe,pe,inferred
+xv	c	(II)Lli;	x,z	pe,pe
+xv	b	(II)Lli;	xOffs,zOffs	pe,pe
+xv	a	([DIIIIII)[D	buffer,x,y,z,xSize,ySize,zSize	pe,pe,pe,pe,pe,pe,pe
+xv	a	(II)Z	x,y	pe,pe
+xv	a	(Lcj;II)V	parent,xt,zt	pe,pe,pe
+xv	a	(ZLxr;)Z	force,progressListener	inferred,inferred
+xw	<init>	(Lkk;FF)V	model,shadow,scale	official,official,official
+xw	a	(Lnp;F)V	mob,a	official,official
+xx	a	(Lfb;Ljava/util/Random;III)Z	level,random,x,y,z	pe,pe,pe,pe,pe
+xy	<init>	(II)V	id,tex	inferred,inferred
+xz	a	(Ljava/util/Random;)Lpc;	random	pe
+y	a	(Lhi;)V	r	pe
+ya	b	(Lnq;)V	tag	pe
+ya	a	(Lnq;)V	tag	pe
+yb	<init>	(Lfb;)V	level	inferred
+yb	a	(Lsi;)Leo;	e	inferred
+yb	<init>	(Lfb;DDDI)V	level,xo,yo,zo,type	inferred,inferred,inferred,inferred,inferred
+yb	a	(Lsi;I)Z	source,dmg	inferred,inferred
+yb	a	(DDDD)Lbr;	x,y,z,offs	inferred,inferred,inferred,inferred
+yb	i	(DDD)Lbr;	x,y,z	inferred,inferred,inferred
+yb	b	(Lnq;)V	entityTag	inferred
+yb	a	(Lnq;)V	tag	inferred
+yb	h	(Lsi;)V	e	inferred
+yb	d_	(I)Liw;	slot	inferred
+yb	a	(II)Liw;	slot,count	inferred,inferred
+yb	a	(ILiw;)V	slot,item	inferred,inferred
+yb	a	(Lgq;)Z	player	inferred
+yb	a	(DDDFFI)V	x,y,z,yRot,xRot,steps	inferred,inferred,inferred,inferred,inferred,inferred
+yb	a	(DDD)V	xd,yd,zd	inferred,inferred,inferred
+yb	a_	(Lgq;)Z	player	inferred
+yc	<init>	(I)V	id	inferred
+yc	a	(Liw;Lgq;Lfb;IIII)Z	instance,player,level,x,y,z,face	inferred,inferred,inferred,inferred,inferred,inferred,inferred
+yd	a	(Leo;)Z	bb	pe
+yd	a	(DDD)V	xOff,yOff,zOff	pe,pe,pe
+ye	a	(Lkr;)V	options	official
+ye	a	(Ljava/lang/String;Ljava/io/File;)V	name,file	official,official
+ye	b	(Ljava/lang/String;Ljava/io/File;)V	name,file	official,official
+ye	c	(Ljava/lang/String;Ljava/io/File;)V	name,file	official,official
+ye	a	(Llo;F)V	player,a	official,official
+ye	a	(Ljava/lang/String;FFFFF)V	name,x,y,z,volume,pitch	official,official,official,official,official,official
+ye	b	(Ljava/lang/String;FFFFF)V	name,x,y,z,volume,pitch	official,official,official,official,official,official
+ye	a	(Ljava/lang/String;FF)V	name,volume,pitch	official,official,official
+yf	a	(Ljava/lang/Object;)Z	jsonNode	inferred
+yf	b	(Ljava/lang/Object;)Ljava/lang/Object;	jsonNode	inferred
+yg	<init>	(II)V	id,tex	pe,pe
+yg	a	(III)V	id,flame,burn	pe,pe,pe
+yg	d	(Lfb;III)Leo;	level,x,y,z	pe,pe,pe,pe
+yg	a	(Ljava/util/Random;)I	random	pe
+yg	a	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+yg	a	(Lfb;IIIILjava/util/Random;I)V	level,x,y,z,chance,random,age	pe,pe,pe,pe,pe,pe,inferred
+yg	h	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+yg	i	(Lfb;III)I	level,x,y,z	pe,pe,pe,pe
+yg	c	(Lxf;III)Z	level,x,y,z	pe,pe,pe,pe
+yg	g	(Lfb;IIII)I	level,x,y,z,odds	pe,pe,pe,pe,pe
+yg	a	(Lfb;III)Z	level,x,y,z	pe,pe,pe,pe
+yg	a	(Lfb;IIII)V	level,x,y,z,type	pe,pe,pe,pe,pe
+yg	e	(Lfb;III)V	level,x,y,z	pe,pe,pe,pe
+yg	b	(Lfb;IIILjava/util/Random;)V	level,x,y,z,random	pe,pe,pe,pe,pe
+yh	<init>	(Ljava/lang/String;)V	reason	inferred
+yh	a	(Ljava/io/DataInputStream;)V	dis	inferred
+yh	a	(Ljava/io/DataOutputStream;)V	dos	inferred
+yh	a	(Ltd;)V	listener	inferred
+yi	<init>	(IZ)V	id,fullSize	pe,pe
+yi	a	(II)I	face,data	inferred,inferred
+yi	a	(I)I	face	pe
+yi	e	(Lfb;III)V	level,x,y,z	inferred,inferred,inferred,inferred
+yi	a	(ILjava/util/Random;)I	data,random	pe,pe
+yi	a	(Ljava/util/Random;)I	random	pe
+yi	b	(I)I	data	pe
+yi	b	(Lxf;IIII)Z	level,x,y,z,face	pe,pe,pe,pe,pe
+yj	<init>	(Ljava/lang/String;)V	unescapedString	inferred
+yk	<init>	(Lfb;)V	level	inferred
+yl	<init>	(Lgq;Lls;Lls;III)V	player,craftSlots,container,slot,x,y	inferred,inferred,inferred,inferred,inferred,inferred
+yl	b	(Liw;)Z	item	inferred
+yl	a	(Liw;)V	carried	inferred
+ym	<init>	(IIZ)V	id,nutrition,isMeat	pe,pe,pe
+ym	a	(Liw;Lfb;Lgq;)Liw;	instance,level,player	pe,pe,pe
+yn	a	(Lcl;)F	spider	official
+yn	a	(Lcl;IF)Z	spider,layer,a	official,official,official
+yo	<init>	(II)V	x,z	pe,pe
+yo	a	(II)I	x,z	pe,pe
+yo	equals	(Ljava/lang/Object;)Z	that	inferred
+z	<init>	(Liu;)V	inventory	inferred
+z	<init>	(Liu;Z)V	inventory,active	inferred,inferred
+z	a	(Lls;)V	container	inferred
+z	a	(Lgq;)V	player	inferred
+z	b	(Lgq;)Z	player	inferred
+z	a	(I)Liw;	slotIndex	inferred

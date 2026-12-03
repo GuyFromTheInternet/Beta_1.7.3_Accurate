@@ -1,0 +1,51 @@
+# Found by comparing every PE function body and header with the Java code (2026-12-03), instead of searching for single words.
+# 1. names that PE gives and that had an inferred name before
+Options.wheelZoom        isFlying           # PE Options: isFlying, smoothCamera, fixedCamera, flySpeed, cameraSpeed, guiScale: same order and defaults
+Options.freeCamera       fixedCamera        # PE Options::fixedCamera; same use in GameRenderer (PE GameRenderer.cpp:432)
+Options.cameraZoom       flySpeed           # PE Options::flySpeed (default 1), after fixedCamera; the wheel changes it while isFlying
+Options.cameraZoomO      cameraSpeed        # PE Options::cameraSpeed (default 1), after flySpeed
+Options.ao               ambientOcclusion   # PE Options::ambientOcclusion, also saved as "ao" (Options.cpp:276)
+LocalPlayer.smoothFloat1 smoothFlyX         # PE LocalPlayer.h:92, the three SmoothFloat fields in this order
+LocalPlayer.smoothFloat2 smoothFlyY         # PE LocalPlayer.h:93
+LocalPlayer.smoothFloat3 smoothFlyZ         # PE LocalPlayer.h:94
+Arrow.player             playerArrow        # PE Arrow::playerArrow, also saved as "player"
+Player.sleeping          playerIsSleeping   # PE Player::playerIsSleeping, also saved as "Sleeping"
+Player.sleepTimer        sleepCounter       # PE Player::sleepCounter, also saved as "SleepTimer"
+Player.getSleepTimer     getSleepTimer      # PE Player::getSleepTimer
+LevelData.version        storageVersion     # PE LevelData::storageVersion, returned by getStorageVersion
+ConfirmScreen.yesText    yesButtonText      # PE ConfirmScreen::yesButtonText
+ConfirmScreen.noText     noButtonText       # PE ConfirmScreen::noButtonText
+TileEntityRenderer.levelChanged onNewLevel  # PE TileEntityRenderer::onNewLevel, called from the same loop in the dispatcher
+Recipes.getRecipies      getRecipes         # PE Recipes::getRecipes
+FurnaceRecipes.getRecipies getRecipes       # PE FurnaceRecipes::getRecipes
+Painting$Motive.LONGEST_NAME MAX_MOTIVE_NAME_LENGTH # PE Motive::MAX_MOTIVE_NAME_LENGTH, "SkullAndRoses".length()
+Level.allPlayersAsleep   allPlayersSleeping # PE ServerLevel::allPlayersSleeping, same body
+SelectWorldScreen.deleteButton bDelete      # PE SelectWorldScreen::bDelete, active only while a row is selected
+# 2. same name as before, but PE has the member too: tag pe instead of inferred
+LevelData.time           time               # PE LevelData::time
+LevelData.lastPlayed     lastPlayed         # PE LevelData::lastPlayed
+LevelData.sizeOnDisk     sizeOnDisk         # PE LevelData::sizeOnDisk
+LevelData.dimension      dimension          # PE LevelData::dimension
+LevelData.levelName      levelName          # PE LevelData::levelName
+LevelData.getTime        getTime            # PE LevelData::getTime
+LevelData.getSizeOnDisk  getSizeOnDisk      # PE LevelData::getSizeOnDisk
+LevelData.getDimension   getDimension       # PE LevelData::getDimension
+LevelData.setTime        setTime            # PE LevelData::setTime
+LevelData.setSizeOnDisk  setSizeOnDisk      # PE LevelData::setSizeOnDisk
+LevelData.getLevelName   getLevelName       # PE LevelData::getLevelName
+LevelData.setLevelName   setLevelName       # PE LevelData::setLevelName
+LevelData.getLastPlayed  getLastPlayed      # PE LevelData::getLastPlayed
+Level.getLevelStorage    getLevelStorage    # PE Level::getLevelStorage
+Mob.isSleeping           isSleeping         # PE Mob::isSleeping
+PathfinderMob.setPath    setPath            # PE PathfinderMob::setPath
+PathfinderMob.getAttackTarget getAttackTarget # PE PathfinderMob::getAttackTarget
+PathfinderMob.setAttackTarget setAttackTarget # PE PathfinderMob::setAttackTarget
+SignTileEntity.editable  editable           # PE SignTileEntity::editable
+SignTileEntity.isEditable isEditable        # PE SignTileEntity::isEditable
+SignTileEntity.setEditable setEditable      # PE SignTileEntity::setEditable
+ItemInstance.setAuxValue setAuxValue        # PE ItemInstance::setAuxValue
+FoodItem.getNutrition    getNutrition       # PE FoodItem::getNutrition
+TextBox.setFocus         setFocus           # PE TextBox::setFocus
+DoorTile.isOpen          isOpen             # PE DoorTile::isOpen
+FurnaceTile.random       random             # PE FurnaceTile::random
+Options.guiScale         guiScale           # PE Options::guiScale

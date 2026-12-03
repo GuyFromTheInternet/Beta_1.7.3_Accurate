@@ -180,7 +180,7 @@ def join(client_kind, server_kind, port):
     st, ct = read(slog), read(clog)
     ok = code == 0 and "logged in with entity id" in st and "<Harness> hello from the harness" in st and "HARNESS: RECEIVED" in ct and os.path.exists(shot)
     print(f"multiplayer, {client_kind} client on {server_kind} server:", "OK" if ok else f"FAILED (exit {code})",
-          *[l for l in ct.splitlines() if "HARNESS" in l or "Exception" in l][:6],
+          *[l for l in ct.splitlines() if "HARNESS" in l or "Exception" in l][:14],
           *[l for l in st.splitlines() if "Harness" in l or "Exception" in l][:8], sep="\n  ")
     return ok
 

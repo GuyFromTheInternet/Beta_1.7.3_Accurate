@@ -11,10 +11,16 @@ c	a	net/minecraft/network/packet/InteractPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	aa	net/minecraft/world/level/tile/TransparentTile
@@ -55,14 +61,24 @@ c	ab	net/minecraft/network/packet/SetRidingPacket
 		c	tag=official
 	m	(Lfe;Lfe;)V	<init>	<init>
 		c	tag=official
+		p	1		e
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 c	ac	net/minecraft/world/item/crafting/ArmorRecipes
 	c	tag=official
 	f	[[Ljava/lang/String;	a	shapes
@@ -79,8 +95,16 @@ c	ad	net/minecraft/world/entity/monster/Giant
 	c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	(III)F	a	getWalkTargetValue
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 c	ae	net/minecraft/world/inventory/InventoryMenu
 	c	tag=official
 	f	Lk;	a	craftSlots
@@ -91,14 +115,26 @@ c	ae	net/minecraft/world/inventory/InventoryMenu
 		c	tag=official
 	m	(Lji;)V	<init>	<init>
 		c	tag=official
+		p	1		inventory
+			c	tag=inferred
 	m	(Lji;Z)V	<init>	<init>
 		c	tag=official
+		p	1		inventory
+			c	tag=inferred
+		p	2		active
+			c	tag=inferred
 	m	(Lmn;)V	a	slotsChanged
 		c	tag=official
+		p	1		container
+			c	tag=inferred
 	m	(Lhl;)V	a	removed
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	af	net/minecraft/world/level/tile/SnowTile
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -137,6 +173,8 @@ c	ag	net/minecraft/server/MinecraftServer$CloseListener
 		c	tag=official
 	m	(Ljava/awt/event/WindowEvent;)V	windowClosing	windowClosing
 		c	tag=official
+		p	1		windowEvent
+			c	tag=inferred
 c	ah	com/mojang/nbt/CompoundTag
 	c	tag=official
 	f	Ljava/util/Map;	a	tags
@@ -145,8 +183,12 @@ c	ah	com/mojang/nbt/CompoundTag
 		c	tag=official
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	(Ljava/lang/String;Lix;)V	a	put
@@ -199,6 +241,10 @@ c	ah	com/mojang/nbt/CompoundTag
 			c	tag=pe
 	m	(Ljava/lang/String;[B)V	a	putByteArray
 		c	tag=official
+		p	1		name
+			c	tag=pe
+		p	2		value
+			c	tag=inferred
 	m	(Ljava/lang/String;Lah;)V	a	putCompound
 		c	tag=official
 		p	1		name
@@ -271,6 +317,8 @@ c	ai	net/minecraft/server/ServerWindow$1
 		c	tag=official
 	m	(Ljava/awt/event/ActionEvent;)V	actionPerformed	actionPerformed
 		c	tag=official
+		p	1		actionEvent
+			c	tag=inferred
 c	aj	net/minecraft/world/level/tile/LiquidTileStatic
 	c	tag=official
 	m	(ILmh;)V	<init>	<init>
@@ -331,6 +379,8 @@ c	ak	net/minecraft/server/ServerWindow$2
 		c	tag=official
 	m	(Ljava/awt/event/FocusEvent;)V	focusGained	focusGained
 		c	tag=official
+		p	1		focusEvent
+			c	tag=inferred
 c	al	net/minecraft/world/level/tile/TntTile
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -385,10 +435,32 @@ c	am	net/minecraft/world/level/tile/HellSandTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIILfe;)V	a	entityInside
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		entity
+			c	tag=inferred
 c	an	net/minecraft/network/packet/LoginPacket
 	c	tag=official
 	f	I	a	clientVersion
@@ -407,10 +479,16 @@ c	an	net/minecraft/network/packet/LoginPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ao	net/minecraft/network/packet/MovePlayerPacket$Pos
@@ -419,8 +497,12 @@ c	ao	net/minecraft/network/packet/MovePlayerPacket$Pos
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ap	net/minecraft/world/entity/Creature
@@ -437,22 +519,82 @@ c	as	net/minecraft/world/level/tile/PortalTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;III)Z	b_	trySpawnPortal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lla;IIII)Z	a	shouldRenderFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	(Lfv;IIILfe;)V	a	entityInside
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		entity
+			c	tag=inferred
 c	at	net/minecraft/server/PlayerViewMap$ViewedChunk
 	c	tag=inferred
 	f	Ljava/util/List;	b	players
@@ -485,22 +627,38 @@ c	at	net/minecraft/server/PlayerViewMap$ViewedChunk
 		c	tag=official
 	m	(Lfy;)V	a	addPlayer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Lfy;)V	b	removePlayer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(III)V	a	tileChanged
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lkx;)V	a	sendToPlayers
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	()V	a	broadcastChanges
 		c	tag=inferred
 	m	(Lbm;)V	a	sendTileEntity
 		c	tag=inferred
+		p	1		te
+			c	tag=inferred
 c	au	net/minecraft/world/item/crafting/FoodRecipies
 	c	tag=official
 	m	()V	<init>	<init>
 		c	tag=official
 	m	(Lib;)V	a	addRecipes
 		c	tag=official
+		p	1		r
+			c	tag=inferred
 c	av	net/minecraft/world/level/levelgen/synth/ImprovedNoise
 	c	tag=official
 	f	[I	d	p
@@ -621,34 +779,64 @@ c	ay	net/minecraft/world/CompoundContainer
 		c	tag=official
 	m	(Ljava/lang/String;Lmn;Lmn;)V	<init>	<init>
 		c	tag=official
+		p	1		name
+			c	tag=inferred
+		p	2		c1
+			c	tag=inferred
+		p	3		c2
+			c	tag=inferred
 	m	()I	h_	getContainerSize
 		c	tag=official
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	(I)Ljl;	a	getItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()I	c	getMaxStackSize
 		c	tag=official
 	m	()V	d	setChanged
 		c	tag=official
 	m	(Lhl;)Z	a_	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	az	com/mojang/nbt/NbtIo
 	c	tag=official
 	m	()V	<init>	<init>
 		c	tag=official
 	m	(Ljava/io/InputStream;)Lah;	a	readCompressed
 		c	tag=official
+		p	0		in
+			c	tag=inferred
 	m	(Lah;Ljava/io/OutputStream;)V	a	writeCompressed
 		c	tag=official
+		p	0		tag
+			c	tag=inferred
+		p	1		outputStream
+			c	tag=inferred
 	m	(Ljava/io/DataInput;)Lah;	a	read
 		c	tag=official
+		p	0		dis
+			c	tag=pe
 	m	(Lah;Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	0		tag
+			c	tag=pe
+		p	1		dos
+			c	tag=pe
 c	b	net/minecraft/world/entity/SynchedEntityData$DataItem
 	c	tag=official
 	f	I	a	type
@@ -661,10 +849,18 @@ c	b	net/minecraft/world/entity/SynchedEntityData$DataItem
 		c	tag=official
 	m	(IILjava/lang/Object;)V	<init>	<init>
 		c	tag=official
+		p	1		type
+			c	tag=pe
+		p	2		id
+			c	tag=pe
+		p	3		value
+			c	tag=inferred
 	m	()I	a	getId
 		c	tag=official
 	m	(Ljava/lang/Object;)V	a	setValue
 		c	tag=official
+		p	1		value
+			c	tag=inferred
 	m	()Ljava/lang/Object;	b	getValue
 		c	tag=official
 	m	()I	c	getType
@@ -683,42 +879,160 @@ c	ba	net/minecraft/server/QueuedCommand
 		c	tag=inferred
 	m	(Ljava/lang/String;Lgd;)V	<init>	<init>
 		c	tag=official
+		p	1		command
+			c	tag=inferred
+		p	2		issuer
+			c	tag=inferred
 c	bb	net/minecraft/world/level/tile/ButtonTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()I	b	getTickDelay
 		c	tag=official
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	c	setPlacedOnFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;III)Z	g	checkCanSurvive
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;IIII)Z	b	getSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(Lfv;IIII)Z	d	getDirectSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	()Z	c	isSignalSource
 		c	tag=official
 	m	(Lfv;IIILjava/util/Random;)V	a	tick
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		random
+			c	tag=inferred
 c	bc	net/minecraft/world/item/PickaxeItem
 	c	tag=official
 	f	[Lhr;	bg	diggables
@@ -755,10 +1069,16 @@ c	bd	net/minecraft/network/packet/ContainerAckPacket
 			c	tag=pe
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	be	net/minecraft/world/level/tile/LiquidTileDynamic
@@ -887,22 +1207,38 @@ c	bf	net/minecraft/world/level/tile/entity/DispenserTileEntity
 		c	tag=official
 	m	(I)Ljl;	a	getItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	()Ljl;	e	removeRandomItem
 		c	tag=official
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	(Lah;)V	a	load
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lah;)V	b	save
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()I	c	getMaxStackSize
 		c	tag=official
 	m	(Lhl;)Z	a_	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	bg	net/minecraft/world/level/tile/CactusTile
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -989,8 +1325,18 @@ c	bh	net/minecraft/world/item/BucketItem
 		c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		content
+			c	tag=inferred
 	m	(Ljl;Lfv;Lhl;)Ljl;	a	use
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		player
+			c	tag=inferred
 c	bi	net/minecraft/world/level/tile/DirtTile
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -1061,8 +1407,12 @@ c	bl	net/minecraft/world/entity/animal/Animal
 			c	tag=pe
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()Z	b	canSpawn
 		c	tag=official
 	m	()I	c	getAmbientSoundInterval
@@ -1085,6 +1435,10 @@ c	bm	net/minecraft/world/level/tile/entity/TileEntity
 		c	tag=official
 	m	(Ljava/lang/Class;Ljava/lang/String;)V	a	setId
 		c	tag=official
+		p	0		clazz
+			c	tag=inferred
+		p	1		id
+			c	tag=inferred
 	m	(Lah;)V	a	load
 		c	tag=official
 		p	1		tag
@@ -1121,10 +1475,16 @@ c	bo	net/minecraft/network/packet/RespawnPacket
 		c	tag=official
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	bp	net/minecraft/world/level/tile/LeafTile
@@ -1185,6 +1545,16 @@ c	bp	net/minecraft/world/level/tile/LeafTile
 		c	tag=official
 	m	(Lfv;IIILfe;)V	b	stepOn
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		entity
+			c	tag=inferred
 c	bq	net/minecraft/world/inventory/FurnaceMenu
 	c	tag=official
 	f	Lez;	a	furnace
@@ -1199,10 +1569,14 @@ c	bq	net/minecraft/world/inventory/FurnaceMenu
 		c	tag=official
 	m	(Lep;)V	a	addSlotListener
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()V	a	broadcastChanges
 		c	tag=official
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	br	net/minecraft/world/entity/monster/Ghast
 	c	tag=official
 	f	I	a	floatDuration
@@ -1223,10 +1597,20 @@ c	br	net/minecraft/world/entity/monster/Ghast
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	()V	d	updateAi
 		c	tag=official
 	m	(DDDD)Z	a	canReach
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
+		p	7		dist
+			c	tag=inferred
 	m	()Ljava/lang/String;	e	getAmbientSound
 		c	tag=official
 	m	()Ljava/lang/String;	f	getHurtSound
@@ -1247,20 +1631,76 @@ c	bs	net/minecraft/world/level/tile/RailTile
 		c	tag=official
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;IIILbu;Lbu;)Lih;	a	clip
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		xt
+			c	tag=inferred
+		p	3		yt
+			c	tag=inferred
+		p	4		zt
+			c	tag=inferred
+		p	5		a
+			c	tag=inferred
+		p	6		b
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;III)V	g	updateDir
 		c	tag=official
 c	bt	net/minecraft/world/level/tile/RedStoneOreTile
@@ -1369,10 +1809,22 @@ c	bu	net/minecraft/world/phys/Vec3
 		c	tag=official
 	m	(DDD)Lbu;	a	newPermanent
 		c	tag=official
+		p	0		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()V	a	resetPool
 		c	tag=official
 	m	(DDD)Lbu;	b	newTemp
 		c	tag=official
+		p	0		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(DDD)V	<init>	<init>
 		c	tag=official
 		p	1		x
@@ -1419,10 +1871,22 @@ c	bu	net/minecraft/world/phys/Vec3
 		c	tag=official
 	m	(Lbu;D)Lbu;	a	clipX
 		c	tag=official
+		p	1		b
+			c	tag=pe
+		p	2		xt
+			c	tag=pe
 	m	(Lbu;D)Lbu;	b	clipY
 		c	tag=official
+		p	1		b
+			c	tag=pe
+		p	2		yt
+			c	tag=pe
 	m	(Lbu;D)Lbu;	c	clipZ
 		c	tag=official
+		p	1		b
+			c	tag=pe
+		p	2		zt
+			c	tag=pe
 	m	()Ljava/lang/String;	toString	toString
 		c	tag=official
 	m	()V	<clinit>	<clinit>
@@ -1475,28 +1939,126 @@ c	bw	net/minecraft/world/level/tile/PressurePlateTile
 		c	tag=official
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;IIILjava/util/Random;)V	a	tick
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		random
+			c	tag=inferred
 	m	(Lfv;IIILfe;)V	a	entityInside
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		entity
+			c	tag=inferred
 	m	(Lfv;III)V	g	checkPressed
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;IIII)Z	b	getSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(Lfv;IIII)Z	d	getDirectSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	()Z	c	isSignalSource
 		c	tag=official
 c	bx	net/minecraft/world/entity/animal/Cow
@@ -1571,14 +2133,30 @@ c	by	net/minecraft/world/entity/projectile/Snowball
 			c	tag=pe
 	m	(DDDFF)V	a	shoot
 		c	tag=official
+		p	1		xd
+			c	tag=inferred
+		p	3		yd
+			c	tag=inferred
+		p	5		zd
+			c	tag=inferred
+		p	7		pow
+			c	tag=inferred
+		p	8		uncertainty
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lhl;)V	b	playerTouch
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	bz	net/minecraft/network/packet/ChatPacket
 	c	tag=official
 	f	Ljava/lang/String;	a	message
@@ -1587,12 +2165,20 @@ c	bz	net/minecraft/network/packet/ChatPacket
 		c	tag=official
 	m	(Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		message
+			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	c	net/minecraft/world/level/pathfinder/Node
@@ -1631,6 +2217,8 @@ c	c	net/minecraft/world/level/pathfinder/Node
 			c	tag=pe
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	()Z	a	inOpenSet
@@ -1687,18 +2275,34 @@ c	ca	net/minecraft/network/Connection
 		c	tag=official
 	m	(Ljava/net/Socket;Ljava/lang/String;Lgi;)V	<init>	<init>
 		c	tag=official
+		p	1		socket
+			c	tag=inferred
+		p	2		name
+			c	tag=inferred
+		p	3		packetListener
+			c	tag=inferred
 	m	(Lgi;)V	a	setListener
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Lkx;)V	a	send
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	()V	e	writeTick
 		c	tag=official
 	m	()V	f	readTick
 		c	tag=official
 	m	(Ljava/lang/Exception;)V	a	handleException
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	(Ljava/lang/String;[Ljava/lang/Object;)V	a	close
 		c	tag=official
+		p	1		disconnectReason
+			c	tag=inferred
+		p	2		disconnectReasonObjects
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=official
 	m	()Ljava/net/SocketAddress;	b	getRemoteAddress
@@ -1755,16 +2359,70 @@ c	cc	net/minecraft/world/item/BowlFoodItem
 			c	tag=pe
 	m	(Ljl;Lfv;Lhl;)Ljl;	a	use
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		player
+			c	tag=inferred
 c	cd	net/minecraft/world/level/levelgen/LargeHellCaveFeature
 	c	tag=official
 	m	()V	<init>	<init>
 		c	tag=official
 	m	(II[BDDD)V	a	addRoom
 		c	tag=official
+		p	1		xOffs
+			c	tag=inferred
+		p	2		zOffs
+			c	tag=inferred
+		p	3		blocks
+			c	tag=inferred
+		p	4		xRoom
+			c	tag=inferred
+		p	6		yRoom
+			c	tag=inferred
+		p	8		zRoom
+			c	tag=inferred
 	m	(II[BDDDFFFIID)V	a	addTunnel
 		c	tag=official
+		p	1		xOffs
+			c	tag=inferred
+		p	2		zOffs
+			c	tag=inferred
+		p	3		blocks
+			c	tag=inferred
+		p	4		xCave
+			c	tag=inferred
+		p	6		yCave
+			c	tag=inferred
+		p	8		zCave
+			c	tag=inferred
+		p	10		thickness
+			c	tag=inferred
+		p	11		yRot
+			c	tag=inferred
+		p	12		xRot
+			c	tag=inferred
+		p	13		step
+			c	tag=inferred
+		p	14		dist
+			c	tag=inferred
+		p	15		yScale
+			c	tag=inferred
 	m	(Lfv;IIII[B)V	a	addFeature
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		xOffs
+			c	tag=inferred
+		p	5		zOffs
+			c	tag=inferred
+		p	6		blocks
+			c	tag=inferred
 c	ce	net/minecraft/world/level/LevelListener
 	c	tag=official
 	m	(III)V	a	tileChanged
@@ -1805,6 +2463,20 @@ c	ce	net/minecraft/world/level/LevelListener
 			c	tag=pe
 	m	(Ljava/lang/String;DDDDDD)V	a	addParticle
 		c	tag=official
+		p	1		name
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	4		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	8		xa
+			c	tag=pe
+		p	10		ya
+			c	tag=pe
+		p	12		za
+			c	tag=pe
 	m	(Lfe;)V	a	entityAdded
 		c	tag=official
 		p	1		entity
@@ -1841,8 +2513,14 @@ c	cf	net/minecraft/world/inventory/ContainerMenu
 		c	tag=official
 	m	(Lmn;Lmn;)V	<init>	<init>
 		c	tag=official
+		p	1		inventory
+			c	tag=inferred
+		p	2		container
+			c	tag=inferred
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	cg	net/minecraft/world/level/levelgen/synth/SimplexNoise
 	c	tag=official
 	f	[[I	d	grad3
@@ -1863,12 +2541,38 @@ c	cg	net/minecraft/world/level/levelgen/synth/SimplexNoise
 		c	tag=official
 	m	(Ljava/util/Random;)V	<init>	<init>
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	(D)I	a	fastfloor
 		c	tag=official
+		p	0		x
+			c	tag=inferred
 	m	([IDD)D	a	dot
 		c	tag=official
+		p	0		g
+			c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
 	m	([DDDIIDDD)V	a	add
 		c	tag=official
+		p	1		buffer
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		xSize
+			c	tag=inferred
+		p	7		ySize
+			c	tag=inferred
+		p	8		xs
+			c	tag=inferred
+		p	10		ys
+			c	tag=inferred
+		p	12		pow
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	ch	com/mojang/nbt/IntTag
@@ -1879,10 +2583,16 @@ c	ch	com/mojang/nbt/IntTag
 		c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -1915,36 +2625,102 @@ c	ci	net/minecraft/world/entity/projectile/Fireball
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	(Lfv;Lmj;DDD)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		owner
+			c	tag=inferred
+		p	3		xa
+			c	tag=inferred
+		p	5		ya
+			c	tag=inferred
+		p	7		za
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()Z	c_	isPickable
 		c	tag=official
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 c	cj	net/minecraft/world/level/tile/MusicTile
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	()Lbm;	a_	newTileEntity
 		c	tag=official
 	m	(Lfv;IIIII)V	a	triggerEvent
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		b0
+			c	tag=inferred
+		p	6		b1
+			c	tag=inferred
 c	ck	net/minecraft/world/inventory/InventoryMenu$1
 	c	tag=official
 	f	I	a	val$slotNum
@@ -1957,6 +2733,8 @@ c	ck	net/minecraft/world/inventory/InventoryMenu$1
 		c	tag=official
 	m	(Ljl;)Z	a	mayPlace
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 c	cl	net/minecraft/world/level/levelgen/feature/PineFeature
 	c	tag=official
 	m	()V	<init>	<init>
@@ -1979,10 +2757,26 @@ c	cm	net/minecraft/network/packet/MoveEntityPacket$PosRot
 		c	tag=official
 	m	(IBBBBB)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		xa
+			c	tag=inferred
+		p	3		ya
+			c	tag=inferred
+		p	4		za
+			c	tag=inferred
+		p	5		yRot
+			c	tag=inferred
+		p	6		xRot
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	cn	net/minecraft/world/level/levelgen/feature/HellSpringFeature
@@ -1991,8 +2785,20 @@ c	cn	net/minecraft/world/level/levelgen/feature/HellSpringFeature
 		c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		tile
+			c	tag=inferred
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 c	co	net/minecraft/world/item/WeaponItem
 	c	tag=official
 	f	I	a	damage
@@ -2037,10 +2843,24 @@ c	cp	net/minecraft/world/item/TileItem
 		c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
-		p	1		id_
+		p	1		id
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 	m	()Ljava/lang/String;	a	getDescriptionId
 		c	tag=official
 c	cq	net/minecraft/world/level/chunk/ChunkSource
@@ -2067,6 +2887,10 @@ c	cq	net/minecraft/world/level/chunk/ChunkSource
 			c	tag=pe
 	m	(ZLlk;)Z	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()Z	a	tick
 		c	tag=official
 	m	()Z	b	shouldSave
@@ -2095,8 +2919,12 @@ c	cr	net/minecraft/world/entity/monster/Spider
 			c	tag=pe
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()I	h	getDeathLoot
 		c	tag=official
 	m	()Z	m	onLadder
@@ -2191,20 +3019,68 @@ c	ct	net/minecraft/world/level/levelgen/HellRandomLevelSource
 		c	tag=official
 	m	(Lfv;J)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		seed
+			c	tag=inferred
 	m	(II[B)V	a	prepareHeights
 		c	tag=official
+		p	1		xOffs
+			c	tag=inferred
+		p	2		zOffs
+			c	tag=inferred
+		p	3		blocks
+			c	tag=inferred
 	m	(II[B)V	b	buildSurfaces
 		c	tag=official
+		p	1		xOffs
+			c	tag=inferred
+		p	2		zOffs
+			c	tag=inferred
+		p	3		blocks
+			c	tag=inferred
 	m	(II)Lme;	b	getChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	([DIIIIII)[D	a	getHeights
 		c	tag=official
+		p	1		buffer
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		xSize
+			c	tag=inferred
+		p	6		ySize
+			c	tag=inferred
+		p	7		zSize
+			c	tag=inferred
 	m	(II)Z	a	hasChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(Lcq;II)V	a	postProcess
 		c	tag=official
+		p	1		parent
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(ZLlk;)Z	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()Z	a	tick
 		c	tag=official
 	m	()Z	b	shouldSave
@@ -2241,10 +3117,16 @@ c	cx	com/mojang/nbt/ByteTag
 		c	tag=official
 	m	(B)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -2275,8 +3157,16 @@ c	cz	net/minecraft/world/item/FishingRodItem
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljl;Lfv;Lhl;)Ljl;	a	use
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		player
+			c	tag=inferred
 c	d	net/minecraft/world/level/tile/ChestTile
 	c	tag=official
 	f	Ljava/util/Random;	a	random
@@ -2291,6 +3181,14 @@ c	d	net/minecraft/world/level/tile/ChestTile
 			c	tag=pe
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
 	m	(Lfv;III)Z	g	isFullChest
 		c	tag=official
 		p	1		level
@@ -2337,12 +3235,22 @@ c	da	util/LongHashMap$Entry
 		c	tag=official
 	m	(IJLjava/lang/Object;Lda;)V	<init>	<init>
 		c	tag=official
+		p	1		hash
+			c	tag=inferred
+		p	2		key
+			c	tag=inferred
+		p	4		value
+			c	tag=inferred
+		p	5		next
+			c	tag=inferred
 	m	()J	a	getKey
 		c	tag=official
 	m	()Ljava/lang/Object;	b	getValue
 		c	tag=official
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -2361,6 +3269,8 @@ c	db	net/minecraft/world/level/tile/entity/MobSpawnerTileEntity
 		c	tag=official
 	m	(Ljava/lang/String;)V	a	setEntityId
 		c	tag=official
+		p	1		entityId
+			c	tag=inferred
 	m	()Z	a	isNearPlayer
 		c	tag=official
 	m	()V	f	tick
@@ -2369,8 +3279,12 @@ c	db	net/minecraft/world/level/tile/entity/MobSpawnerTileEntity
 		c	tag=official
 	m	(Lah;)V	a	load
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lah;)V	b	save
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 c	dc	net/minecraft/network/packet/ContainerClickPacket
 	c	tag=official
 	f	I	a	containerId
@@ -2387,10 +3301,16 @@ c	dc	net/minecraft/network/packet/ContainerClickPacket
 		c	tag=official
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	dd	net/minecraft/world/entity/Painting
@@ -2427,8 +3347,12 @@ c	dd	net/minecraft/world/entity/Painting
 		c	tag=official
 	m	(I)V	a	setDir
 		c	tag=official
+		p	1		dir
+			c	tag=inferred
 	m	(I)F	d	offs
 		c	tag=official
+		p	1		size
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	()Z	d	survives
@@ -2437,6 +3361,10 @@ c	dd	net/minecraft/world/entity/Painting
 		c	tag=official
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
 		p	1		tag
@@ -2453,26 +3381,110 @@ c	de	net/minecraft/world/level/tile/NotGateTile
 		c	tag=official
 	m	(Lfv;IIIZ)Z	a	isToggledTooFrequently
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		add
+			c	tag=inferred
 	m	(IIZ)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
+		p	3		on
+			c	tag=inferred
 	m	()I	b	getTickDelay
 		c	tag=official
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;IIII)Z	b	getSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(Lfv;III)Z	g	hasNeighborSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIILjava/util/Random;)V	a	tick
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		random
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;IIII)Z	d	getDirectSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 	m	()Z	c	isSignalSource
 		c	tag=official
 	m	()V	<clinit>	<clinit>
@@ -2495,22 +3507,28 @@ c	df	net/minecraft/world/level/TickNextTickData
 		c	tag=official
 	m	(IIII)V	<init>	<init>
 		c	tag=official
-		p	1		x_
+		p	1		x
 			c	tag=pe
-		p	2		y_
+		p	2		y
 			c	tag=pe
-		p	3		z_
+		p	3		z
 			c	tag=pe
-		p	4		tileId_
+		p	4		tileId
 			c	tag=pe
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	(J)Ldf;	a	delay
 		c	tag=official
+		p	1		delay
+			c	tag=inferred
 	m	(Ldf;)I	a	compareTo
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	(Ljava/lang/Object;)I	compareTo	compareTo
 		c	tag=official
 	m	()V	<clinit>	<clinit>
@@ -2591,12 +3609,22 @@ c	di	net/minecraft/world/level/tile/MobSpawnerTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	()Lbm;	a_	newTileEntity
 		c	tag=official
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 c	dj	net/minecraft/world/item/BowItem
@@ -2625,8 +3653,12 @@ c	dl	net/minecraft/world/level/tile/SandStoneTile
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=pe
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 c	dm	net/minecraft/network/packet/SetSpawnPositionPacket
 	c	tag=official
 	f	I	a	x
@@ -2647,10 +3679,16 @@ c	dm	net/minecraft/network/packet/SetSpawnPositionPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	dn	net/minecraft/world/level/levelgen/synth/Synth
@@ -2667,12 +3705,16 @@ c	do	net/minecraft/world/level/pathfinder/Path
 		c	tag=official
 	m	([Lc;)V	<init>	<init>
 		c	tag=official
+		p	1		nodes
+			c	tag=inferred
 	m	()V	a	next
 		c	tag=official
 	m	()Z	b	isDone
 		c	tag=official
 	m	(Lfe;)Lbu;	a	current
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 c	dp	net/minecraft/network/packet/TeleportEntityPacket
 	c	tag=official
 	f	I	a	id
@@ -2691,14 +3733,34 @@ c	dp	net/minecraft/network/packet/TeleportEntityPacket
 		c	tag=official
 	m	(Lfe;)V	<init>	<init>
 		c	tag=official
+		p	1		e
+			c	tag=pe
 	m	(IIIIBB)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		yRot
+			c	tag=inferred
+		p	6		xRot
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	dq	net/minecraft/network/packet/TakeItemEntityPacket
@@ -2717,10 +3779,16 @@ c	dq	net/minecraft/network/packet/TakeItemEntityPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	dr	net/minecraft/world/level/tile/ReedTile
@@ -2809,7 +3877,7 @@ c	ds	net/minecraft/world/level/levelgen/feature/LakeFeature
 		c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
-		p	1		tile_
+		p	1		tile
 			c	tag=pe
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
@@ -2843,8 +3911,26 @@ c	du	net/minecraft/world/item/SeedItem
 		c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=pe
+		p	2		resultId
+			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		itemInstance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 c	dv	net/minecraft/world/entity/animal/Sheep
 	c	tag=official
 	f	[[F	a	COLOR
@@ -2857,6 +3943,10 @@ c	dv	net/minecraft/world/entity/animal/Sheep
 		c	tag=official
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
 		p	1		tag
@@ -2895,8 +3985,26 @@ c	dw	net/minecraft/world/item/MinecartItem
 		c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		type
+			c	tag=inferred
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		player
+			c	tag=inferred
+		p	3		level
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	dx	net/minecraft/network/packet/ExplodePacket
 	c	tag=official
 	f	D	a	x
@@ -2913,12 +4021,28 @@ c	dx	net/minecraft/network/packet/ExplodePacket
 		c	tag=official
 	m	(DDDFLjava/util/Set;)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	5		z
+			c	tag=pe
+		p	7		r
+			c	tag=pe
+		p	8		tilePoss
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	dy	net/minecraft/server/PlayerFiles
@@ -3117,10 +4241,16 @@ c	e	net/minecraft/network/packet/AddPlayerPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ea	net/minecraft/world/level/tile/LadderTile
@@ -3145,8 +4275,26 @@ c	ea	net/minecraft/world/level/tile/LadderTile
 		c	tag=official
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
 	m	(Lfv;IIII)V	c	setPlacedOnFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
 		p	1		level
@@ -3175,12 +4323,16 @@ c	eb	net/minecraft/server/LogAreaHandler
 		c	tag=inferred
 	m	(Ljavax/swing/JTextArea;)V	<init>	<init>
 		c	tag=official
+		p	1		textArea
+			c	tag=inferred
 	m	()V	close	close
 		c	tag=official
 	m	()V	flush	flush
 		c	tag=official
 	m	(Ljava/util/logging/LogRecord;)V	publish	publish
 		c	tag=official
+		p	1		logRecord
+			c	tag=inferred
 c	ec	net/minecraft/world/item/DiggerItem
 	c	tag=official
 	f	[Lhr;	bg	tiles
@@ -3193,6 +4345,14 @@ c	ec	net/minecraft/world/item/DiggerItem
 		c	tag=official
 	m	(IILbv;[Lhr;)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=pe
+		p	2		attackDamage
+			c	tag=pe
+		p	3		tier
+			c	tag=pe
+		p	4		tiles
+			c	tag=inferred
 	m	(Ljl;Lhr;)F	a	getDestroySpeed
 		c	tag=official
 		p	1		itemInstance
@@ -3225,8 +4385,12 @@ c	ed	net/minecraft/world/item/crafting/Recipy
 	c	tag=official
 	m	(Lk;)Z	a	matches
 		c	tag=official
+		p	1		craftSlots
+			c	tag=inferred
 	m	(Lk;)Ljl;	b	assemble
 		c	tag=official
+		p	1		craftingContainer
+			c	tag=inferred
 	m	()I	a	size
 		c	tag=official
 c	ee	net/minecraft/world/level/tile/PressurePlateTile$Sensitivity
@@ -3257,16 +4421,30 @@ c	ef	net/minecraft/server/ServerProperties
 		c	tag=inferred
 	m	(Ljava/io/File;)V	<init>	<init>
 		c	tag=official
+		p	1		file
+			c	tag=inferred
 	m	()V	a	generate
 		c	tag=inferred
 	m	()V	b	save
 		c	tag=inferred
 	m	(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;	a	getString
 		c	tag=inferred
+		p	1		key
+			c	tag=inferred
+		p	2		defaultValue
+			c	tag=inferred
 	m	(Ljava/lang/String;I)I	a	getInt
 		c	tag=inferred
+		p	1		key
+			c	tag=inferred
+		p	2		defaultValue
+			c	tag=inferred
 	m	(Ljava/lang/String;Z)Z	a	getBoolean
 		c	tag=inferred
+		p	1		key
+			c	tag=inferred
+		p	2		defaultValue
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	eg	net/minecraft/world/level/tile/EntityTile
@@ -3319,10 +4497,16 @@ c	eh	net/minecraft/network/packet/RemoveEntityPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ei	net/minecraft/world/inventory/AbstractContainerMenu
@@ -3343,26 +4527,48 @@ c	ei	net/minecraft/world/inventory/AbstractContainerMenu
 		c	tag=official
 	m	(Lhj;)V	a	addSlot
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	(Lep;)V	a	addSlotListener
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()V	a	broadcastChanges
 		c	tag=official
 	m	(Lmn;I)Lhj;	a	getSlotFor
 		c	tag=official
+		p	1		container
+			c	tag=inferred
+		p	2		index
+			c	tag=inferred
 	m	(I)Lhj;	a	getSlot
 		c	tag=official
+		p	1		index
+			c	tag=inferred
 	m	(IILhl;)Ljl;	a	clicked
 		c	tag=official
 	m	(Lhl;)V	a	removed
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	(Lmn;)V	a	slotsChanged
 		c	tag=official
+		p	1		container
+			c	tag=inferred
 	m	(Lhl;)Z	c	isSynched
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	(Lhl;Z)V	a	setSynched
 		c	tag=official
+		p	1		player
+			c	tag=inferred
+		p	2		synched
+			c	tag=inferred
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	ej	net/minecraft/world/item/CoalItem
 	c	tag=official
 	m	(I)V	<init>	<init>
@@ -3401,8 +4607,14 @@ c	em	net/minecraft/world/item/SaddleItem
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljl;Lmj;)V	b	interactEnemy
 		c	tag=official
+		p	1		itemInstance
+			c	tag=inferred
+		p	2		mob
+			c	tag=inferred
 	m	(Ljl;Lmj;)V	a	hurtEnemy
 		c	tag=official
 c	en	net/minecraft/network/packet/MoveEntityPacket$Rot
@@ -3411,10 +4623,20 @@ c	en	net/minecraft/network/packet/MoveEntityPacket$Rot
 		c	tag=official
 	m	(IBB)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		yRot
+			c	tag=inferred
+		p	3		xRot
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	eo	net/minecraft/world/level/LightLayer
@@ -3439,10 +4661,26 @@ c	ep	net/minecraft/world/inventory/ContainerListener
 	c	tag=official
 	m	(Lei;Ljava/util/List;)V	a	refreshContainer
 		c	tag=official
+		p	1		menu
+			c	tag=inferred
+		p	2		itemInstances
+			c	tag=inferred
 	m	(Lei;ILjl;)V	a	slotChanged
 		c	tag=official
+		p	1		menu
+			c	tag=inferred
+		p	2		slotIndex
+			c	tag=inferred
+		p	3		item
+			c	tag=inferred
 	m	(Lei;II)V	a	setContainerData
 		c	tag=official
+		p	1		menu
+			c	tag=inferred
+		p	2		id
+			c	tag=inferred
+		p	3		value
+			c	tag=inferred
 c	eq	net/minecraft/world/level/tile/ClothTile
 	c	tag=official
 	m	()V	<init>	<init>
@@ -3481,12 +4719,32 @@ c	er	net/minecraft/network/packet/BlockRegionUpdatePacket
 		c	tag=official
 	m	(IIIIIILfv;)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		xs
+			c	tag=inferred
+		p	5		ys
+			c	tag=inferred
+		p	6		zs
+			c	tag=inferred
+		p	7		level
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	es	net/minecraft/world/level/material/LiquidMaterial
@@ -3505,6 +4763,16 @@ c	et	net/minecraft/world/level/levelgen/feature/HellPortalFeature
 		c	tag=official
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 c	eu	net/minecraft/network/packet/ChunkVisibilityPacket
 	c	tag=official
 	f	I	a	x
@@ -3517,12 +4785,24 @@ c	eu	net/minecraft/network/packet/ChunkVisibilityPacket
 		c	tag=official
 	m	(IIZ)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
+		p	3		visible
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ev	net/minecraft/server/ConnectionAcceptor
@@ -3545,10 +4825,20 @@ c	ev	net/minecraft/server/ConnectionAcceptor
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;Ljava/net/InetAddress;I)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
+		p	2		address
+			c	tag=inferred
+		p	3		port
+			c	tag=inferred
 	m	(Llp;)V	a	addPlayer
 		c	tag=inferred
+		p	1		playerPacketListener
+			c	tag=inferred
 	m	(Lhc;)V	a	addPending
 		c	tag=inferred
+		p	1		pendingConnection
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=inferred
 	m	(Lev;)Ljava/net/ServerSocket;	a	access$000
@@ -3565,11 +4855,17 @@ c	ew	net/minecraft/world/inventory/TrapMenu
 		c	tag=official
 	m	(Lmn;Lbf;)V	<init>	<init>
 		c	tag=official
+		p	1		inventory
+			c	tag=inferred
+		p	2		trap
+			c	tag=inferred
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	ex	net/minecraft/server/PendingConnection$1
 	c	tag=inferred
-	f	Lan;	a	val$oginPacket
+	f	Lan;	a	val$loginPacket
 		c	tag=inferred
 	f	Lhc;	b	this$0
 		c	tag=inferred
@@ -3657,10 +4953,16 @@ c	f	com/mojang/nbt/LongTag
 		c	tag=official
 	m	(J)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -3685,10 +4987,34 @@ c	fa	net/minecraft/world/phys/AABB
 		c	tag=official
 	m	(DDDDDD)Lfa;	a	newPermanent
 		c	tag=official
+		p	0		x0
+			c	tag=inferred
+		p	2		y0
+			c	tag=inferred
+		p	4		a
+			c	tag=inferred
+		p	6		b
+			c	tag=inferred
+		p	8		c
+			c	tag=inferred
+		p	10		d
+			c	tag=inferred
 	m	()V	a	resetPool
 		c	tag=official
 	m	(DDDDDD)Lfa;	b	newTemp
 		c	tag=official
+		p	0		x0
+			c	tag=inferred
+		p	2		y0
+			c	tag=inferred
+		p	4		z0
+			c	tag=inferred
+		p	6		x1
+			c	tag=inferred
+		p	8		y1
+			c	tag=inferred
+		p	10		z1
+			c	tag=inferred
 	m	(DDDDDD)V	<init>	<init>
 		c	tag=official
 		p	1		x0
@@ -3815,32 +5141,142 @@ c	fb	net/minecraft/world/level/tile/RedStoneDustTile
 		c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	g	updatePowerStrength
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIIIII)V	a	updatePowerStrength
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		xFrom
+			c	tag=inferred
+		p	6		yFrom
+			c	tag=inferred
+		p	7		zFrom
+			c	tag=inferred
 	m	(Lfv;III)V	h	checkCornerChangeAt
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)I	f	checkTarget
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		odds
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 	m	(Lfv;IIII)Z	d	getDirectSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(Lla;IIII)Z	b	getSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	()Z	c	isSignalSource
 		c	tag=official
 	m	(Lla;III)Z	b	shouldConnectTo
@@ -3881,6 +5317,10 @@ c	fc	net/minecraft/world/entity/projectile/Arrow
 			c	tag=pe
 	m	(Lfv;Lmj;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		mob
+			c	tag=pe
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	(DDDFF)V	a	shoot
@@ -3915,10 +5355,24 @@ c	fd	net/minecraft/world/level/levelgen/feature/MonsterRoomFeature
 		c	tag=official
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 	m	(Ljava/util/Random;)Ljl;	a	randomItem
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	(Ljava/util/Random;)Ljava/lang/String;	b	randomEntityId
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 c	fe	net/minecraft/world/entity/Entity
 	c	tag=official
 	f	I	a	entityCounter
@@ -4053,6 +5507,8 @@ c	fe	net/minecraft/world/entity/Entity
 		c	tag=official
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	()V	q	remove
@@ -4141,6 +5597,16 @@ c	fe	net/minecraft/world/entity/Entity
 			c	tag=pe
 	m	(DDDFF)V	b	absMoveTo
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
+		p	7		yRot
+			c	tag=inferred
+		p	8		xRot
+			c	tag=inferred
 	m	(DDDFF)V	c	moveTo
 		c	tag=official
 		p	1		x
@@ -4235,8 +5701,12 @@ c	fe	net/minecraft/world/entity/Entity
 			c	tag=pe
 	m	([D)Lfh;	a	newDoubleList
 		c	tag=official
+		p	1		values
+			c	tag=inferred
 	m	([F)Lfh;	a	newFloatList
 		c	tag=official
+		p	1		values
+			c	tag=inferred
 	m	(II)Lic;	a	spawnAtLocation
 		c	tag=official
 		p	1		resource
@@ -4267,6 +5737,8 @@ c	fe	net/minecraft/world/entity/Entity
 			c	tag=pe
 	m	(Lfe;)Lfa;	d	getCollideAgainstBox
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	()V	D	rideTick
 		c	tag=official
 	m	()V	E	positionRider
@@ -4277,6 +5749,8 @@ c	fe	net/minecraft/world/entity/Entity
 		c	tag=official
 	m	(Lfe;)V	e	ride
 		c	tag=official
+		p	1		riding
+			c	tag=inferred
 	m	()Lbu;	G	getLookAngle
 		c	tag=official
 	m	()V	H	handleInsidePortal
@@ -4287,10 +5761,18 @@ c	fe	net/minecraft/world/entity/Entity
 		c	tag=official
 	m	(Z)V	b	setSneaking
 		c	tag=official
+		p	1		value
+			c	tag=inferred
 	m	(I)Z	c	getSharedFlag
 		c	tag=official
+		p	1		flag
+			c	tag=inferred
 	m	(IZ)V	a	setSharedFlag
 		c	tag=official
+		p	1		flag
+			c	tag=inferred
+		p	2		value
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	ff	net/minecraft/world/level/levelgen/LargeCaveFeature
@@ -4339,6 +5821,18 @@ c	ff	net/minecraft/world/level/levelgen/LargeCaveFeature
 			c	tag=pe
 	m	(Lfv;IIII[B)V	a	addFeature
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		z
+			c	tag=pe
+		p	4		xOffs
+			c	tag=pe
+		p	5		zOffs
+			c	tag=pe
+		p	6		blocks
+			c	tag=pe
 c	fg	net/minecraft/network/packet/AddEntityPacket
 	c	tag=official
 	f	I	a	id
@@ -4361,10 +5855,16 @@ c	fg	net/minecraft/network/packet/AddEntityPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	fh	com/mojang/nbt/ListTag
@@ -4377,14 +5877,20 @@ c	fh	com/mojang/nbt/ListTag
 		c	tag=official
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
 		c	tag=official
 	m	(Lix;)V	a	add
 		c	tag=official
+		p	1		tag
+			c	tag=pe
 	m	(I)Lix;	a	get
 		c	tag=official
 		p	1		index
@@ -4413,12 +5919,42 @@ c	fi	net/minecraft/world/level/tile/StairTile
 			c	tag=pe
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lla;IIII)Z	a	shouldRenderFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;IIILfa;Ljava/util/ArrayList;)V	a	addAABBs
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
+		p	5		box
+			c	tag=pe
+		p	6		boxes
+			c	tag=pe
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
 		p	1		level
@@ -4449,6 +5985,10 @@ c	fi	net/minecraft/world/level/tile/StairTile
 			c	tag=pe
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
 		p	1		random
@@ -4483,6 +6023,14 @@ c	fi	net/minecraft/world/level/tile/StairTile
 			c	tag=pe
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
 		p	1		level
@@ -4505,6 +6053,18 @@ c	fi	net/minecraft/world/level/tile/StairTile
 			c	tag=pe
 	m	(Lfv;IIIIF)V	a	spawnResources
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		data
+			c	tag=inferred
+		p	6		odds
+			c	tag=inferred
 	m	(Lfv;IIII)V	a_	spawnResources
 		c	tag=official
 	m	(Lfv;IIILfe;)V	b	stepOn
@@ -4577,10 +6137,16 @@ c	fj	net/minecraft/network/packet/SetHealthPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	fk	net/minecraft/world/level/LightUpdate
@@ -4639,10 +6205,28 @@ c	fl	net/minecraft/network/packet/MovePlayerPacket$PosRot
 		c	tag=official
 	m	(DDDDFFZ)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	5		yView
+			c	tag=inferred
+		p	7		z
+			c	tag=inferred
+		p	9		yRot
+			c	tag=inferred
+		p	10		xRot
+			c	tag=inferred
+		p	11		onGround
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	fm	net/minecraft/world/level/Region
@@ -4697,16 +6281,34 @@ c	fm	net/minecraft/world/level/Region
 			c	tag=pe
 	m	(III)Z	d	isSolidTile
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 c	fn	net/minecraft/network/packet/MoveEntityPacket$Pos
 	c	tag=official
 	m	()V	<init>	<init>
 		c	tag=official
 	m	(IBBB)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=pe
+		p	2		xa
+			c	tag=inferred
+		p	3		ya
+			c	tag=inferred
+		p	4		za
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	fo	com/mojang/nbt/DoubleTag
@@ -4717,10 +6319,16 @@ c	fo	com/mojang/nbt/DoubleTag
 		c	tag=official
 	m	(D)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -4737,6 +6345,10 @@ c	fp	net/minecraft/world/item/crafting/FurnaceRecipes
 		c	tag=official
 	m	(ILjl;)V	a	addFurnaceRecipy
 		c	tag=official
+		p	1		itemId
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	(I)Ljl;	a	getResult
 		c	tag=official
 		p	1		itemId
@@ -4843,18 +6455,56 @@ c	ft	net/minecraft/world/level/tile/PumpkinTile
 		c	tag=official
 	m	(IIZ)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
+		p	3		lit
+			c	tag=inferred
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIILmj;)V	a	setPlacedBy
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		by
+			c	tag=inferred
 c	fu	net/minecraft/world/level/tile/ObsidianTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=pe
+		p	2		tex
+			c	tag=pe
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
 		p	1		random
@@ -4963,6 +6613,10 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 	m	(ZLlk;)V	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()V	i	saveLevelData
 		c	tag=official
 	m	(III)I	a	getTile
@@ -5267,8 +6921,18 @@ c	fv	net/minecraft/world/level/Level
 		c	tag=official
 	m	(Lbu;Lbu;)Lih;	a	clip
 		c	tag=official
+		p	1		a
+			c	tag=inferred
+		p	2		b
+			c	tag=inferred
 	m	(Lbu;Lbu;Z)Lih;	a	clip
 		c	tag=official
+		p	1		a
+			c	tag=inferred
+		p	2		b
+			c	tag=inferred
+		p	3		liquid
+			c	tag=inferred
 	m	(Lfe;Ljava/lang/String;FF)V	a	playSound
 		c	tag=official
 		p	1		entity
@@ -5295,8 +6959,30 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 	m	(Ljava/lang/String;III)V	a	playStreamingMusic
 		c	tag=official
+		p	1		name
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Ljava/lang/String;DDDDDD)V	a	addParticle
 		c	tag=official
+		p	1		id
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	4		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	8		xd
+			c	tag=pe
+		p	10		yd
+			c	tag=pe
+		p	12		zd
+			c	tag=pe
 	m	(Lfe;)Z	a	addEntity
 		c	tag=official
 		p	1		e
@@ -5313,8 +6999,10 @@ c	fv	net/minecraft/world/level/Level
 		c	tag=official
 		p	1		e
 			c	tag=pe
-	m	(Lfe;)V	e	ensureAdded
+	m	(Lfe;)V	e	removeEntityImmediately
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	(Lce;)V	a	addListener
 		c	tag=official
 		p	1		listener
@@ -5445,6 +7133,12 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 	m	(III)Z	d	isSolidTile
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	()Z	d	updateLights
 		c	tag=official
 	m	(Leo;IIIIII)V	a	updateLight
@@ -5505,6 +7199,10 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 	m	(Ljava/lang/Class;Lfa;)Ljava/util/List;	a	getEntitiesOfClass
 		c	tag=official
+		p	1		except
+			c	tag=inferred
+		p	2		bb
+			c	tag=pe
 	m	(IIILbm;)V	b	tileEntityChanged
 		c	tag=official
 		p	1		x
@@ -5517,16 +7215,38 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 	m	(Ljava/lang/Class;)I	a	countInstanceOf
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	(Ljava/util/List;)V	a	addEntities
 		c	tag=official
+		p	1		entities
+			c	tag=inferred
 	m	(Ljava/util/List;)V	b	removeEntities
 		c	tag=official
+		p	1		entities
+			c	tag=inferred
 	m	(IIIIZ)Z	a	mayPlace
 		c	tag=official
 	m	(Lfe;Lfe;F)Ldo;	a	findPath
 		c	tag=official
+		p	1		from
+			c	tag=inferred
+		p	2		to
+			c	tag=inferred
+		p	3		maxDist
+			c	tag=inferred
 	m	(Lfe;IIIF)Ldo;	a	findPath
 		c	tag=official
+		p	1		from
+			c	tag=pe
+		p	2		xBest
+			c	tag=inferred
+		p	3		yBest
+			c	tag=inferred
+		p	4		zBest
+			c	tag=inferred
+		p	5		maxDist
+			c	tag=inferred
 	m	(IIII)Z	j	getDirectSignal
 		c	tag=official
 		p	1		x
@@ -5579,8 +7299,20 @@ c	fv	net/minecraft/world/level/Level
 			c	tag=pe
 		p	7		maxDist
 			c	tag=pe
-	m	(IIIIII)[B	c	setBlocksAndData
+	m	(IIIIII)[B	c	getBlocksAndData
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		xs
+			c	tag=inferred
+		p	5		ys
+			c	tag=inferred
+		p	6		zs
+			c	tag=inferred
 	m	()V	h	checkSession
 		c	tag=official
 	m	(Lhl;III)Z	a	mayInteract
@@ -5649,6 +7381,14 @@ c	fy	net/minecraft/server/ServerPlayer
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;Lfv;Ljava/lang/String;Lmd;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		name
+			c	tag=inferred
+		p	4		gameMode
+			c	tag=inferred
 	m	()V	l	listenToInventoryMenu
 		c	tag=inferred
 	m	()[Ljl;	I	getEquipmentSlots
@@ -5657,16 +7397,28 @@ c	fy	net/minecraft/server/ServerPlayer
 		c	tag=official
 	m	(I)Ljl;	a	getEquipment
 		c	tag=inferred
+		p	1		slot
+			c	tag=inferred
 	m	(Lfe;)V	f	die
 		c	tag=official
+		p	1		source
+			c	tag=inferred
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 	m	(I)V	d	heal
 		c	tag=official
+		p	1		heal
+			c	tag=inferred
 	m	()V	n	playerTick
 		c	tag=inferred
 	m	(Lbm;)V	a	sendTileEntity
 		c	tag=inferred
+		p	1		te
+			c	tag=inferred
 	m	()V	o	aiStep
 		c	tag=official
 	m	(Lfe;I)V	c	take
@@ -5681,30 +7433,68 @@ c	fy	net/minecraft/server/ServerPlayer
 		c	tag=official
 	m	(Lfe;)V	e	ride
 		c	tag=official
+		p	1		riding
+			c	tag=inferred
 	m	(DZ)V	a	checkFallDamage
 		c	tag=official
+		p	1		ya
+			c	tag=inferred
+		p	3		onGround
+			c	tag=inferred
 	m	(DZ)V	b	checkPlayerFallDamage
 		c	tag=inferred
+		p	1		ya
+			c	tag=inferred
+		p	3		onGround
+			c	tag=inferred
 	m	()V	U	nextContainerCounter
 		c	tag=pe
 	m	(III)V	a	startCrafting
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lmn;)V	a	openContainer
 		c	tag=official
+		p	1		container
+			c	tag=pe
 	m	(Lez;)V	a	openFurnace
 		c	tag=official
 		p	1		furnace
 			c	tag=pe
 	m	(Lbf;)V	a	openTrap
 		c	tag=official
+		p	1		trap
+			c	tag=inferred
 	m	(Lei;ILjl;)V	a	slotChanged
 		c	tag=official
+		p	1		menu
+			c	tag=pe
+		p	2		slot
+			c	tag=pe
+		p	3		item
+			c	tag=pe
 	m	(Lei;Ljava/util/List;)V	a	refreshContainer
 		c	tag=official
+		p	1		menu
+			c	tag=pe
+		p	2		itemInstances
+			c	tag=inferred
 	m	(Lei;II)V	a	setContainerData
 		c	tag=official
+		p	1		menu
+			c	tag=pe
+		p	2		id
+			c	tag=pe
+		p	3		value
+			c	tag=pe
 	m	(Ljl;)V	a	carriedChanged
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()V	L	closeContainer
 		c	tag=official
 	m	()V	M	sendCarried
@@ -5719,22 +7509,86 @@ c	fz	net/minecraft/server/ServerLevelListener
 		c	tag=official
 	m	(Ljava/lang/String;DDDDDD)V	a	addParticle
 		c	tag=official
+		p	1		name
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	8		xa
+			c	tag=inferred
+		p	10		ya
+			c	tag=inferred
+		p	12		za
+			c	tag=inferred
 	m	(Lfe;)V	a	entityAdded
 		c	tag=official
+		p	1		entity
+			c	tag=inferred
 	m	(Lfe;)V	b	entityRemoved
 		c	tag=official
+		p	1		entity
+			c	tag=inferred
 	m	(Ljava/lang/String;DDDFF)V	a	playSound
 		c	tag=official
+		p	1		name
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	8		volume
+			c	tag=inferred
+		p	9		pitch
+			c	tag=inferred
 	m	(IIIIII)V	a	setTilesDirty
 		c	tag=official
+		p	1		x0
+			c	tag=inferred
+		p	2		y0
+			c	tag=inferred
+		p	3		z0
+			c	tag=inferred
+		p	4		x1
+			c	tag=inferred
+		p	5		y1
+			c	tag=inferred
+		p	6		z1
+			c	tag=inferred
 	m	()V	a	skyColorChanged
 		c	tag=official
 	m	(III)V	a	tileChanged
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Ljava/lang/String;III)V	a	playStreamingMusic
 		c	tag=official
+		p	1		name
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(IIILbm;)V	a	tileEntityChanged
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		te
+			c	tag=inferred
 c	g	net/minecraft/world/level/biome/TaigaBiome
 	c	tag=official
 	m	()V	<init>	<init>
@@ -5799,30 +7653,92 @@ c	gc	net/minecraft/server/ServerLevel
 		c	tag=official
 	m	(Lfe;Z)V	a	tick
 		c	tag=official
+		p	1		e
+			c	tag=inferred
+		p	2		actual
+			c	tag=inferred
 	m	(Lfe;Z)V	b	tickAlways
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
+		p	2		actual
+			c	tag=inferred
 	m	(Ljava/io/File;)Lcq;	a	createChunkSource
 		c	tag=official
 	m	(IIIIII)Ljava/util/List;	d	getTileEntities
 		c	tag=inferred
+		p	1		x0
+			c	tag=inferred
+		p	2		y0
+			c	tag=inferred
+		p	3		z0
+			c	tag=inferred
+		p	4		x1
+			c	tag=inferred
+		p	5		y1
+			c	tag=inferred
+		p	6		z1
+			c	tag=inferred
 	m	(Lhl;III)Z	a	mayInteract
 		c	tag=official
+		p	1		player
+			c	tag=inferred
+		p	2		xt
+			c	tag=inferred
+		p	3		yt
+			c	tag=inferred
+		p	4		zt
+			c	tag=inferred
 	m	(Lfe;)V	b	entityAdded
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	(Lfe;)V	c	entityRemoved
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	(I)Lfe;	a	getEntity
 		c	tag=inferred
+		p	1		key
+			c	tag=inferred
 	m	(Lfe;B)V	a	broadcastEntityEvent
 		c	tag=official
+		p	1		e
+			c	tag=inferred
+		p	2		eventId
+			c	tag=inferred
 	m	(Lfe;DDDFZ)Ldg;	a	explode
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	8		r
+			c	tag=inferred
+		p	9		fire
+			c	tag=inferred
 	m	(IIIII)V	c	tileEvent
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		b0
+			c	tag=inferred
+		p	5		b1
+			c	tag=inferred
 c	gd	net/minecraft/server/CommandIssuer
 	c	tag=inferred
 	m	(Ljava/lang/String;)V	b	sendMessage
 		c	tag=inferred
+		p	1		message
+			c	tag=inferred
 	m	()Ljava/lang/String;	c	getName
 		c	tag=inferred
 c	ge	net/minecraft/world/level/levelgen/feature/OreFeature
@@ -5853,14 +7769,42 @@ c	gf	net/minecraft/world/level/tile/RecordPlayerTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIII)V	f	dropRecording
 		c	tag=official
 	m	(Lfv;IIIIF)V	a	spawnResources
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		data
+			c	tag=inferred
+		p	6		odds
+			c	tag=inferred
 c	gg	net/minecraft/SharedConstants
 	c	tag=official
 	f	Ljava/lang/String;	a	acceptableLetters
@@ -5899,94 +7843,186 @@ c	gi	net/minecraft/network/packet/PacketListener
 		c	tag=official
 	m	(Ler;)V	a	handleBlockRegionUpdate
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	(Lkx;)V	a	onUnhandledPacket
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ljava/lang/String;[Ljava/lang/Object;)V	a	onDisconnect
 		c	tag=official
+		p	1		reason
+			c	tag=inferred
+		p	2		reasonObjects
+			c	tag=inferred
 	m	(Lmf;)V	a	handleDisconnect
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lan;)V	a	handleLogin
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Liv;)V	a	handleMovePlayer
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lkl;)V	a	handleChunkTilesUpdate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lkf;)V	a	handlePlayerAction
 		c	tag=official
+		p	1		playerActionPacket
+			c	tag=inferred
 	m	(Lgw;)V	a	handleTileUpdate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Leu;)V	a	handleChunkVisibility
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Le;)V	a	handleAddPlayer
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhd;)V	a	handleMoveEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldp;)V	a	handleTeleportEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhp;)V	a	handleUseItem
 		c	tag=official
+		p	1		useItemPacket
+			c	tag=inferred
 	m	(Lik;)V	a	handleSetCarriedItem
 		c	tag=official
+		p	1		setCarriedItemPacket
+			c	tag=inferred
 	m	(Leh;)V	a	handleRemoveEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lr;)V	a	handleAddItemEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldq;)V	a	handleTakeItemEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lbz;)V	a	handleChat
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lfg;)V	a	handleAddEntity
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lz;)V	a	handleAnimate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lgv;)V	a	handlePlayerCommand
 		c	tag=official
+		p	1		playerCommandPacket
+			c	tag=inferred
 	m	(Lj;)V	a	handlePreLogin
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ljv;)V	a	handleAddMob
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhz;)V	a	handleSetTime
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldm;)V	a	handleSetSpawn
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhe;)V	a	handleSetEntityMotion
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhx;)V	a	handleSetEntityData
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lab;)V	a	handleRidePacket
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(La;)V	a	handleInteract
 		c	tag=official
+		p	1		interactPacket
+			c	tag=inferred
 	m	(Ljo;)V	a	handleEntityEvent
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lfj;)V	a	handleSetHealth
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lbo;)V	a	handleRespawn
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldx;)V	a	handleExplosion
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ljh;)V	a	handleContainerOpen
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lh;)V	a	handleContainerClose
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldc;)V	a	handleContainerClick
 		c	tag=official
+		p	1		containerClickPacket
+			c	tag=inferred
 	m	(Lin;)V	a	handleContainerSetSlot
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lkn;)V	a	handleContainerContent
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhh;)V	a	handleSignUpdate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lp;)V	a	handleContainerSetData
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lv;)V	a	handleSetEquippedItem
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lbd;)V	a	handleContainerAck
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lja;)V	a	handleAddPainting
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ljd;)V	a	handleTileEvent
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 c	gj	net/minecraft/world/entity/monster/Skeleton
 	c	tag=official
 	f	Ljl;	a	bow
@@ -6011,8 +8047,12 @@ c	gj	net/minecraft/world/entity/monster/Skeleton
 			c	tag=pe
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()I	h	getDeathLoot
 		c	tag=official
 	m	()V	g_	dropDeathLoot
@@ -6033,12 +8073,24 @@ c	gl	net/minecraft/world/level/tile/entity/MusicTileEntity
 		c	tag=official
 	m	(Lah;)V	b	save
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lah;)V	a	load
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()V	a	tune
 		c	tag=official
 	m	(Lfv;III)V	a	playNote
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 c	gm	util/LongHashMap
 	c	tag=official
 	f	[Lda;	a	table
@@ -6055,24 +8107,54 @@ c	gm	util/LongHashMap
 		c	tag=official
 	m	(J)I	e	hash
 		c	tag=official
+		p	0		h
+			c	tag=inferred
 	m	(I)I	a	hash
 		c	tag=official
+		p	0		h
+			c	tag=inferred
 	m	(II)I	a	indexFor
 		c	tag=official
+		p	0		h
+			c	tag=inferred
+		p	1		length
+			c	tag=inferred
 	m	(J)Ljava/lang/Object;	a	get
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(JLjava/lang/Object;)V	a	put
 		c	tag=official
+		p	1		key
+			c	tag=inferred
+		p	3		value
+			c	tag=inferred
 	m	(I)V	b	resize
 		c	tag=official
+		p	1		newCapacity
+			c	tag=inferred
 	m	([Lda;)V	a	transfer
 		c	tag=official
+		p	1		newTable
+			c	tag=inferred
 	m	(J)Ljava/lang/Object;	b	remove
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(J)Lda;	c	removeEntryForKey
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(IJLjava/lang/Object;I)V	a	addEntry
 		c	tag=official
+		p	1		hash
+			c	tag=inferred
+		p	2		key
+			c	tag=inferred
+		p	4		value
+			c	tag=inferred
+		p	5		bucketIndex
+			c	tag=inferred
 	m	(J)I	d	access$000
 		c	tag=official
 c	gn	net/minecraft/world/level/levelgen/LargeFeature
@@ -6085,8 +8167,30 @@ c	gn	net/minecraft/world/level/levelgen/LargeFeature
 		c	tag=official
 	m	(Lcq;Lfv;II[B)V	a	apply
 		c	tag=official
+		p	1		chunkSource
+			c	tag=pe
+		p	2		level
+			c	tag=pe
+		p	3		xOffs
+			c	tag=pe
+		p	4		zOffs
+			c	tag=pe
+		p	5		blocks
+			c	tag=pe
 	m	(Lfv;IIII[B)V	a	addFeature
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		xOffs
+			c	tag=inferred
+		p	5		zOffs
+			c	tag=inferred
+		p	6		blocks
+			c	tag=inferred
 c	go	net/minecraft/world/level/chunk/storage/OldChunkStorage
 	c	tag=official
 	f	Ljava/io/File;	a	dir
@@ -6095,22 +8199,54 @@ c	go	net/minecraft/world/level/chunk/storage/OldChunkStorage
 		c	tag=official
 	m	(Ljava/io/File;Z)V	<init>	<init>
 		c	tag=official
+		p	1		dir
+			c	tag=inferred
+		p	2		create
+			c	tag=inferred
 	m	(II)Ljava/io/File;	a	getFile
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(Lfv;II)Lme;	a	load
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lfv;Lme;)V	a	save
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		levelChunk
+			c	tag=inferred
 	m	(Lme;Lfv;Lah;)V	a	save
 		c	tag=official
+		p	1		chunk
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		tag
+			c	tag=inferred
 	m	(Lfv;Lah;)Lme;	a	load
 		c	tag=official
+		p	0		level
+			c	tag=inferred
+		p	1		tag
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=official
 	m	()V	b	flush
 		c	tag=official
 	m	(Lfv;Lme;)V	b	saveEntities
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		levelChunk
+			c	tag=inferred
 c	gp	net/minecraft/world/level/pathfinder/PathFinder
 	c	tag=official
 	f	Lla;	a	level
@@ -6127,12 +8263,48 @@ c	gp	net/minecraft/world/level/pathfinder/PathFinder
 			c	tag=pe
 	m	(Lfe;Lfe;F)Ldo;	a	findPath
 		c	tag=official
+		p	1		from
+			c	tag=pe
+		p	2		to
+			c	tag=pe
+		p	3		maxDist
+			c	tag=pe
 	m	(Lfe;IIIF)Ldo;	a	findPath
 		c	tag=official
+		p	1		from
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
+		p	5		maxDist
+			c	tag=pe
 	m	(Lfe;DDDF)Ldo;	a	findPath
 		c	tag=official
+		p	1		e
+			c	tag=pe
+		p	2		xt
+			c	tag=pe
+		p	4		yt
+			c	tag=pe
+		p	6		zt
+			c	tag=pe
+		p	8		maxDist
+			c	tag=pe
 	m	(Lfe;Lc;Lc;Lc;F)Ldo;	a	findPath
 		c	tag=official
+		p	1		e
+			c	tag=pe
+		p	2		from
+			c	tag=pe
+		p	3		to
+			c	tag=pe
+		p	4		size
+			c	tag=pe
+		p	5		maxDist
+			c	tag=pe
 	m	(Lfe;Lc;Lc;Lc;F)I	b	getNeighbors
 		c	tag=official
 		p	1		entity
@@ -6181,6 +8353,10 @@ c	gp	net/minecraft/world/level/pathfinder/PathFinder
 			c	tag=pe
 	m	(Lc;Lc;)Ldo;	a	reconstruct_path
 		c	tag=official
+		p	1		from
+			c	tag=inferred
+		p	2		to
+			c	tag=inferred
 c	gq	net/minecraft/world/item/crafting/OreRecipies
 	c	tag=official
 	f	[[Ljava/lang/Object;	a	map
@@ -6189,6 +8365,8 @@ c	gq	net/minecraft/world/item/crafting/OreRecipies
 		c	tag=official
 	m	(Lib;)V	a	addRecipes
 		c	tag=official
+		p	1		r
+			c	tag=inferred
 c	gr	net/minecraft/world/level/levelgen/feature/CactusFeature
 	c	tag=official
 	m	()V	<init>	<init>
@@ -6211,8 +8389,26 @@ c	gs	net/minecraft/world/item/RecordingItem
 		c	tag=official
 	m	(ILjava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		recording
+			c	tag=inferred
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		player
+			c	tag=inferred
+		p	3		level
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	gt	net/minecraft/world/item/crafting/ShapelessRecipy
 	c	tag=official
 	f	Ljl;	a	result
@@ -6221,10 +8417,18 @@ c	gt	net/minecraft/world/item/crafting/ShapelessRecipy
 		c	tag=official
 	m	(Ljl;Ljava/util/List;)V	<init>	<init>
 		c	tag=official
+		p	1		result
+			c	tag=inferred
+		p	2		ingredients
+			c	tag=inferred
 	m	(Lk;)Z	a	matches
 		c	tag=official
+		p	1		craftSlots
+			c	tag=inferred
 	m	(Lk;)Ljl;	b	assemble
 		c	tag=official
+		p	1		craftingContainer
+			c	tag=inferred
 	m	()I	a	size
 		c	tag=official
 c	gu	net/minecraft/world/entity/item/Boat
@@ -6249,20 +8453,36 @@ c	gu	net/minecraft/world/entity/item/Boat
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	(Lfe;)Lfa;	d	getCollideAgainstBox
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	()Lfa;	u	getCollideBox
 		c	tag=official
 	m	()Z	z	isPushable
 		c	tag=official
 	m	(Lfv;DDD)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		xo
+			c	tag=inferred
+		p	4		yo
+			c	tag=inferred
+		p	6		zo
+			c	tag=inferred
 	m	()D	k	getRideHeight
 		c	tag=official
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 	m	()Z	c_	isPickable
 		c	tag=official
 	m	()V	b_	tick
@@ -6271,10 +8491,16 @@ c	gu	net/minecraft/world/entity/item/Boat
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lhl;)Z	a	interact
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	gv	net/minecraft/network/packet/PlayerCommandPacket
 	c	tag=official
 	f	I	a	id
@@ -6285,10 +8511,16 @@ c	gv	net/minecraft/network/packet/PlayerCommandPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	gw	net/minecraft/network/packet/TileUpdatePacket
@@ -6307,12 +8539,26 @@ c	gw	net/minecraft/network/packet/TileUpdatePacket
 		c	tag=official
 	m	(IIILfv;)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		level
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	gx	net/minecraft/world/entity/SynchedEntityData
@@ -6327,24 +8573,44 @@ c	gx	net/minecraft/world/entity/SynchedEntityData
 		c	tag=official
 	m	(ILjava/lang/Object;)V	a	define
 		c	tag=official
+		p	1		idd
+			c	tag=pe
+		p	2		value
+			c	tag=pe
 	m	(I)B	a	getByte
 		c	tag=official
 		p	1		id
 			c	tag=pe
 	m	(ILjava/lang/Object;)V	b	set
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		value
+			c	tag=inferred
 	m	()Z	a	isDirty
 		c	tag=official
 	m	(Ljava/util/List;Ljava/io/DataOutputStream;)V	a	pack
 		c	tag=official
+		p	0		items
+			c	tag=pe
+		p	1		output
+			c	tag=pe
 	m	()Ljava/util/ArrayList;	b	packDirty
 		c	tag=official
 	m	(Ljava/io/DataOutputStream;)V	a	packAll
 		c	tag=official
+		p	1		output
+			c	tag=pe
 	m	(Ljava/io/DataOutputStream;Lb;)V	a	writeDataItem
 		c	tag=official
+		p	0		output
+			c	tag=pe
+		p	1		dataItem
+			c	tag=pe
 	m	(Ljava/io/DataInputStream;)Ljava/util/List;	a	unpack
 		c	tag=official
+		p	0		input
+			c	tag=pe
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	gy	net/minecraft/world/entity/monster/Creeper
@@ -6361,8 +8627,12 @@ c	gy	net/minecraft/world/entity/monster/Creeper
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	()Ljava/lang/String;	f	getHurtSound
@@ -6371,6 +8641,8 @@ c	gy	net/minecraft/world/entity/monster/Creeper
 		c	tag=official
 	m	(Lfe;)V	f	die
 		c	tag=official
+		p	1		source
+			c	tag=inferred
 	m	(Lfe;F)V	a	checkHurtTarget
 		c	tag=official
 		p	1		target
@@ -6391,6 +8663,16 @@ c	gz	net/minecraft/world/level/levelgen/feature/LightGemFeature
 		c	tag=official
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 c	h	net/minecraft/network/packet/ContainerClosePacket
 	c	tag=official
 	f	I	a	containerId
@@ -6403,10 +8685,16 @@ c	h	net/minecraft/network/packet/ContainerClosePacket
 			c	tag=pe
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ha	net/minecraft/world/level/levelgen/synth/PerlinNoise
@@ -6475,10 +8763,48 @@ c	hb	net/minecraft/world/level/levelgen/synth/PerlinSimplexNoise
 		c	tag=official
 	m	(Ljava/util/Random;I)V	<init>	<init>
 		c	tag=official
+		p	1		random
+			c	tag=inferred
+		p	2		levels
+			c	tag=inferred
 	m	([DDDIIDDD)[D	a	getRegion
 		c	tag=official
+		p	1		sr
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		xSize
+			c	tag=inferred
+		p	7		zSize
+			c	tag=inferred
+		p	8		xScale
+			c	tag=inferred
+		p	10		zScale
+			c	tag=inferred
+		p	12		freqMul
+			c	tag=inferred
 	m	([DDDIIDDDD)[D	a	getRegion
 		c	tag=official
+		p	1		buffer
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	6		ySize
+			c	tag=inferred
+		p	7		zSize
+			c	tag=inferred
+		p	8		xScale
+			c	tag=inferred
+		p	10		yScale
+			c	tag=inferred
+		p	12		freqMul
+			c	tag=inferred
+		p	14		ampMul
+			c	tag=inferred
 c	hc	net/minecraft/server/PendingConnection
 	c	tag=inferred
 	f	Ljava/util/logging/Logger;	a	logger
@@ -6501,20 +8827,40 @@ c	hc	net/minecraft/server/PendingConnection
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;Ljava/net/Socket;Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
+		p	2		socket
+			c	tag=inferred
+		p	3		name
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	a	disconnect
 		c	tag=inferred
+		p	1		reason
+			c	tag=inferred
 	m	(Lj;)V	a	handlePreLogin
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lan;)V	a	handleLogin
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lan;)V	b	acceptLogin
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	(Ljava/lang/String;[Ljava/lang/Object;)V	a	onDisconnect
 		c	tag=official
+		p	1		reason
+			c	tag=inferred
+		p	2		reasonObjects
+			c	tag=inferred
 	m	(Lkx;)V	a	onUnhandledPacket
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getDescription
 		c	tag=inferred
 	m	(Lhc;)Ljava/lang/String;	a	access$000
@@ -6543,12 +8889,20 @@ c	hd	net/minecraft/network/packet/MoveEntityPacket
 		c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	he	net/minecraft/network/packet/SetEntityMotionPacket
@@ -6579,10 +8933,16 @@ c	he	net/minecraft/network/packet/SetEntityMotionPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	hf	net/minecraft/world/level/tile/SandTile
@@ -6897,6 +9257,20 @@ c	hg	net/minecraft/world/item/Item
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		itemInstance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 	m	(Ljl;Lhr;)F	a	getDestroySpeed
 		c	tag=official
 		p	1		itemInstance
@@ -6993,12 +9367,26 @@ c	hh	net/minecraft/network/packet/SignUpdatePacket
 		c	tag=official
 	m	(III[Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=pe
+		p	2		y
+			c	tag=pe
+		p	3		z
+			c	tag=pe
+		p	4		lines
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	hi	net/minecraft/world/level/tile/SignTile
@@ -7009,6 +9397,12 @@ c	hi	net/minecraft/world/level/tile/SignTile
 		c	tag=official
 	m	(ILjava/lang/Class;Z)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=pe
+		p	2		clas
+			c	tag=inferred
+		p	3		onGround
+			c	tag=pe
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
 		p	1		level
@@ -7065,20 +9459,34 @@ c	hj	net/minecraft/world/inventory/Slot
 		c	tag=official
 	m	(Lmn;III)V	<init>	<init>
 		c	tag=official
+		p	1		container
+			c	tag=inferred
+		p	2		slot
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
 	m	()V	b	onTake
 		c	tag=official
 	m	(Ljl;)Z	a	mayPlace
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()Ljl;	c	getItem
 		c	tag=official
 	m	(Ljl;)V	b	set
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()V	d	setChanged
 		c	tag=official
 	m	()I	a	getMaxStackSize
 		c	tag=official
 	m	(I)Ljl;	a	remove
 		c	tag=official
+		p	1		i
+			c	tag=inferred
 	m	(Lmn;I)Z	a	hasItem
 		c	tag=official
 c	hk	net/minecraft/world/item/TreeTileItem
@@ -7133,6 +9541,8 @@ c	hl	net/minecraft/world/entity/player/Player
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=pe
 	m	()V	b_	tick
 		c	tag=official
 	m	()V	L	closeContainer
@@ -7191,8 +9601,16 @@ c	hl	net/minecraft/world/entity/player/Player
 			c	tag=pe
 	m	(Lmn;)V	a	openContainer
 		c	tag=official
+		p	1		container
+			c	tag=pe
 	m	(III)V	a	startCrafting
 		c	tag=official
+		p	1		x
+			c	tag=pe
+		p	2		y
+			c	tag=pe
+		p	3		z
+			c	tag=pe
 	m	(Lfe;I)V	c	take
 		c	tag=official
 		p	1		e
@@ -7209,14 +9627,20 @@ c	hl	net/minecraft/world/entity/player/Player
 			c	tag=pe
 	m	(I)V	e	actuallyHurt
 		c	tag=official
+		p	1		dmg
+			c	tag=inferred
 	m	(Lez;)V	a	openFurnace
 		c	tag=official
 		p	1		e
 			c	tag=pe
 	m	(Lbf;)V	a	openTrap
 		c	tag=official
+		p	1		trap
+			c	tag=inferred
 	m	(Llv;)V	a	openTextEdit
 		c	tag=official
+		p	1		tileEntity
+			c	tag=pe
 	m	(Lfe;)V	g	interact
 		c	tag=official
 		p	1		entity
@@ -7235,6 +9659,8 @@ c	hl	net/minecraft/world/entity/player/Player
 			c	tag=pe
 	m	(Ljl;)V	a	carriedChanged
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()V	q	remove
 		c	tag=official
 c	hm	com/mojang/nbt/ShortTag
@@ -7245,10 +9671,16 @@ c	hm	com/mojang/nbt/ShortTag
 		c	tag=official
 	m	(S)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -7257,34 +9689,120 @@ c	hn	net/minecraft/world/level/tile/CakeTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	c	eat
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;III)Z	f	canSurvive
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Ljava/util/Random;)I	a	getResourceCount
 		c	tag=official
+		p	1		random
+			c	tag=inferred
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 c	ho	net/minecraft/world/level/LevelConflictException
 	c	tag=official
 	m	(Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		msg
+			c	tag=inferred
 c	hp	net/minecraft/network/packet/UseItemPacket
 	c	tag=official
 	f	I	a	x
@@ -7301,10 +9819,16 @@ c	hp	net/minecraft/network/packet/UseItemPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	hq	net/minecraft/world/entity/monster/Monster
@@ -7343,8 +9867,12 @@ c	hq	net/minecraft/world/entity/monster/Monster
 			c	tag=pe
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()Z	b	canSpawn
 		c	tag=official
 c	hr	net/minecraft/world/level/tile/Tile
@@ -7667,6 +10195,18 @@ c	hr	net/minecraft/world/level/tile/Tile
 			c	tag=pe
 	m	(Lfv;IIILfa;Ljava/util/ArrayList;)V	a	addAABBs
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
+		p	5		box
+			c	tag=pe
+		p	6		boxes
+			c	tag=pe
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
 		p	1		level
@@ -7865,6 +10405,16 @@ c	hr	net/minecraft/world/level/tile/Tile
 			c	tag=pe
 	m	(Lfv;IIII)V	c	setPlacedOnFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
 		p	1		level
@@ -7995,6 +10545,8 @@ c	hs	net/minecraft/world/item/crafting/ToolRecipies
 		c	tag=official
 	m	(Lib;)V	a	addRecipes
 		c	tag=official
+		p	1		r
+			c	tag=inferred
 c	ht	net/minecraft/world/entity/monster/Slime
 	c	tag=official
 	f	F	a	squish
@@ -8007,12 +10559,20 @@ c	ht	net/minecraft/world/entity/monster/Slime
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	(I)V	a	setSize
 		c	tag=official
+		p	1		size
+			c	tag=inferred
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	()V	d	updateAi
@@ -8021,6 +10581,8 @@ c	ht	net/minecraft/world/entity/monster/Slime
 		c	tag=official
 	m	(Lhl;)V	b	playerTouch
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	()Ljava/lang/String;	f	getHurtSound
 		c	tag=official
 	m	()Ljava/lang/String;	g	getDeathSound
@@ -8057,16 +10619,56 @@ c	hv	net/minecraft/world/level/biome/FixedBiomeSource
 		c	tag=official
 	m	(Lkt;DD)V	<init>	<init>
 		c	tag=official
+		p	1		biome
+			c	tag=inferred
+		p	2		temperature
+			c	tag=inferred
+		p	4		downfall
+			c	tag=inferred
 	m	(Lmr;)Lkt;	a	getBiome
 		c	tag=official
+		p	1		chunk
+			c	tag=inferred
 	m	(II)Lkt;	a	getBiome
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(IIII)[Lkt;	a	getBiomeBlock
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
+		p	3		w
+			c	tag=inferred
+		p	4		h
+			c	tag=inferred
 	m	([DIIII)[D	a	getTemperatureBlock
 		c	tag=official
+		p	1		temperatures
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		w
+			c	tag=inferred
+		p	5		h
+			c	tag=inferred
 	m	([Lkt;IIII)[Lkt;	a	getBiomeBlock
 		c	tag=official
+		p	1		biomes
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		w
+			c	tag=inferred
+		p	5		h
+			c	tag=inferred
 c	hw	net/minecraft/world/level/tile/Sapling
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -8115,10 +10717,16 @@ c	hx	net/minecraft/network/packet/SetEntityDataPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	hy	net/minecraft/server/ServerLogger
@@ -8143,10 +10751,16 @@ c	hz	net/minecraft/network/packet/SetTimePacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	i	net/minecraft/world/item/EggItem
@@ -8191,8 +10805,16 @@ c	ib	net/minecraft/world/item/crafting/Recipes
 		c	tag=official
 	m	(Ljl;[Ljava/lang/Object;)V	a	addShapedRecipy
 		c	tag=official
+		p	1		item
+			c	tag=inferred
+		p	2		args
+			c	tag=inferred
 	m	(Ljl;[Ljava/lang/Object;)V	b	addShapelessRecipy
 		c	tag=official
+		p	1		item
+			c	tag=inferred
+		p	2		args
+			c	tag=inferred
 	m	(Lk;)Ljl;	a	getItemFor
 		c	tag=official
 		p	1		craftSlots
@@ -8273,8 +10895,12 @@ c	id	net/minecraft/server/ServerWindow
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;)V	a	open
 		c	tag=inferred
+		p	0		minecraftServer
+			c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
 	m	()Ljavax/swing/JComponent;	a	createStatsPanel
 		c	tag=inferred
 	m	()Ljavax/swing/JComponent;	b	createPlayerPanel
@@ -8283,6 +10909,8 @@ c	id	net/minecraft/server/ServerWindow
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	b	sendMessage
 		c	tag=inferred
+		p	1		message
+			c	tag=inferred
 	m	()Ljava/lang/String;	c	getName
 		c	tag=inferred
 	m	(Lid;)Lnet/minecraft/server/MinecraftServer;	a	access$000
@@ -8297,10 +10925,16 @@ c	ie	com/mojang/nbt/ByteArrayTag
 		c	tag=official
 	m	([B)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -8313,12 +10947,34 @@ c	if	net/minecraft/world/item/SignItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 c	ig	net/minecraft/world/item/BoatItem
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljl;Lfv;Lhl;)Ljl;	a	use
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		player
+			c	tag=inferred
 c	ih	net/minecraft/world/phys/HitResult
 	c	tag=official
 	f	Ljr;	a	type
@@ -8379,16 +11035,24 @@ c	ii	net/minecraft/server/ServerPlayers
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
 	m	(Lgc;)V	a	setLevels
 		c	tag=inferred
 	m	()I	a	getViewRange
 		c	tag=inferred
 	m	(Lfy;)V	a	playerJoined
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Lfy;)V	b	playerMoved
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Lfy;)V	c	playerLeft
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
 	m	(Lhc;Ljava/lang/String;Ljava/lang/String;)Lfy;	a	login
 		c	tag=inferred
 	m	(Lfy;)Lfy;	d	respawn
@@ -8399,48 +11063,84 @@ c	ii	net/minecraft/server/ServerPlayers
 		c	tag=inferred
 	m	(Lkx;)V	a	sendToAll
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	()Ljava/lang/String;	c	getNames
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	a	ban
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	b	pardon
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	()V	e	loadBans
 		c	tag=inferred
 	m	()V	f	saveBans
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	c	banIp
 		c	tag=inferred
+		p	1		ip
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	d	pardonIp
 		c	tag=inferred
+		p	1		ip
+			c	tag=inferred
 	m	()V	g	loadIpBans
 		c	tag=inferred
 	m	()V	h	saveIpBans
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	e	op
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	f	deop
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	()V	i	loadOps
 		c	tag=inferred
 	m	()V	j	saveOps
 		c	tag=inferred
 	m	(Ljava/lang/String;)Z	g	isOp
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;)Lfy;	h	getPlayer
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;Ljava/lang/String;)V	a	sendMessage
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
+		p	2		message
+			c	tag=inferred
 	m	(DDDDLkx;)V	a	sendToNearby
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	i	sendToOps
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;Lkx;)Z	a	sendTo
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
+		p	2		packet
+			c	tag=inferred
 	m	()V	d	savePlayers
 		c	tag=inferred
 	m	(IIILbm;)V	a	broadcastTileEntity
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		te
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	ij	net/minecraft/world/level/tile/TreeTile
@@ -8481,10 +11181,16 @@ c	ik	net/minecraft/network/packet/SetCarriedItemPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	il	net/minecraft/network/packet/MovePlayerPacket$Rot
@@ -8493,8 +11199,12 @@ c	il	net/minecraft/network/packet/MovePlayerPacket$Rot
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	im	net/minecraft/server/EntityViewMap
@@ -8511,20 +11221,48 @@ c	im	net/minecraft/server/EntityViewMap
 		c	tag=official
 	m	(Lfe;)V	a	addEntity
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
 	m	(Lfe;II)V	a	addEntity
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
+		p	2		range
+			c	tag=inferred
+		p	3		packetInterval
+			c	tag=inferred
 	m	(Lfe;IIZ)V	a	addEntity
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
+		p	2		range
+			c	tag=inferred
+		p	3		packetInterval
+			c	tag=inferred
+		p	4		sendMotion
+			c	tag=inferred
 	m	(Lfe;)V	b	removeEntity
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=inferred
 	m	(Lfe;Lkx;)V	a	sendToViewers
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
+		p	2		packet
+			c	tag=inferred
 	m	(Lfe;Lkx;)V	b	sendToViewersAndSelf
 		c	tag=inferred
+		p	1		e
+			c	tag=inferred
+		p	2		packet
+			c	tag=inferred
 	m	(Lfy;)V	a	removeViewer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 c	in	net/minecraft/network/packet/ContainerSetSlotPacket
 	c	tag=official
 	f	I	a	containerId
@@ -8545,10 +11283,16 @@ c	in	net/minecraft/network/packet/ContainerSetSlotPacket
 			c	tag=pe
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	io	net/minecraft/server/ViewedEntity
@@ -8593,28 +11337,52 @@ c	io	net/minecraft/server/ViewedEntity
 		c	tag=inferred
 	m	(Lfe;IIZ)V	<init>	<init>
 		c	tag=official
+		p	1		entity
+			c	tag=inferred
+		p	2		range
+			c	tag=inferred
+		p	3		packetInterval
+			c	tag=inferred
+		p	4		sendMotion
+			c	tag=inferred
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	(Ljava/util/List;)V	a	tick
 		c	tag=inferred
+		p	1		players
+			c	tag=inferred
 	m	(Lkx;)V	a	sendToViewers
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	(Lkx;)V	b	sendToViewersAndSelf
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	()V	a	sendRemove
 		c	tag=inferred
 	m	(Lfy;)V	a	removeViewer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Lfy;)V	b	updateViewer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Ljava/util/List;)V	b	updateViewers
 		c	tag=inferred
+		p	1		players
+			c	tag=inferred
 	m	()Lkx;	b	getAddPacket
 		c	tag=inferred
 	m	(Lfy;)V	c	stopViewing
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 c	ip	net/minecraft/world/level/tile/FarmTile
 	c	tag=official
 	m	(I)V	<init>	<init>
@@ -8647,6 +11415,16 @@ c	ip	net/minecraft/world/level/tile/FarmTile
 			c	tag=pe
 	m	(Lfv;IIILfe;)V	b	stepOn
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		entity
+			c	tag=inferred
 	m	(Lfv;III)Z	g	isUnderCrops
 		c	tag=official
 		p	1		level
@@ -8697,6 +11475,20 @@ c	iq	net/minecraft/world/item/DoorItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 c	ir	net/minecraft/server/LogAreaHandler$1
 	c	tag=inferred
 	f	Leb;	a	this$0
@@ -8705,6 +11497,8 @@ c	ir	net/minecraft/server/LogAreaHandler$1
 		c	tag=official
 	m	(Ljava/util/logging/LogRecord;)Ljava/lang/String;	format	format
 		c	tag=official
+		p	1		logRecord
+			c	tag=inferred
 c	is	net/minecraft/world/level/tile/TorchTile
 	c	tag=official
 	m	(II)V	<init>	<init>
@@ -8737,6 +11531,16 @@ c	is	net/minecraft/world/level/tile/TorchTile
 			c	tag=pe
 	m	(Lfv;IIII)V	c	setPlacedOnFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;IIILjava/util/Random;)V	a	tick
 		c	tag=official
 		p	1		level
@@ -8819,20 +11623,46 @@ c	it	net/minecraft/world/level/tile/RailTile$Rail
 		c	tag=official
 	m	(III)Z	a	hasRail
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Ljq;)Lit;	a	getRail
 		c	tag=official
+		p	1		tilePos
+			c	tag=inferred
 	m	(Lit;)Z	b	connectsTo
 		c	tag=official
+		p	1		rail
+			c	tag=inferred
 	m	(III)Z	b	hasConnection
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	()I	c	countPotentialConnections
 		c	tag=official
 	m	(Lit;)Z	c	canConnectTo
 		c	tag=official
+		p	1		rail
+			c	tag=inferred
 	m	(Lit;)V	d	connectTo
 		c	tag=official
+		p	1		rail
+			c	tag=inferred
 	m	(III)Z	c	hasNeighborRail
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Z)V	a	place
 		c	tag=official
 	m	(Lit;)I	a	access$000
@@ -8841,8 +11671,24 @@ c	iu	net/minecraft/world/item/RedStoneItem
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		player
+			c	tag=inferred
+		p	3		level
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	iv	net/minecraft/network/packet/MovePlayerPacket
 	c	tag=official
 	f	D	a	x
@@ -8867,10 +11713,16 @@ c	iv	net/minecraft/network/packet/MovePlayerPacket
 		c	tag=official
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	iw	net/minecraft/world/entity/PathfinderMob
@@ -8913,8 +11765,12 @@ c	ix	com/mojang/nbt/Tag
 		c	tag=official
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	c	getName
@@ -8925,10 +11781,18 @@ c	ix	com/mojang/nbt/Tag
 			c	tag=pe
 	m	(Ljava/io/DataInput;)Lix;	b	readNamedTag
 		c	tag=official
+		p	0		dis
+			c	tag=pe
 	m	(Lix;Ljava/io/DataOutput;)V	a	writeNamedTag
 		c	tag=official
+		p	0		tag
+			c	tag=pe
+		p	1		dos
+			c	tag=pe
 	m	(B)Lix;	a	newTag
 		c	tag=official
+		p	0		type
+			c	tag=pe
 	m	(B)Ljava/lang/String;	b	getTagName
 		c	tag=official
 		p	0		type
@@ -8971,30 +11835,80 @@ c	iy	net/minecraft/world/level/levelgen/feature/BasicTree
 		c	tag=official
 	m	(IIIFBI)V	a	crossection
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		radius
+			c	tag=inferred
+		p	5		axis
+			c	tag=inferred
+		p	6		tile
+			c	tag=inferred
 	m	(I)F	a	treeShape
 		c	tag=official
+		p	1		y
+			c	tag=inferred
 	m	(I)F	b	foliageShape
 		c	tag=official
+		p	1		y
+			c	tag=inferred
 	m	(III)V	a	foliageCluster
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	([I[II)V	a	limb
 		c	tag=official
+		p	1		start
+			c	tag=inferred
+		p	2		end
+			c	tag=inferred
+		p	3		tile
+			c	tag=inferred
 	m	()V	b	makeFoliage
 		c	tag=official
 	m	(I)Z	c	trimBranches
 		c	tag=official
+		p	1		y
+			c	tag=inferred
 	m	()V	c	makeTrunk
 		c	tag=official
 	m	()V	d	makeBranches
 		c	tag=official
 	m	([I[I)I	a	checkLine
 		c	tag=official
+		p	1		start
+			c	tag=inferred
+		p	2		end
+			c	tag=inferred
 	m	()Z	e	checkLocation
 		c	tag=official
 	m	(DDD)V	a	init
 		c	tag=official
+		p	1		v1
+			c	tag=inferred
+		p	3		v2
+			c	tag=inferred
+		p	5		v3
+			c	tag=inferred
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	iz	util/Mth
@@ -9005,20 +11919,38 @@ c	iz	util/Mth
 		c	tag=official
 	m	(F)F	a	sin
 		c	tag=official
+		p	0		i
+			c	tag=inferred
 	m	(F)F	b	cos
 		c	tag=official
+		p	0		i
+			c	tag=inferred
 	m	(F)F	c	sqrt
 		c	tag=official
+		p	0		x
+			c	tag=inferred
 	m	(D)F	a	sqrt
 		c	tag=official
+		p	0		x
+			c	tag=inferred
 	m	(F)I	d	floor
 		c	tag=official
+		p	0		v
+			c	tag=inferred
 	m	(D)I	b	floor
 		c	tag=official
+		p	0		v
+			c	tag=inferred
 	m	(F)F	e	abs
 		c	tag=official
+		p	0		v
+			c	tag=inferred
 	m	(DD)D	a	asbMax
 		c	tag=official
+		p	0		a
+			c	tag=inferred
+		p	2		b
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	j	net/minecraft/network/packet/PreLoginPacket
@@ -9029,12 +11961,20 @@ c	j	net/minecraft/network/packet/PreLoginPacket
 		c	tag=official
 	m	(Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		userName
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ja	net/minecraft/network/packet/AddPaintingPacket
@@ -9059,10 +11999,16 @@ c	ja	net/minecraft/network/packet/AddPaintingPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	jb	net/minecraft/world/entity/projectile/ThrownEgg
@@ -9109,14 +12055,30 @@ c	jb	net/minecraft/world/entity/projectile/ThrownEgg
 			c	tag=pe
 	m	(DDDFF)V	a	shoot
 		c	tag=official
+		p	1		xd
+			c	tag=inferred
+		p	3		yd
+			c	tag=inferred
+		p	5		zd
+			c	tag=inferred
+		p	7		pow
+			c	tag=inferred
+		p	8		uncertainty
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lhl;)V	b	playerTouch
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	jc	net/minecraft/world/entity/Painting$Motive
 	c	tag=official
 	f	Ljc;	a	Kebab
@@ -9217,10 +12179,16 @@ c	jd	net/minecraft/network/packet/TileEventPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	je	net/minecraft/world/level/levelgen/feature/ReedsFeature
@@ -9253,12 +12221,32 @@ c	jf	net/minecraft/world/item/crafting/ShapedRecipy
 		c	tag=official
 	m	(II[Ljl;Ljl;)V	<init>	<init>
 		c	tag=official
+		p	1		width
+			c	tag=inferred
+		p	2		height
+			c	tag=inferred
+		p	3		recipeItems
+			c	tag=inferred
+		p	4		result
+			c	tag=inferred
 	m	(Lk;)Z	a	matches
 		c	tag=official
+		p	1		craftSlots
+			c	tag=inferred
 	m	(Lk;IIZ)Z	a	matches
 		c	tag=official
+		p	1		craftSlots
+			c	tag=inferred
+		p	2		xOffs
+			c	tag=inferred
+		p	3		yOffs
+			c	tag=inferred
+		p	4		xFlip
+			c	tag=inferred
 	m	(Lk;)Ljl;	b	assemble
 		c	tag=official
+		p	1		craftingContainer
+			c	tag=inferred
 	m	()I	a	size
 		c	tag=official
 c	jg	net/minecraft/world/inventory/CraftingMenu
@@ -9277,12 +12265,28 @@ c	jg	net/minecraft/world/inventory/CraftingMenu
 		c	tag=official
 	m	(Lji;Lfv;III)V	<init>	<init>
 		c	tag=official
+		p	1		inventory
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 	m	(Lmn;)V	a	slotsChanged
 		c	tag=official
+		p	1		container
+			c	tag=inferred
 	m	(Lhl;)V	a	removed
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	(Lhl;)Z	b	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	jh	net/minecraft/network/packet/ContainerOpenPacket
 	c	tag=official
 	f	I	a	containerId
@@ -9307,10 +12311,16 @@ c	jh	net/minecraft/network/packet/ContainerOpenPacket
 			c	tag=pe
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ji	net/minecraft/world/entity/player/Inventory
@@ -9329,42 +12339,64 @@ c	ji	net/minecraft/world/entity/player/Inventory
 		c	tag=official
 	m	(Lhl;)V	<init>	<init>
 		c	tag=official
-		p	1		player_
+		p	1		player
 			c	tag=pe
 	m	()Ljl;	e	getSelected
 		c	tag=official
 	m	(I)I	d	getSlot
 		c	tag=official
+		p	1		tileId
+			c	tag=inferred
 	m	(Ljl;)I	c	getSlotWithRemainingSpace
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()I	j	getFreeSlot
 		c	tag=official
 	m	(Ljl;)I	d	addResource
 		c	tag=official
+		p	1		itemInstance
+			c	tag=inferred
 	m	()V	f	tick
 		c	tag=official
 	m	(I)Z	b	removeResource
 		c	tag=official
+		p	1		type
+			c	tag=inferred
 	m	(Ljl;)Z	a	add
 		c	tag=official
 		p	1		item
 			c	tag=pe
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	(Lhr;)F	a	getDestroySpeed
 		c	tag=official
 		p	1		tile
 			c	tag=pe
 	m	(Lfh;)Lfh;	a	save
 		c	tag=official
+		p	1		listTag
+			c	tag=inferred
 	m	(Lfh;)V	b	load
 		c	tag=official
+		p	1		inventoryList
+			c	tag=inferred
 	m	()I	h_	getContainerSize
 		c	tag=official
 	m	(I)Ljl;	a	getItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	()I	c	getMaxStackSize
@@ -9381,12 +12413,16 @@ c	ji	net/minecraft/world/entity/player/Inventory
 		c	tag=official
 	m	(I)V	c	hurtArmor
 		c	tag=official
+		p	1		i
+			c	tag=inferred
 	m	()V	h	dropAll
 		c	tag=official
 	m	()V	d	setChanged
 		c	tag=official
 	m	(Ljl;)V	b	setCarried
 		c	tag=official
+		p	1		carried
+			c	tag=inferred
 	m	()Ljl;	i	getCarried
 		c	tag=official
 	m	(Lhl;)Z	a_	stillValid
@@ -9409,6 +12445,14 @@ c	jj	net/minecraft/world/item/ArmorItem
 		c	tag=official
 	m	(IIII)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tier
+			c	tag=inferred
+		p	3		icon
+			c	tag=inferred
+		p	4		slot
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	jk	net/minecraft/world/level/tile/Bush
@@ -9421,6 +12465,14 @@ c	jk	net/minecraft/world/level/tile/Bush
 			c	tag=pe
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
 	m	(I)Z	c	mayPlaceOn
 		c	tag=official
 		p	1		tile
@@ -9537,6 +12589,8 @@ c	jl	net/minecraft/world/item/ItemInstance
 			c	tag=pe
 	m	(Lah;)V	<init>	<init>
 		c	tag=official
+		p	1		compoundTag
+			c	tag=inferred
 	m	(I)Ljl;	a	remove
 		c	tag=official
 		p	1		count
@@ -9545,6 +12599,18 @@ c	jl	net/minecraft/world/item/ItemInstance
 		c	tag=official
 	m	(Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		player
+			c	tag=pe
+		p	2		level
+			c	tag=pe
+		p	3		x
+			c	tag=pe
+		p	4		y
+			c	tag=pe
+		p	5		z
+			c	tag=pe
+		p	6		face
+			c	tag=pe
 	m	(Lhr;)F	a	getDestroySpeed
 		c	tag=official
 		p	1		tile
@@ -9665,14 +12731,32 @@ c	jn	net/minecraft/world/entity/EntityIO
 		c	tag=official
 	m	(Ljava/lang/Class;Ljava/lang/String;I)V	a	setId
 		c	tag=official
+		p	0		clazz
+			c	tag=inferred
+		p	1		id
+			c	tag=inferred
+		p	2		idNum
+			c	tag=inferred
 	m	(Ljava/lang/String;Lfv;)Lfe;	a	newEntity
 		c	tag=official
+		p	0		tag
+			c	tag=inferred
+		p	1		level
+			c	tag=inferred
 	m	(Lah;Lfv;)Lfe;	a	loadStatic
 		c	tag=official
+		p	0		tag
+			c	tag=inferred
+		p	1		level
+			c	tag=inferred
 	m	(Lfe;)I	a	getId
 		c	tag=official
+		p	0		e
+			c	tag=inferred
 	m	(Lfe;)Ljava/lang/String;	b	getEncodeId
 		c	tag=official
+		p	0		e
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	jo	net/minecraft/network/packet/EntityEventPacket
@@ -9691,10 +12775,16 @@ c	jo	net/minecraft/network/packet/EntityEventPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	jp	net/minecraft/world/level/dimension/HellDimension
@@ -9711,8 +12801,16 @@ c	jp	net/minecraft/world/level/dimension/HellDimension
 		c	tag=official
 	m	(II)Z	a	isValidSpawn
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(JF)F	a	getTimeOfDay
 		c	tag=official
+		p	1		time
+			c	tag=inferred
+		p	3		a
+			c	tag=inferred
 c	jq	net/minecraft/world/level/TilePos
 	c	tag=official
 	f	I	a	x
@@ -9723,14 +12821,16 @@ c	jq	net/minecraft/world/level/TilePos
 		c	tag=official
 	m	(III)V	<init>	<init>
 		c	tag=official
-		p	1		x_
+		p	1		x
 			c	tag=pe
-		p	2		y_
+		p	2		y
 			c	tag=pe
-		p	3		z_
+		p	3		z
 			c	tag=pe
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 c	jr	net/minecraft/world/phys/HitResult$Type
@@ -9759,8 +12859,12 @@ c	js	net/minecraft/world/entity/animal/Pig
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()Ljava/lang/String;	e	getAmbientSound
 		c	tag=official
 	m	()Ljava/lang/String;	f	getHurtSound
@@ -9789,6 +12893,8 @@ c	jt	net/minecraft/world/level/chunk/DataLayer
 			c	tag=pe
 	m	([B)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=pe
 	m	(III)I	a	get
 		c	tag=official
 		p	1		x
@@ -9819,18 +12925,30 @@ c	ju	net/minecraft/world/inventory/ResultContainer
 		c	tag=official
 	m	(I)Ljl;	a	getItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()I	c	getMaxStackSize
 		c	tag=official
 	m	()V	d	setChanged
 		c	tag=official
 	m	(Lhl;)Z	a_	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 c	jv	net/minecraft/network/packet/AddMobPacket
 	c	tag=official
 	f	I	a	id
@@ -9859,10 +12977,16 @@ c	jv	net/minecraft/network/packet/AddMobPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	jw	util/IntHashMap$Entry
@@ -9877,12 +13001,22 @@ c	jw	util/IntHashMap$Entry
 		c	tag=official
 	m	(IILjava/lang/Object;Ljw;)V	<init>	<init>
 		c	tag=official
+		p	1		hash
+			c	tag=inferred
+		p	2		key
+			c	tag=inferred
+		p	3		value
+			c	tag=inferred
+		p	4		next
+			c	tag=inferred
 	m	()I	a	getKey
 		c	tag=official
 	m	()Ljava/lang/Object;	b	getValue
 		c	tag=official
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -9895,6 +13029,8 @@ c	jx	net/minecraft/server/LogFormatter
 		c	tag=official
 	m	(Ljava/util/logging/LogRecord;)Ljava/lang/String;	format	format
 		c	tag=official
+		p	1		logRecord
+			c	tag=inferred
 c	jy	net/minecraft/world/level/tile/HalfTransparentTile
 	c	tag=official
 	f	Z	a	allowSame
@@ -9957,6 +13093,12 @@ c	k	net/minecraft/world/inventory/CraftingContainer
 		c	tag=official
 	m	(Lei;II)V	<init>	<init>
 		c	tag=official
+		p	1		menu
+			c	tag=inferred
+		p	2		w
+			c	tag=inferred
+		p	3		h
+			c	tag=inferred
 	m	()I	h_	getContainerSize
 		c	tag=official
 	m	(I)Ljl;	a	getItem
@@ -10111,8 +13253,16 @@ c	kc	net/minecraft/world/level/tile/entity/ChestTileEntity
 			c	tag=pe
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	(Lah;)V	a	load
@@ -10141,6 +13291,16 @@ c	kd	net/minecraft/world/entity/item/FallingTile
 			c	tag=pe
 	m	(Lfv;DDDI)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	4		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	8		tile
+			c	tag=pe
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	()Z	c_	isPickable
@@ -10187,10 +13347,16 @@ c	kf	net/minecraft/network/packet/PlayerActionPacket
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	kg	net/minecraft/world/level/tile/FenceTile
@@ -10231,28 +13397,60 @@ c	kh	util/IntHashMap
 		c	tag=official
 	m	(I)I	g	hash
 		c	tag=official
+		p	0		h
+			c	tag=inferred
 	m	(II)I	a	indexFor
 		c	tag=official
+		p	0		hash
+			c	tag=inferred
+		p	1		length
+			c	tag=inferred
 	m	(I)Ljava/lang/Object;	a	get
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(I)Z	b	containsKey
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(I)Ljw;	c	getEntry
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(ILjava/lang/Object;)V	a	put
 		c	tag=official
+		p	1		key
+			c	tag=inferred
+		p	2		value
+			c	tag=inferred
 	m	(I)V	h	resize
 		c	tag=official
+		p	1		newCapacity
+			c	tag=inferred
 	m	([Ljw;)V	a	transfer
 		c	tag=official
+		p	1		newTable
+			c	tag=inferred
 	m	(I)Ljava/lang/Object;	d	remove
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	(I)Ljw;	e	removeEntryForKey
 		c	tag=official
+		p	1		key
+			c	tag=inferred
 	m	()V	a	clear
 		c	tag=official
 	m	(IILjava/lang/Object;I)V	a	addEntry
 		c	tag=official
+		p	1		hash
+			c	tag=inferred
+		p	2		key
+			c	tag=inferred
+		p	3		value
+			c	tag=inferred
+		p	4		bucketIndex
+			c	tag=inferred
 	m	(I)I	f	access$000
 		c	tag=official
 c	ki	net/minecraft/world/item/crafting/StructureRecipies
@@ -10261,6 +13459,8 @@ c	ki	net/minecraft/world/item/crafting/StructureRecipies
 		c	tag=official
 	m	(Lib;)V	a	addRecipes
 		c	tag=official
+		p	1		r
+			c	tag=inferred
 c	kj	net/minecraft/server/PlayerViewMap
 	c	tag=inferred
 	f	Ljava/util/List;	a	players
@@ -10277,16 +13477,42 @@ c	kj	net/minecraft/server/PlayerViewMap
 		c	tag=inferred
 	m	(IIZ)Lat;	a	getChunk
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		create
+			c	tag=inferred
 	m	(III)V	a	tileChanged
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lfy;)V	a	addPlayer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(Lfy;)V	b	removePlayer
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	(IIII)Z	a	isInView
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
+		p	3		xc
+			c	tag=inferred
+		p	4		zc
+			c	tag=inferred
 	m	(Lfy;)V	c	playerMoved
 		c	tag=inferred
+		p	1		serverPlayer
+			c	tag=inferred
 	m	()I	b	getViewRange
 		c	tag=inferred
 	m	(Lkj;)Lnet/minecraft/server/MinecraftServer;	a	access$000
@@ -10355,12 +13581,28 @@ c	kl	net/minecraft/network/packet/ChunkTilesUpdatePacket
 		c	tag=official
 	m	(II[SILfv;)V	<init>	<init>
 		c	tag=official
+		p	1		xc
+			c	tag=inferred
+		p	2		zc
+			c	tag=inferred
+		p	3		tiles
+			c	tag=inferred
+		p	4		count
+			c	tag=inferred
+		p	5		level
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	km	net/minecraft/world/level/levelgen/feature/PumpkinFeature
@@ -10369,6 +13611,16 @@ c	km	net/minecraft/world/level/levelgen/feature/PumpkinFeature
 		c	tag=official
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 c	kn	net/minecraft/network/packet/ContainerSetContentPacket
 	c	tag=official
 	f	I	a	containerId
@@ -10379,12 +13631,22 @@ c	kn	net/minecraft/network/packet/ContainerSetContentPacket
 		c	tag=official
 	m	(ILjava/util/List;)V	<init>	<init>
 		c	tag=official
+		p	1		containerId
+			c	tag=inferred
+		p	2		itemInstances
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	ko	net/minecraft/world/level/dimension/Dimension
@@ -10445,6 +13707,8 @@ c	kp	net/minecraft/world/item/crafting/WeaponRecipies
 		c	tag=official
 	m	(Lib;)V	a	addRecipes
 		c	tag=official
+		p	1		r
+			c	tag=inferred
 c	kq	com/mojang/nbt/StringTag
 	c	tag=official
 	f	Ljava/lang/String;	a	data
@@ -10457,8 +13721,12 @@ c	kq	com/mojang/nbt/StringTag
 			c	tag=pe
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -10467,10 +13735,28 @@ c	kr	net/minecraft/world/level/tile/Sponge
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 c	ks	net/minecraft/network/Connection$3
 	c	tag=official
 	f	Lca;	a	this$0
@@ -10603,18 +13889,30 @@ c	kx	net/minecraft/network/packet/Packet
 		c	tag=official
 	m	(I)Lkx;	a	getPacket
 		c	tag=official
+		p	0		id
+			c	tag=inferred
 	m	()I	b	getId
 		c	tag=official
 	m	(Ljava/io/DataInputStream;)Lkx;	b	readPacket
 		c	tag=official
 	m	(Lkx;Ljava/io/DataOutputStream;)V	a	writePacket
 		c	tag=official
+		p	0		packet
+			c	tag=inferred
+		p	1		dos
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 	m	()V	<clinit>	<clinit>
@@ -10629,6 +13927,20 @@ c	ky	net/minecraft/world/item/DyePowderItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		itemInstance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 	m	(Ljl;Lmj;)V	b	interactEnemy
 		c	tag=official
 		p	1		itemInstance
@@ -10707,62 +14019,246 @@ c	la	net/minecraft/world/level/LevelSource
 			c	tag=pe
 	m	(III)Z	d	isSolidTile
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 c	lb	net/minecraft/world/level/tile/DispenserTile
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	()I	b	getTickDelay
 		c	tag=official
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
+		p	1		data
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;III)V	g	recalcLockDir
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(I)I	a	getTexture
 		c	tag=official
+		p	1		face
+			c	tag=inferred
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILjava/util/Random;)V	b	fireArrow
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		random
+			c	tag=inferred
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;IIILjava/util/Random;)V	a	tick
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		random
+			c	tag=inferred
 	m	()Lbm;	a_	newTileEntity
 		c	tag=official
 	m	(Lfv;IIILmj;)V	a	setPlacedBy
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		by
+			c	tag=inferred
 c	lc	net/minecraft/world/level/tile/LeverTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 	m	(Lfv;III)Lfa;	d	getAABB
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	()Z	a	isSolidRender
 		c	tag=official
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIII)V	c	setPlacedOnFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		type
+			c	tag=inferred
 	m	(Lfv;III)Z	g	checkCanSurvive
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;III)V	a	updateShape
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lfv;IIILhl;)V	b	attack
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;IIILhl;)Z	a	use
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		player
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(Lla;IIII)Z	b	getSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	(Lfv;IIII)Z	d	getDirectSignal
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		dir
+			c	tag=inferred
 	m	()Z	c	isSignalSource
 		c	tag=official
 c	ld	net/minecraft/world/level/levelgen/feature/HellFireFeature
@@ -10771,6 +14267,16 @@ c	ld	net/minecraft/world/level/levelgen/feature/HellFireFeature
 		c	tag=official
 	m	(Lfv;Ljava/util/Random;III)Z	a	place
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		random
+			c	tag=inferred
+		p	3		x
+			c	tag=inferred
+		p	4		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 c	le	net/minecraft/world/entity/animal/Squid
 	c	tag=official
 	f	F	a	xBodyRot
@@ -10803,10 +14309,16 @@ c	le	net/minecraft/world/entity/animal/Squid
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()Ljava/lang/String;	e	getAmbientSound
 		c	tag=official
 	m	()Ljava/lang/String;	f	getHurtSound
@@ -10821,12 +14333,18 @@ c	le	net/minecraft/world/entity/animal/Squid
 		c	tag=official
 	m	(Lhl;)Z	a	interact
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	()Z	v	isInWater
 		c	tag=official
 	m	()V	o	aiStep
 		c	tag=official
 	m	(FF)V	c	travel
 		c	tag=official
+		p	1		xa
+			c	tag=inferred
+		p	2		ya
+			c	tag=inferred
 	m	()V	d	updateAi
 		c	tag=official
 c	lf	net/minecraft/world/level/tile/NotGateTile$Toggle
@@ -10841,6 +14359,14 @@ c	lf	net/minecraft/world/level/tile/NotGateTile$Toggle
 		c	tag=official
 	m	(IIIJ)V	<init>	<init>
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		when
+			c	tag=inferred
 c	lg	net/minecraft/world/level/biome/BiomeSource
 	c	tag=official
 	f	Lhb;	e	temperatureMap
@@ -10885,8 +14411,28 @@ c	lg	net/minecraft/world/level/biome/BiomeSource
 			c	tag=pe
 	m	([DIIII)[D	a	getTemperatureBlock
 		c	tag=official
+		p	1		temperatures
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		w
+			c	tag=inferred
+		p	5		h
+			c	tag=inferred
 	m	([Lkt;IIII)[Lkt;	a	getBiomeBlock
 		c	tag=official
+		p	1		biomes
+			c	tag=inferred
+		p	2		x
+			c	tag=pe
+		p	3		z
+			c	tag=pe
+		p	4		w
+			c	tag=pe
+		p	5		h
+			c	tag=pe
 c	lh	net/minecraft/world/entity/monster/PigZombie
 	c	tag=official
 	f	I	a	angerTime
@@ -10943,6 +14489,10 @@ c	li	net/minecraft/world/item/crafting/Recipes$1
 		c	tag=official
 	m	(Led;Led;)I	a	compare
 		c	tag=official
+		p	1		r0
+			c	tag=inferred
+		p	2		r1
+			c	tag=inferred
 	m	(Ljava/lang/Object;Ljava/lang/Object;)I	compare	compare
 		c	tag=official
 c	lj	net/minecraft/world/level/chunk/ServerChunkCache
@@ -10969,22 +14519,54 @@ c	lj	net/minecraft/world/level/chunk/ServerChunkCache
 		c	tag=inferred
 	m	(Lfv;Lbj;Lcq;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		storage
+			c	tag=inferred
+		p	3		source
+			c	tag=inferred
 	m	(II)Z	c	fits
 		c	tag=inferred
 	m	(II)Z	a	hasChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)Lme;	b	getChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)Lme;	d	load
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(Lme;)V	a	saveEntities
 		c	tag=inferred
+		p	1		levelChunk
+			c	tag=inferred
 	m	(Lme;)V	b	save
 		c	tag=inferred
+		p	1		levelChunk
+			c	tag=inferred
 	m	(Lcq;II)V	a	postProcess
 		c	tag=official
+		p	1		parent
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(ZLlk;)Z	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()Z	a	tick
 		c	tag=official
 	m	()Z	b	shouldSave
@@ -10993,10 +14575,16 @@ c	lk	util/ProgressListener
 	c	tag=official
 	m	(Ljava/lang/String;)V	a	progressStartNoAbort
 		c	tag=official
+		p	1		string
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	b	progressStage
 		c	tag=official
+		p	1		status
+			c	tag=inferred
 	m	(I)V	a	progressStagePercentage
 		c	tag=official
+		p	1		i
+			c	tag=inferred
 c	ll	net/minecraft/server/MemoryUseComponent
 	c	tag=inferred
 	f	[I	a	values
@@ -11011,6 +14599,8 @@ c	ll	net/minecraft/server/MemoryUseComponent
 		c	tag=inferred
 	m	(Ljava/awt/Graphics;)V	paint	paint
 		c	tag=official
+		p	1		g
+			c	tag=inferred
 	m	(Lll;)V	a	access$000
 		c	tag=inferred
 c	lm	net/minecraft/world/item/FlintAndSteelItem
@@ -11021,6 +14611,20 @@ c	lm	net/minecraft/world/item/FlintAndSteelItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		player
+			c	tag=inferred
+		p	3		level
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	ln	net/minecraft/world/level/levelgen/RandomLevelSource
 	c	tag=official
 	f	Ljava/util/Random;	j	random
@@ -11071,10 +14675,32 @@ c	ln	net/minecraft/world/level/levelgen/RandomLevelSource
 		c	tag=official
 	m	(Lfv;J)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		seed
+			c	tag=pe
 	m	(II[B[Lkt;[D)V	a	prepareHeights
 		c	tag=official
+		p	1		xOffs
+			c	tag=pe
+		p	2		zOffs
+			c	tag=pe
+		p	3		blocks
+			c	tag=pe
+		p	4		biomes
+			c	tag=inferred
+		p	5		temperatures
+			c	tag=pe
 	m	(II[B[Lkt;)V	a	buildSurfaces
 		c	tag=official
+		p	1		xOffs
+			c	tag=pe
+		p	2		zOffs
+			c	tag=pe
+		p	3		blocks
+			c	tag=pe
+		p	4		biomes
+			c	tag=inferred
 	m	(II)Lme;	b	getChunk
 		c	tag=official
 		p	1		xOffs
@@ -11113,6 +14739,10 @@ c	ln	net/minecraft/world/level/levelgen/RandomLevelSource
 			c	tag=pe
 	m	(ZLlk;)Z	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()Z	a	tick
 		c	tag=official
 	m	()Z	b	shouldSave
@@ -11127,6 +14757,20 @@ c	lo	net/minecraft/world/item/HoeItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		itemInstance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 c	lp	net/minecraft/server/PlayerPacketListener
 	c	tag=inferred
 	f	Ljava/util/logging/Logger;	a	logger
@@ -11153,54 +14797,112 @@ c	lp	net/minecraft/server/PlayerPacketListener
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;Lca;Lfy;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
+		p	2		connection
+			c	tag=inferred
+		p	3		player
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	a	disconnect
 		c	tag=inferred
+		p	1		reason
+			c	tag=inferred
 	m	(Liv;)V	a	handleMovePlayer
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(DDDFF)V	a	setPosition
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	3		yLast
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
+		p	7		yRot
+			c	tag=inferred
+		p	8		xRot
+			c	tag=inferred
 	m	(Lkf;)V	a	handlePlayerAction
 		c	tag=official
+		p	1		playerActionPacket
+			c	tag=inferred
 	m	(Lhp;)V	a	handleUseItem
 		c	tag=official
+		p	1		useItemPacket
+			c	tag=inferred
 	m	(Ljava/lang/String;[Ljava/lang/Object;)V	a	onDisconnect
 		c	tag=official
+		p	1		reason
+			c	tag=inferred
+		p	2		reasonObjects
+			c	tag=inferred
 	m	(Lkx;)V	a	onUnhandledPacket
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lkx;)V	b	send
 		c	tag=inferred
+		p	1		packet
+			c	tag=inferred
 	m	(Lik;)V	a	handleSetCarriedItem
 		c	tag=official
+		p	1		setCarriedItemPacket
+			c	tag=inferred
 	m	(Lbz;)V	a	handleChat
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	c	runChatCommand
 		c	tag=inferred
+		p	1		message
+			c	tag=inferred
 	m	(Lz;)V	a	handleAnimate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lgv;)V	a	handlePlayerCommand
 		c	tag=official
+		p	1		playerCommandPacket
+			c	tag=inferred
 	m	(Lmf;)V	a	handleDisconnect
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	()I	b	countDelayedPackets
 		c	tag=inferred
 	m	(Ljava/lang/String;)V	b	sendMessage
 		c	tag=inferred
+		p	1		message
+			c	tag=inferred
 	m	()Ljava/lang/String;	c	getName
 		c	tag=inferred
 	m	(La;)V	a	handleInteract
 		c	tag=official
+		p	1		interactPacket
+			c	tag=inferred
 	m	(Lbo;)V	a	handleRespawn
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lh;)V	a	handleContainerClose
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Ldc;)V	a	handleContainerClick
 		c	tag=official
+		p	1		containerClickPacket
+			c	tag=inferred
 	m	(Lbd;)V	a	handleContainerAck
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	(Lhh;)V	a	handleSignUpdate
 		c	tag=official
+		p	1		packet
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	lq	net/minecraft/world/level/levelgen/feature/TreeFeature
@@ -11223,6 +14925,10 @@ c	lr	net/minecraft/world/level/tile/HellStoneTile
 	c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
+		p	2		tex
+			c	tag=inferred
 c	ls	net/minecraft/world/level/biome/RainforestBiome
 	c	tag=official
 	m	()V	<init>	<init>
@@ -11335,8 +15041,18 @@ c	lt	net/minecraft/world/level/tile/DoorTile
 			c	tag=pe
 	m	(I)I	d	getDir
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
 c	lu	net/minecraft/world/level/pathfinder/BinaryHeap
 	c	tag=official
 	f	[Lc;	a	heap
@@ -11423,20 +15139,38 @@ c	lw	net/minecraft/world/entity/item/Minecart
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	(Lfe;)Lfa;	d	getCollideAgainstBox
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	()Lfa;	u	getCollideBox
 		c	tag=official
 	m	()Z	z	isPushable
 		c	tag=official
 	m	(Lfv;DDDI)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		xo
+			c	tag=inferred
+		p	4		yo
+			c	tag=inferred
+		p	6		zo
+			c	tag=inferred
+		p	8		type
+			c	tag=inferred
 	m	()D	k	getRideHeight
 		c	tag=official
 	m	(Lfe;I)Z	a	hurt
 		c	tag=official
+		p	1		source
+			c	tag=inferred
+		p	2		dmg
+			c	tag=inferred
 	m	()Z	c_	isPickable
 		c	tag=official
 	m	()V	q	remove
@@ -11445,20 +15179,42 @@ c	lw	net/minecraft/world/entity/item/Minecart
 		c	tag=official
 	m	(DDD)Lbu;	g	getPos
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	5		z
+			c	tag=inferred
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	(Lfe;)V	c	push
 		c	tag=official
+		p	1		e
+			c	tag=inferred
 	m	()I	h_	getContainerSize
 		c	tag=official
 	m	(I)Ljl;	a	getItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
 	m	(II)Ljl;	b	removeItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		count
+			c	tag=inferred
 	m	(ILjl;)V	a	setItem
 		c	tag=official
+		p	1		slot
+			c	tag=inferred
+		p	2		item
+			c	tag=inferred
 	m	()Ljava/lang/String;	b	getName
 		c	tag=official
 	m	()I	c	getMaxStackSize
@@ -11467,8 +15223,12 @@ c	lw	net/minecraft/world/entity/item/Minecart
 		c	tag=official
 	m	(Lhl;)Z	a	interact
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	(Lhl;)Z	a_	stillValid
 		c	tag=official
+		p	1		player
+			c	tag=inferred
 	m	()V	<clinit>	<clinit>
 		c	tag=official
 c	lx	com/mojang/nbt/EndTag
@@ -11477,8 +15237,12 @@ c	lx	com/mojang/nbt/EndTag
 		c	tag=official
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -11501,24 +15265,64 @@ c	ly	net/minecraft/server/ServerLevelChunkCache
 		c	tag=inferred
 	m	(Lgc;Lbj;Lcq;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		storage
+			c	tag=inferred
+		p	3		source
+			c	tag=inferred
 	m	(II)Z	a	hasChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)V	c	unloadLater
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)Lme;	d	create
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)Lme;	b	getChunk
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(II)Lme;	e	load
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		z
+			c	tag=inferred
 	m	(Lme;)V	a	saveEntities
 		c	tag=inferred
+		p	1		levelChunk
+			c	tag=inferred
 	m	(Lme;)V	b	save
 		c	tag=inferred
+		p	1		levelChunk
+			c	tag=inferred
 	m	(Lcq;II)V	a	postProcess
 		c	tag=official
+		p	1		parent
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(ZLlk;)Z	a	save
 		c	tag=official
+		p	1		force
+			c	tag=inferred
+		p	2		progressListener
+			c	tag=inferred
 	m	()Z	a	tick
 		c	tag=official
 	m	()Z	b	shouldSave
@@ -11665,12 +15469,34 @@ c	lz	net/minecraft/world/level/chunk/EmptyLevelChunk
 			c	tag=pe
 	m	(III)Lbm;	d	getTileEntity
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lbm;)V	a	addTileEntity
 		c	tag=official
+		p	1		te
+			c	tag=inferred
 	m	(IIILbm;)V	a	setTileEntity
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
+		p	4		tileEntity
+			c	tag=inferred
 	m	(III)V	e	removeTileEntity
 		c	tag=official
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	()V	d	load
 		c	tag=official
 	m	()V	e	unload
@@ -11679,11 +15505,25 @@ c	lz	net/minecraft/world/level/chunk/EmptyLevelChunk
 		c	tag=official
 	m	(Lfe;Lfa;Ljava/util/List;)V	a	getEntities
 		c	tag=official
+		p	1		except
+			c	tag=pe
+		p	2		bb
+			c	tag=pe
+		p	3		es
+			c	tag=pe
 	m	(Ljava/lang/Class;Lfa;Ljava/util/List;)V	a	getEntitiesOfClass
 		c	tag=official
+		p	1		except
+			c	tag=inferred
+		p	2		bb
+			c	tag=inferred
+		p	3		list
+			c	tag=inferred
 	m	(Z)Z	a	shouldSave
 		c	tag=official
-	m	([BIIIIIII)I	a	setBlocksAndData
+		p	1		force
+			c	tag=inferred
+	m	([BIIIIIII)I	a	getBlocksAndData
 		c	tag=official
 		p	1		data
 			c	tag=pe
@@ -11767,8 +15607,24 @@ c	mb	net/minecraft/world/item/PaintingItem
 	c	tag=official
 	m	(I)V	<init>	<init>
 		c	tag=official
+		p	1		id
+			c	tag=inferred
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=inferred
+		p	2		player
+			c	tag=inferred
+		p	3		level
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	mc	net/minecraft/world/level/tile/FireTile
 	c	tag=official
 	f	[I	a	flameOdds
@@ -11879,6 +15735,14 @@ c	mc	net/minecraft/world/level/tile/FireTile
 			c	tag=pe
 	m	(Lfv;III)Z	a	mayPlace
 		c	tag=official
+		p	1		level
+			c	tag=pe
+		p	2		x
+			c	tag=pe
+		p	3		y
+			c	tag=pe
+		p	4		z
+			c	tag=pe
 	m	(Lfv;IIII)V	b	neighborChanged
 		c	tag=official
 		p	1		level
@@ -11931,12 +15795,44 @@ c	md	net/minecraft/server/ServerGameMode
 		c	tag=inferred
 	m	(III)Z	b	removeTile
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(III)Z	c	destroyBlock
 		c	tag=inferred
+		p	1		x
+			c	tag=inferred
+		p	2		y
+			c	tag=inferred
+		p	3		z
+			c	tag=inferred
 	m	(Lhl;Lfv;Ljl;)Z	a	useItem
 		c	tag=inferred
+		p	1		player
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		item
+			c	tag=inferred
 	m	(Lhl;Lfv;Ljl;IIII)Z	a	useItemOn
 		c	tag=inferred
+		p	1		player
+			c	tag=inferred
+		p	2		level
+			c	tag=inferred
+		p	3		item
+			c	tag=inferred
+		p	4		x
+			c	tag=inferred
+		p	5		y
+			c	tag=inferred
+		p	6		z
+			c	tag=inferred
+		p	7		face
+			c	tag=inferred
 c	me	net/minecraft/world/level/chunk/LevelChunk
 	c	tag=official
 	f	Z	a	touchedSky
@@ -12049,9 +15945,9 @@ c	me	net/minecraft/world/level/chunk/LevelChunk
 			c	tag=pe
 		p	3		z
 			c	tag=pe
-		p	4		tile_
+		p	4		tile
 			c	tag=pe
-		p	5		data_
+		p	5		data
 			c	tag=pe
 	m	(IIII)Z	a	setTile
 		c	tag=official
@@ -12061,7 +15957,7 @@ c	me	net/minecraft/world/level/chunk/LevelChunk
 			c	tag=pe
 		p	3		z
 			c	tag=pe
-		p	4		tile_
+		p	4		tile
 			c	tag=pe
 	m	(III)I	b	getData
 		c	tag=official
@@ -12173,13 +16069,25 @@ c	me	net/minecraft/world/level/chunk/LevelChunk
 		c	tag=official
 	m	(Lfe;Lfa;Ljava/util/List;)V	a	getEntities
 		c	tag=official
+		p	1		except
+			c	tag=pe
+		p	2		bb
+			c	tag=pe
+		p	3		es
+			c	tag=pe
 	m	(Ljava/lang/Class;Lfa;Ljava/util/List;)V	a	getEntitiesOfClass
 		c	tag=official
+		p	1		except
+			c	tag=inferred
+		p	2		bb
+			c	tag=pe
+		p	3		list
+			c	tag=pe
 	m	(Z)Z	a	shouldSave
 		c	tag=official
 		p	1		force
 			c	tag=pe
-	m	([BIIIIIII)I	a	setBlocksAndData
+	m	([BIIIIIII)I	a	getBlocksAndData
 		c	tag=official
 		p	1		data
 			c	tag=pe
@@ -12211,12 +16119,20 @@ c	mf	net/minecraft/network/packet/DisconnectPacket
 		c	tag=official
 	m	(Ljava/lang/String;)V	<init>	<init>
 		c	tag=official
+		p	1		reason
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	mg	net/minecraft/world/level/tile/StoneSlabTile
@@ -12239,6 +16155,14 @@ c	mg	net/minecraft/world/level/tile/StoneSlabTile
 		c	tag=official
 	m	(Lfv;III)V	e	onPlace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
 	m	(ILjava/util/Random;)I	a	getResource
 		c	tag=official
 		p	1		data
@@ -12585,6 +16509,8 @@ c	mk	net/minecraft/server/MemoryUseComponent$1
 		c	tag=official
 	m	(Ljava/awt/event/ActionEvent;)V	actionPerformed	actionPerformed
 		c	tag=official
+		p	1		actionEvent
+			c	tag=inferred
 c	ml	net/minecraft/world/item/TilePlanterItem
 	c	tag=official
 	f	I	a	tileId
@@ -12597,6 +16523,20 @@ c	ml	net/minecraft/world/item/TilePlanterItem
 			c	tag=pe
 	m	(Ljl;Lhl;Lfv;IIII)Z	a	useOn
 		c	tag=official
+		p	1		instance
+			c	tag=pe
+		p	2		player
+			c	tag=pe
+		p	3		level
+			c	tag=pe
+		p	4		x
+			c	tag=pe
+		p	5		y
+			c	tag=pe
+		p	6		z
+			c	tag=pe
+		p	7		face
+			c	tag=pe
 c	mm	net/minecraft/world/level/material/GasMaterial
 	c	tag=official
 	m	()V	<init>	<init>
@@ -12659,6 +16599,8 @@ c	mp	net/minecraft/world/inventory/ResultSlot
 		c	tag=official
 	m	(Ljl;)Z	a	mayPlace
 		c	tag=official
+		p	1		item
+			c	tag=inferred
 	m	()V	b	onTake
 		c	tag=official
 c	mq	net/minecraft/world/entity/projectile/FishingHook
@@ -12699,18 +16641,38 @@ c	mq	net/minecraft/world/entity/projectile/FishingHook
 		c	tag=official
 	m	(Lfv;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
 	m	()V	a	defineSynchedData
 		c	tag=official
 	m	(Lfv;Lhl;)V	<init>	<init>
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		owner
+			c	tag=inferred
 	m	(DDDFF)V	a	shoot
 		c	tag=official
+		p	1		xd
+			c	tag=inferred
+		p	3		yd
+			c	tag=inferred
+		p	5		zd
+			c	tag=inferred
+		p	7		pow
+			c	tag=inferred
+		p	8		uncertainty
+			c	tag=inferred
 	m	()V	b_	tick
 		c	tag=official
 	m	(Lah;)V	a	addAdditonalSaveData
 		c	tag=official
+		p	1		entityTag
+			c	tag=inferred
 	m	(Lah;)V	b	readAdditionalSaveData
 		c	tag=official
+		p	1		tag
+			c	tag=inferred
 	m	()I	d	retrieve
 		c	tag=official
 c	mr	net/minecraft/world/level/ChunkPos
@@ -12721,14 +16683,16 @@ c	mr	net/minecraft/world/level/ChunkPos
 		c	tag=official
 	m	(II)V	<init>	<init>
 		c	tag=official
-		p	1		x_
+		p	1		x
 			c	tag=pe
-		p	2		z_
+		p	2		z
 			c	tag=pe
 	m	()I	hashCode	hashCode
 		c	tag=official
 	m	(Ljava/lang/Object;)Z	equals	equals
 		c	tag=official
+		p	1		that
+			c	tag=inferred
 	m	(Lfe;)D	a	distanceToSqr
 		c	tag=official
 		p	1		e
@@ -12755,10 +16719,16 @@ c	mt	net/minecraft/network/packet/KeepAlivePacket
 		c	tag=official
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	n	net/minecraft/server/PlayerNameList
@@ -12769,6 +16739,8 @@ c	n	net/minecraft/server/PlayerNameList
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;)V	<init>	<init>
 		c	tag=official
+		p	1		server
+			c	tag=inferred
 	m	()V	a	tick
 		c	tag=inferred
 c	net/minecraft/server/MinecraftServer	net/minecraft/server/MinecraftServer
@@ -12815,6 +16787,10 @@ c	net/minecraft/server/MinecraftServer	net/minecraft/server/MinecraftServer
 		c	tag=inferred
 	m	(Ljava/lang/String;I)V	a	setProgress
 		c	tag=inferred
+		p	1		progressText
+			c	tag=inferred
+		p	2		progress
+			c	tag=inferred
 	m	()V	e	clearProgress
 		c	tag=inferred
 	m	()V	f	saveLevels
@@ -12829,6 +16805,10 @@ c	net/minecraft/server/MinecraftServer	net/minecraft/server/MinecraftServer
 		c	tag=inferred
 	m	(Ljava/lang/String;Lgd;)V	a	queueCommand
 		c	tag=inferred
+		p	1		command
+			c	tag=inferred
+		p	2		commandIssuer
+			c	tag=inferred
 	m	()V	b	runCommands
 		c	tag=inferred
 	m	(Ljava/lang/String;Ljava/lang/String;)V	a	logCommand
@@ -12837,12 +16817,20 @@ c	net/minecraft/server/MinecraftServer	net/minecraft/server/MinecraftServer
 		c	tag=inferred
 	m	(Lfs;)V	a	addTickListener
 		c	tag=inferred
+		p	1		tickListener
+			c	tag=inferred
 	m	([Ljava/lang/String;)V	main	main
 		c	tag=official
+		p	0		args
+			c	tag=inferred
 	m	(Ljava/lang/String;)Ljava/io/File;	a	getFile
 		c	tag=inferred
+		p	1		name
+			c	tag=inferred
 	m	(Ljava/lang/String;)V	b	sendMessage
 		c	tag=inferred
+		p	1		message
+			c	tag=inferred
 	m	()Ljava/lang/String;	c	getName
 		c	tag=inferred
 	m	(Lnet/minecraft/server/MinecraftServer;)Z	a	access$000
@@ -12885,10 +16873,16 @@ c	p	net/minecraft/network/packet/ContainerSetDataPacket
 			c	tag=pe
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	q	net/minecraft/world/level/tile/MetalTile
@@ -12933,10 +16927,16 @@ c	r	net/minecraft/network/packet/AddItemEntityPacket
 			c	tag=pe
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	s	net/minecraft/world/level/tile/GravelTile
@@ -12969,10 +16969,16 @@ c	u	com/mojang/nbt/FloatTag
 		c	tag=official
 	m	(F)V	<init>	<init>
 		c	tag=official
+		p	1		data
+			c	tag=inferred
 	m	(Ljava/io/DataOutput;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=pe
 	m	(Ljava/io/DataInput;)V	a	load
 		c	tag=official
+		p	1		dis
+			c	tag=pe
 	m	()B	a	getId
 		c	tag=official
 	m	()Ljava/lang/String;	toString	toString
@@ -12991,12 +16997,24 @@ c	v	net/minecraft/network/packet/SetEquippedItemPacket
 		c	tag=official
 	m	(IILjl;)V	<init>	<init>
 		c	tag=official
+		p	1		entity
+			c	tag=inferred
+		p	2		slot
+			c	tag=inferred
+		p	3		item
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official
 c	w	net/minecraft/world/level/tile/CropTile
@@ -13065,6 +17083,16 @@ c	x	net/minecraft/world/level/tile/IceTile
 			c	tag=pe
 	m	(Lla;IIII)Z	a	shouldRenderFace
 		c	tag=official
+		p	1		level
+			c	tag=inferred
+		p	2		x
+			c	tag=inferred
+		p	3		y
+			c	tag=inferred
+		p	4		z
+			c	tag=inferred
+		p	5		face
+			c	tag=inferred
 	m	(Lfv;III)V	b	onRemove
 		c	tag=official
 	m	(Ljava/util/Random;)I	a	getResourceCount
@@ -13097,11 +17125,21 @@ c	z	net/minecraft/network/packet/AnimatePacket
 		c	tag=official
 	m	(Lfe;I)V	<init>	<init>
 		c	tag=official
+		p	1		e
+			c	tag=inferred
+		p	2		action
+			c	tag=inferred
 	m	(Ljava/io/DataInputStream;)V	a	read
 		c	tag=official
+		p	1		dis
+			c	tag=inferred
 	m	(Ljava/io/DataOutputStream;)V	a	write
 		c	tag=official
+		p	1		dos
+			c	tag=inferred
 	m	(Lgi;)V	a	handle
 		c	tag=official
+		p	1		listener
+			c	tag=inferred
 	m	()I	a	getEstimatedSize
 		c	tag=official

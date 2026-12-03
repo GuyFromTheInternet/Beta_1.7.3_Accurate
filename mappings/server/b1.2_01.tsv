@@ -1197,7 +1197,7 @@ FIELD	ew	a	Lbf;	trap	official	dev	dev:dev|f|net/minecraft/world/inventory/TrapMe
 METHOD	ew	<init>	(Lmn;Lbf;)V	<init>	official	kept	dev:dev|m|net/minecraft/world/inventory/TrapMenu.<init>(Lnet/minecraft/world/Container;Lnet/minecraft/world/level/tile/entity/DispenserTileEntity;)V
 METHOD	ew	b	(Lhl;)Z	stillValid	official	dev	dev:dev|m|net/minecraft/world/inventory/TrapMenu.stillValid(Lnet/minecraft/world/entity/player/Player;)Z
 CLASS	ex			net/minecraft/server/PendingConnection$1	inferred	anonymous inner class (javac numbering)	server:b1.2_01|c|ex
-FIELD	ex	a	Lan;	val$oginPacket	inferred	javac captured variable (name guessed from type)	server:b1.2_01|f|ex.a:Lan;
+FIELD	ex	a	Lan;	val$loginPacket	inferred	javac captured variable (name guessed from type)	server:b1.2_01|f|ex.a:Lan;
 FIELD	ex	b	Lhc;	this$0	inferred	javac outer instance	server:b1.2_01|f|ex.b:Lhc;
 METHOD	ex	<init>	(Lhc;Lan;)V	<init>	official	kept	server:b1.2_01|m|ex.<init>(Lhc;Lan;)V
 METHOD	ex	run	()V	run	official	kept	server:b1.2_01|m|ex.run()V
@@ -1667,7 +1667,7 @@ METHOD	fv	a	(Lfe;)Z	addEntity	official	dev	dev:dev|m|net/minecraft/world/level/L
 METHOD	fv	b	(Lfe;)V	entityAdded	official	dev	dev:dev|m|net/minecraft/world/level/Level.entityAdded(Lnet/minecraft/world/entity/Entity;)V
 METHOD	fv	c	(Lfe;)V	entityRemoved	official	dev	dev:dev|m|net/minecraft/world/level/Level.entityRemoved(Lnet/minecraft/world/entity/Entity;)V
 METHOD	fv	d	(Lfe;)V	removeEntity	official	dev	dev:dev|m|net/minecraft/world/level/Level.removeEntity(Lnet/minecraft/world/entity/Entity;)V
-METHOD	fv	e	(Lfe;)V	ensureAdded	official	dev	dev:dev|m|net/minecraft/world/level/Level.ensureAdded(Lnet/minecraft/world/entity/Entity;)V
+METHOD	fv	e	(Lfe;)V	removeEntityImmediately	official	dev	dev:dev|m|net/minecraft/world/level/Level.removeEntityImmediately(Lnet/minecraft/world/entity/Entity;)V
 METHOD	fv	a	(Lce;)V	addListener	official	dev	dev:dev|m|net/minecraft/world/level/Level.addListener(Lnet/minecraft/world/level/LevelListener;)V
 METHOD	fv	a	(Lfe;Lfa;)Ljava/util/List;	getCubes	official	dev	dev:dev|m|net/minecraft/world/level/Level.getCubes(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;
 METHOD	fv	a	(F)I	getSkyDarken	official	dev	dev:dev|m|net/minecraft/world/level/Level.getSkyDarken(F)I
@@ -1713,7 +1713,7 @@ METHOD	fv	k	(IIII)Z	getSignal	official	dev	dev:dev|m|net/minecraft/world/level/L
 METHOD	fv	p	(III)Z	hasNeighborSignal	official	dev	dev:dev|m|net/minecraft/world/level/Level.hasNeighborSignal(III)Z
 METHOD	fv	a	(Lfe;D)Lhl;	getNearestPlayer	official	dev	dev:dev|m|net/minecraft/world/level/Level.getNearestPlayer(Lnet/minecraft/world/entity/Entity;D)Lnet/minecraft/world/entity/player/Player;
 METHOD	fv	a	(DDDD)Lhl;	getNearestPlayer	official	dev	dev:dev|m|net/minecraft/world/level/Level.getNearestPlayer(DDDD)Lnet/minecraft/world/entity/player/Player;
-METHOD	fv	c	(IIIIII)[B	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/Level.setBlocksAndData(IIIIII[B)V
+METHOD	fv	c	(IIIIII)[B	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/Level.getBlocksAndData(IIIIII)[B
 METHOD	fv	h	()V	checkSession	official	dev	dev:dev|m|net/minecraft/world/level/Level.checkSession()V
 METHOD	fv	a	(Lhl;III)Z	mayInteract	official	dev	dev:dev|m|net/minecraft/world/level/Level.mayInteract(Lnet/minecraft/world/entity/player/Player;III)Z
 METHOD	fv	a	(Lfe;B)V	broadcastEntityEvent	official	dev	dev:dev|m|net/minecraft/world/level/Level.broadcastEntityEvent(Lnet/minecraft/world/entity/Entity;B)V
@@ -3934,7 +3934,7 @@ METHOD	lz	f	()V	markUnsaved	official	dev	dev:dev|m|net/minecraft/world/level/chu
 METHOD	lz	a	(Lfe;Lfa;Ljava/util/List;)V	getEntities	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	lz	a	(Ljava/lang/Class;Lfa;Ljava/util/List;)V	getEntitiesOfClass	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	lz	a	(Z)Z	shouldSave	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.shouldSave(Z)Z
-METHOD	lz	a	([BIIIIIII)I	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.setBlocksAndData([BIIIIIII)I
+METHOD	lz	a	([BIIIIIII)I	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getBlocksAndData([BIIIIIII)I
 METHOD	lz	a	(J)Ljava/util/Random;	getRandom	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getRandom(J)Ljava/util/Random;
 METHOD	lz	g	()Z	isEmpty	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.isEmpty()Z
 CLASS	m			net/minecraft/world/level/tile/OreTile	official	dev	dev:dev|c|net/minecraft/world/level/tile/OreTile
@@ -4050,7 +4050,7 @@ METHOD	me	f	()V	markUnsaved	official	dev	dev:dev|m|net/minecraft/world/level/chu
 METHOD	me	a	(Lfe;Lfa;Ljava/util/List;)V	getEntities	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	me	a	(Ljava/lang/Class;Lfa;Ljava/util/List;)V	getEntitiesOfClass	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	me	a	(Z)Z	shouldSave	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.shouldSave(Z)Z
-METHOD	me	a	([BIIIIIII)I	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.setBlocksAndData([BIIIIIII)I
+METHOD	me	a	([BIIIIIII)I	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getBlocksAndData([BIIIIIII)I
 METHOD	me	a	(J)Ljava/util/Random;	getRandom	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getRandom(J)Ljava/util/Random;
 METHOD	me	g	()Z	isEmpty	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.isEmpty()Z
 CLASS	mf			net/minecraft/network/packet/DisconnectPacket	official	dev	dev:dev|c|net/minecraft/network/packet/DisconnectPacket

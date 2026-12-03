@@ -11,6 +11,7 @@ import net.minecraft.client.CrashReport;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.User;
 import net.minecraft.client.gamemode.SurvivalMode;
+import net.minecraft.client.gui.PauseScreen;
 import net.minecraft.client.title.TitleScreen;
 import org.lwjgl.BufferUtils;
 import org.lwjgl.opengl.GL11;
@@ -62,6 +63,7 @@ public class RunToWorld {
                         Runtime.getRuntime().halt(4);
                     }
                 }
+                if (screen instanceof PauseScreen) setScreen(null);      // the window lost the focus
                 if (level != null && player != null && screen == null) {
                     inWorld++;
                     if (inWorld == 200) {

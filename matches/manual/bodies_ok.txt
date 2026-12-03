@@ -1,0 +1,11 @@
+# Methods that scripts/check_bodies.py reports although the name is right. class.method  # reason
+ClientConnection.handleSetSpawn   # the packet calls it: SetSpawnPositionPacket.handle; short bodies look alike
+ClientConnection.handleRespawn    # the packet calls it: RespawnPacket.handle; the packet now has a dimension, so the code looks like handleLogin
+Squid.isWasInWater                # decided: the b1.5 getter is new and Squid's override moved to it (HANDOFF.md, matching decisions)
+Minecart.hurt                     # overrides Entity.hurt; now has a copy of the container loop that remove has
+ButtonTile.mayPlace               # overload with a face; its four face tests look like those in dev setPlacedOnFace
+Tile.mayPlace                     # overload with a face that only calls mayPlace(level, x, y, z)
+CropTile.spawnResources           # overrides Tile.spawnResources (signature with odds); the seed drops moved here from dev destroy
+FenceTile.getAABB                 # overrides Tile.getAABB; replaced dev addAABBs
+IceTile.playerDestroy             # overrides Tile.playerDestroy; replaced dev onRemove
+LiquidTile.hasSolidSide           # overrides Tile.hasSolidSide, a copy of dev shouldRenderFace (the client has both)

@@ -1695,13 +1695,13 @@ FIELD	dd	a	J	seed	pe	PE LevelData.h	client:b1.3-1713|f|dc.a:J
 FIELD	dd	b	I	xSpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.b:I
 FIELD	dd	c	I	ySpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.c:I
 FIELD	dd	d	I	zSpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.d:I
-FIELD	dd	e	J	time	inferred	auto: NBT key	client:b1.3-1713|f|dc.e:J
-FIELD	dd	f	J	lastPlayed	inferred	auto: NBT key	client:b1.3-1713|f|dc.f:J
-FIELD	dd	g	J	sizeOnDisk	inferred	auto: NBT key	client:b1.3-1713|f|dc.g:J
+FIELD	dd	e	J	time	pe	PE LevelData::time	client:b1.3-1713|f|dc.e:J
+FIELD	dd	f	J	lastPlayed	pe	PE LevelData::lastPlayed	client:b1.3-1713|f|dc.f:J
+FIELD	dd	g	J	sizeOnDisk	pe	PE LevelData::sizeOnDisk	client:b1.3-1713|f|dc.g:J
 FIELD	dd	h	Lkt;	loadedPlayerTag	pe	PE LevelData.h	client:b1.3-1713|f|dc.h:Lks;
-FIELD	dd	i	I	dimension	inferred	auto: NBT key	client:b1.3-1713|f|dc.i:I
-FIELD	dd	j	Ljava/lang/String;	levelName	inferred	auto: NBT key	client:b1.3-1713|f|dc.j:Ljava/lang/String;
-FIELD	dd	k	I	version	inferred	auto: NBT key	client:b1.3-1713|f|dc.k:I
+FIELD	dd	i	I	dimension	pe	PE LevelData::dimension	client:b1.3-1713|f|dc.i:I
+FIELD	dd	j	Ljava/lang/String;	levelName	pe	PE LevelData::levelName	client:b1.3-1713|f|dc.j:Ljava/lang/String;
+FIELD	dd	k	I	storageVersion	pe	PE LevelData::storageVersion, returned by getStorageVersion	client:b1.3-1713|f|dc.k:I
 METHOD	dd	<init>	(Lkt;)V	<init>	official	kept	client:b1.3-1713|m|dc.<init>(Lks;)V
 METHOD	dd	<init>	(JLjava/lang/String;)V	<init>	official	kept	client:b1.3-1713|m|dc.<init>(JLjava/lang/String;)V
 METHOD	dd	<init>	(Ldd;)V	<init>	official	kept	client:b1.3-1713|m|dc.<init>(Ldc;)V
@@ -1712,22 +1712,22 @@ METHOD	dd	b	()J	getSeed	pe	PE LevelData::getSeed	client:b1.3-1713|m|dc.b()J
 METHOD	dd	c	()I	getXSpawn	pe	PE LevelData::getXSpawn	client:b1.3-1713|m|dc.c()I
 METHOD	dd	d	()I	getYSpawn	pe	PE LevelData::getYSpawn	client:b1.3-1713|m|dc.d()I
 METHOD	dd	e	()I	getZSpawn	pe	PE LevelData::getZSpawn	client:b1.3-1713|m|dc.e()I
-METHOD	dd	f	()J	getTime	inferred	auto: accessor	client:b1.3-1713|m|dc.f()J
-METHOD	dd	g	()J	getSizeOnDisk	inferred	auto: accessor	client:b1.3-1713|m|dc.g()J
+METHOD	dd	f	()J	getTime	pe	PE LevelData::getTime	client:b1.3-1713|m|dc.f()J
+METHOD	dd	g	()J	getSizeOnDisk	pe	PE LevelData::getSizeOnDisk	client:b1.3-1713|m|dc.g()J
 METHOD	dd	h	()Lkt;	getLoadedPlayerTag	pe	PE LevelData::getLoadedPlayerTag	client:b1.3-1713|m|dc.h()Lks;
-METHOD	dd	i	()I	getDimension	inferred	auto: accessor	client:b1.3-1713|m|dc.i()I
+METHOD	dd	i	()I	getDimension	pe	PE LevelData::getDimension	client:b1.3-1713|m|dc.i()I
 METHOD	dd	a	(I)V	setXSpawn	pe	PE LevelData::setXSpawn	client:b1.3-1713|m|dc.a(I)V
 METHOD	dd	b	(I)V	setYSpawn	pe	PE LevelData::setYSpawn	client:b1.3-1713|m|dc.b(I)V
 METHOD	dd	c	(I)V	setZSpawn	pe	PE LevelData::setZSpawn	client:b1.3-1713|m|dc.c(I)V
-METHOD	dd	a	(J)V	setTime	inferred	auto: accessor	client:b1.3-1713|m|dc.a(J)V
-METHOD	dd	b	(J)V	setSizeOnDisk	inferred	auto: accessor	client:b1.3-1713|m|dc.b(J)V
+METHOD	dd	a	(J)V	setTime	pe	PE LevelData::setTime	client:b1.3-1713|m|dc.a(J)V
+METHOD	dd	b	(J)V	setSizeOnDisk	pe	PE LevelData::setSizeOnDisk	client:b1.3-1713|m|dc.b(J)V
 METHOD	dd	a	(Lkt;)V	setLoadedPlayerTag	pe	PE LevelData::setLoadedPlayerTag	client:b1.3-1713|m|dc.a(Lks;)V
 METHOD	dd	a	(III)V	setSpawn	pe	PE LevelData::setSpawn(x, y, z)	client:b1.3-1713|m|dc.a(III)V
-METHOD	dd	j	()Ljava/lang/String;	getLevelName	inferred	auto: accessor	client:b1.3-1713|m|dc.j()Ljava/lang/String;
-METHOD	dd	a	(Ljava/lang/String;)V	setLevelName	inferred	auto: accessor	client:b1.3-1713|m|dc.a(Ljava/lang/String;)V
+METHOD	dd	j	()Ljava/lang/String;	getLevelName	pe	PE LevelData::getLevelName	client:b1.3-1713|m|dc.j()Ljava/lang/String;
+METHOD	dd	a	(Ljava/lang/String;)V	setLevelName	pe	PE LevelData::setLevelName	client:b1.3-1713|m|dc.a(Ljava/lang/String;)V
 METHOD	dd	k	()I	getStorageVersion	pe	PE LevelData::getStorageVersion	client:b1.3-1713|m|dc.k()I
 METHOD	dd	d	(I)V	setStorageVersion	pe	PE LevelData::setStorageVersion	client:b1.3-1713|m|dc.d(I)V
-METHOD	dd	l	()J	getLastPlayed	inferred	auto: accessor	client:b1.3-1713|m|dc.l()J
+METHOD	dd	l	()J	getLastPlayed	pe	PE LevelData::getLastPlayed	client:b1.3-1713|m|dc.l()J
 CLASS	de			net/minecraft/client/model/ZombieModel	official	dev	dev:dev|c|net/minecraft/client/model/ZombieModel
 METHOD	de	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/client/model/ZombieModel.<init>()V
 METHOD	de	a	(FFFFFF)V	setupAnim	official	dev	dev:dev|m|net/minecraft/client/model/ZombieModel.setupAnim(FFFFFF)V
@@ -2029,7 +2029,7 @@ METHOD	du	d	(IIIII)V	tileEvent	official	dev	dev:dev|m|net/minecraft/world/level/
 METHOD	du	w	()Ldd;	getLevelData	pe	PE getLevelData	client:b1.3-1713|m|dt.v()Ldc;
 METHOD	du	x	()V	updateSleepingPlayerList	pe	PE updateSleepingPlayerList	client:b1.3-1713|m|dt.w()V
 METHOD	du	y	()V	awakenAllPlayers	pe	PE awakenAllPlayers	client:b1.3-1713|m|dt.x()V
-METHOD	du	z	()Z	allPlayersAsleep	inferred	every player has slept long enough	client:b1.3-1713|m|dt.y()Z
+METHOD	du	z	()Z	allPlayersSleeping	pe	PE ServerLevel::allPlayersSleeping, same body	client:b1.3-1713|m|dt.y()Z
 METHOD	du	<clinit>	()V	<clinit>	official	kept	dev:dev|m|net/minecraft/world/level/Level.<clinit>()V
 CLASS	dv			net/minecraft/world/entity/monster/Enemy	official	dev	dev:dev|c|net/minecraft/world/entity/monster/Enemy
 CLASS	dw			net/minecraft/client/renderer/entity/BoatRenderer	official	dev	dev:dev|c|net/minecraft/client/renderer/entity/BoatRenderer
@@ -2541,9 +2541,9 @@ FIELD	ff	t	D	zCloakO	official	dev	dev:dev|f|net/minecraft/world/entity/player/Pl
 FIELD	ff	u	D	xCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.xCloak:D
 FIELD	ff	v	D	yCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.yCloak:D
 FIELD	ff	w	D	zCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.zCloak:D
-FIELD	ff	a	Z	sleeping	inferred	auto: NBT key	client:b1.3-1713|f|fd.a:Z
+FIELD	ff	a	Z	playerIsSleeping	pe	PE Player::playerIsSleeping, also saved as "Sleeping"	client:b1.3-1713|f|fd.a:Z
 FIELD	ff	b	Lav;	bedPosition	pe	Pos set when sleeping	client:b1.3-1713|f|fd.b:Lav;
-FIELD	ff	c	I	sleepTimer	inferred	auto: NBT key	client:b1.3-1713|f|fd.c:I
+FIELD	ff	c	I	sleepCounter	pe	PE Player::sleepCounter, also saved as "SleepTimer"	client:b1.3-1713|f|fd.c:I
 FIELD	ff	x	F	bedOffsetX	pe	set by setBedOffset	client:b1.3-1713|f|fd.x:F
 FIELD	ff	y	F	bedOffsetY	pe		client:b1.3-1713|f|fd.y:F
 FIELD	ff	z	F	bedOffsetZ	pe		client:b1.3-1713|f|fd.z:F
@@ -2596,9 +2596,9 @@ METHOD	ff	e	(I)V	setBedOffset	pe	by bed direction	client:b1.3-1713|m|fd.e(I)V
 METHOD	ff	a	(ZZ)V	stopSleepInBed	pe	(forcefulWakeUp, updateLevelList, saveRespawnPoint)	client:b1.3-1713|m|fd.a(ZZ)V
 METHOD	ff	q	()Z	checkBed	pe	bed tile still at bedPosition	client:b1.3-1713|m|fd.q()Z
 METHOD	ff	I	()F	getSleepRotation	pe		client:b1.3-1713|m|fd.J()F
-METHOD	ff	J	()Z	isSleeping	inferred	auto: accessor	client:b1.3-1713|m|fd.K()Z
+METHOD	ff	J	()Z	isSleeping	pe	PE Mob::isSleeping	client:b1.3-1713|m|fd.K()Z
 METHOD	ff	K	()Z	isSleepingLongEnough	pe	sleeping && sleepTimer >= 100	client:b1.3-1713|m|fd.L()Z
-METHOD	ff	L	()I	getSleepTimer	inferred	auto: accessor	client:b1.3-1713|m|fd.M()I
+METHOD	ff	L	()I	getSleepTimer	pe	PE Player::getSleepTimer	client:b1.3-1713|m|fd.M()I
 METHOD	ff	b	(Ljava/lang/String;)V	displayClientMessage	pe		client:b1.3-1713|m|fd.b(Ljava/lang/String;)V
 CLASS	fg			net/minecraft/client/renderer/entity/MobRenderer	official	dev	dev:dev|c|net/minecraft/client/renderer/entity/MobRenderer
 FIELD	fg	e	Lid;	model	official	dev	dev:dev|f|net/minecraft/client/renderer/entity/MobRenderer.model:Lnet/minecraft/client/model/Model;
@@ -3534,7 +3534,7 @@ FIELD	ih	f	Z	bobView	official	dev	dev:dev|f|net/minecraft/client/Options.bobView
 FIELD	ih	g	Z	anaglyph3d	official	dev	dev:dev|f|net/minecraft/client/Options.anaglyph3d:Z
 FIELD	ih	h	Z	limitFramerate	official	dev	dev:dev|f|net/minecraft/client/Options.limitFramerate:Z
 FIELD	ih	i	Z	fancyGraphics	official	dev	dev:dev|f|net/minecraft/client/Options.fancyGraphics:Z
-FIELD	ih	j	Z	ao	inferred	saved as "ao"	client:b1.3-1713|f|ig.j:Z
+FIELD	ih	j	Z	ambientOcclusion	pe	PE Options::ambientOcclusion, also saved as "ao" (Options.cpp:276)	client:b1.3-1713|f|ig.j:Z
 FIELD	ih	k	Ljava/lang/String;	skin	official	dev	dev:dev|f|net/minecraft/client/Options.skin:Ljava/lang/String;
 FIELD	ih	l	Lmk;	keyUp	official	dev	dev:dev|f|net/minecraft/client/Options.keyUp:Lnet/minecraft/client/KeyMapping;
 FIELD	ih	m	Lmk;	keyLeft	official	dev	dev:dev|f|net/minecraft/client/Options.keyLeft:Lnet/minecraft/client/KeyMapping;
@@ -3554,11 +3554,11 @@ FIELD	ih	y	Z	hideGui	pe	PE Options.h hideGui; F1	client:b1.3-1713|f|ig.y:Z
 FIELD	ih	z	Z	thirdPersonView	official	dev	dev:dev|f|net/minecraft/client/Options.thirdPersonView:Z
 FIELD	ih	A	Z	renderDebug	pe	PE Options renderDebug; F3	client:b1.3-1713|f|ig.A:Z
 FIELD	ih	B	Ljava/lang/String;	lastMpIp	official	dev	dev:dev|f|net/minecraft/client/Options.lastMpIp:Ljava/lang/String;
-FIELD	ih	C	Z	wheelZoom	inferred	mouse wheel changes cameraZoom when set (never set in b1.7.3)	client:b1.3-1713|f|ig.C:Z
+FIELD	ih	C	Z	isFlying	pe	PE Options: isFlying, smoothCamera, fixedCamera, flySpeed, cameraSpeed, guiScale: same order and defaults	client:b1.3-1713|f|ig.C:Z
 FIELD	ih	D	Z	smoothCamera	pe	PE Options.h smoothCamera; F8, SmoothFloat mouse input	client:b1.3-1713|f|ig.D:Z
-FIELD	ih	E	Z	freeCamera	inferred	third-person camera uses its own yaw/pitch (never set in b1.7.3)	client:b1.3-1713|f|ig.E:Z
-FIELD	ih	F	F	cameraZoom	inferred	changed by the wheel when wheelZoom is set	client:b1.3-1713|f|ig.F:F
-FIELD	ih	G	F	cameraZoomO	inferred	unused companion of cameraZoom	client:b1.3-1713|f|ig.G:F
+FIELD	ih	E	Z	fixedCamera	pe	PE Options::fixedCamera; same use in GameRenderer (PE GameRenderer.cpp:432)	client:b1.3-1713|f|ig.E:Z
+FIELD	ih	F	F	flySpeed	pe	PE Options::flySpeed (default 1), after fixedCamera; the wheel changes it while isFlying	client:b1.3-1713|f|ig.F:F
+FIELD	ih	G	F	cameraSpeed	pe	PE Options::cameraSpeed (default 1), after flySpeed	client:b1.3-1713|f|ig.G:F
 METHOD	ih	<init>	(Lnet/minecraft/client/Minecraft;Ljava/io/File;)V	<init>	official	kept	dev:dev|m|net/minecraft/client/Options.<init>(Lnet/minecraft/client/Minecraft;Ljava/io/File;)V
 METHOD	ih	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/client/Options.<init>()V
 METHOD	ih	a	(I)Ljava/lang/String;	getKeyDescription	official	dev	dev:dev|m|net/minecraft/client/Options.getKeyDescription(I)Ljava/lang/String;
@@ -3985,7 +3985,7 @@ METHOD	ja	a	(DF)Lqx;	pick	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.
 METHOD	ja	k	()I	getMaxSpawnClusterSize	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.getMaxSpawnClusterSize()I
 METHOD	ja	o_	()Lha;	getCarriedItem	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.getCarriedItem()Lnet/minecraft/world/item/ItemInstance;
 METHOD	ja	a	(B)V	handleEntityEvent	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.handleEntityEvent(B)V
-METHOD	ja	J	()Z	isSleeping	inferred	auto: accessor	client:b1.3-1713|m|iz.K()Z
+METHOD	ja	J	()Z	isSleeping	pe	PE Mob::isSleeping	client:b1.3-1713|m|iz.K()Z
 CLASS	jb			net/minecraft/world/level/material/GasMaterial	official	dev	dev:dev|c|net/minecraft/world/level/material/GasMaterial
 METHOD	jb	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/world/level/material/GasMaterial.<init>()V
 METHOD	jb	a	()Z	isSolid	official	dev	dev:dev|m|net/minecraft/world/level/material/GasMaterial.isSolid()Z
@@ -5013,8 +5013,8 @@ CLASS	mw			net/minecraft/client/gui/ConfirmScreen	official	dev	dev:dev|c|net/min
 FIELD	mw	a	Lcb;	parent	official	dev	dev:dev|f|net/minecraft/client/gui/ConfirmScreen.parent:Lnet/minecraft/client/gui/Screen;
 FIELD	mw	h	Ljava/lang/String;	title1	official	dev	dev:dev|f|net/minecraft/client/gui/ConfirmScreen.title1:Ljava/lang/String;
 FIELD	mw	i	Ljava/lang/String;	title2	official	dev	dev:dev|f|net/minecraft/client/gui/ConfirmScreen.title2:Ljava/lang/String;
-FIELD	mw	k	Ljava/lang/String;	yesText	inferred	first button	client:b1.3-1713|f|mw.k:Ljava/lang/String;
-FIELD	mw	l	Ljava/lang/String;	noText	inferred	second button	client:b1.3-1713|f|mw.l:Ljava/lang/String;
+FIELD	mw	k	Ljava/lang/String;	yesButtonText	pe	PE ConfirmScreen::yesButtonText	client:b1.3-1713|f|mw.k:Ljava/lang/String;
+FIELD	mw	l	Ljava/lang/String;	noButtonText	pe	PE ConfirmScreen::noButtonText	client:b1.3-1713|f|mw.l:Ljava/lang/String;
 FIELD	mw	m	I	id	official	dev	dev:dev|f|net/minecraft/client/gui/ConfirmScreen.id:I
 METHOD	mw	<init>	(Lcb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V	<init>	official	kept	dev:dev|m|net/minecraft/client/gui/ConfirmScreen.<init>(Lnet/minecraft/client/gui/Screen;Ljava/lang/String;Ljava/lang/String;I)V
 METHOD	mw	a	()V	init	official	dev	dev:dev|m|net/minecraft/client/gui/ConfirmScreen.init()V
@@ -5381,9 +5381,9 @@ FIELD	nt	n	Ljo;	worldsList	pe	PE SelectWorldScreen::worldsList	client:b1.3-1713|
 FIELD	nt	o	Ljava/lang/String;	worldText	inferred	lang key selectWorld.world	client:b1.3-1713|f|nr.o:Ljava/lang/String;
 FIELD	nt	p	Ljava/lang/String;	conversionText	inferred	lang key selectWorld.conversion	client:b1.3-1713|f|nr.p:Ljava/lang/String;
 FIELD	nt	q	Z	deleting	inferred	the ConfirmScreen for a deletion is open	client:b1.3-1713|f|nr.q:Z
-FIELD	nt	r	Lhx;	renameButton	inferred	lang key selectWorld.rename	client:b1.3-1713|f|nr.r:Lhw;
-FIELD	nt	s	Lhx;	selectButton	inferred	lang key selectWorld.select	client:b1.3-1713|f|nr.s:Lhw;
-FIELD	nt	t	Lhx;	deleteButton	inferred	lang key selectWorld.delete	client:b1.3-1713|f|nr.t:Lhw;
+FIELD	nt	r	Lhx;	bRename	inferred	lang key selectWorld.rename; named like PE SelectWorldScreen::bDelete	client:b1.3-1713|f|nr.r:Lhw;
+FIELD	nt	s	Lhx;	bSelect	inferred	lang key selectWorld.select; named like PE SelectWorldScreen::bDelete	client:b1.3-1713|f|nr.s:Lhw;
+FIELD	nt	t	Lhx;	bDelete	pe	PE SelectWorldScreen::bDelete, active only while a row is selected	client:b1.3-1713|f|nr.t:Lhw;
 METHOD	nt	<init>	(Lcb;)V	<init>	official	kept	dev:dev|m|net/minecraft/client/gui/SelectWorldScreen.<init>(Lnet/minecraft/client/gui/Screen;)V
 METHOD	nt	a	()V	init	official	dev	dev:dev|m|net/minecraft/client/gui/SelectWorldScreen.init()V
 METHOD	nt	k	()V	loadLevelSource	pe	PE SelectWorldScreen::loadLevelSource	client:b1.3-1713|m|nr.k()V

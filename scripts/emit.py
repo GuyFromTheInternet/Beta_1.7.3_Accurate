@@ -188,7 +188,8 @@ def inner_synthetic_fields(J, cls_map, fld_map):
             if (t0 is not None and f is t0) or (t0 is None and outer_obf and f.desc == f"L{outer_obf};"):
                 e[0], e[1], e[2] = "this$0", "inferred", "javac outer instance"
             else:
-                t = remap_desc(f.desc, cls_map).rstrip(";").split("/")[-1].lstrip("[L")
+                t = remap_desc(f.desc, cls_map).lstrip("[")
+                t = (t[1:-1] if t[0] == "L" else t).split("/")[-1]
                 t = t.split("$")[-1]
                 e[0], e[1], e[2] = "val$" + (t[:1].lower() + t[1:] if t else "value"), "inferred", "javac captured variable (name guessed from type)"
 
@@ -218,22 +219,22 @@ def write(b, J, cls_map, cls_tag, meth_map, fld_map):
             for m in J.classes[c].methods:
                 e = meth_map[(c, m.name, m.desc)]
                 f.write(f"\tm\t{m.desc}\t{m.name}\t{e[0]}\n\t\tc\ttag={e[1]}\n")
-                for n, lv in param_names(c, m, e[0], cls_map):
-                    f.write(f"\t\tp\t{lv}\t\t{n}\n\t\t\tc\ttag=pe\n")
+                for (n, t), lv in param_names(c, m, e[0], cls_map):
+                    f.write(f"\t\tp\t{lv}\t\t{n}\n\t\t\tc\ttag={t}\n")
     with open(os.path.join(d, bid + ".params.tsv"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("# obf owner\tobf name\tobf desc\tparameter names (tag pe, from PE headers)\n")
+        f.write("# obf owner\tobf name\tobf desc\tparameter names\ttags\n")
         for c in sorted(J.classes):
             for m in J.classes[c].methods:
                 ns = param_names(c, m, meth_map[(c, m.name, m.desc)][0], cls_map)
                 if ns:
-                    f.write(f"{c}\t{m.name}\t{m.desc}\t{','.join(n for n, _ in ns)}\n")
+                    f.write(f"{c}\t{m.name}\t{m.desc}\t{','.join(p[0] for p, _ in ns)}\t{','.join(p[1] for p, _ in ns)}\n")
 
 
-PARAMS = params.load()
+PARAMS = params.load_all()
 
 
 def param_names(c, m, name, cls_map):
-    """[(parameter name, local variable number), ...] from names/pe_params.tsv, or []."""
+    """[((parameter name, tag), local variable number), ...] (dev jar, PE headers, names/locals), or []."""
     if m.access & ACC_SYNTHETIC:
         return []
     nd = matcher.DESC_CLS.sub(lambda x: "L" + cls_map.get(x.group(1), x.group(1)) + ";", m.desc)

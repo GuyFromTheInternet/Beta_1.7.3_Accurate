@@ -176,9 +176,6 @@ client:b1.7.3|f|cv.j:I	westRotation	used by renderWest
 client:b1.7.3|f|cv.k:I	downRotation	used by renderFaceDown
 client:b1.7.3|f|cv.l:I	upRotation	used by renderFaceUp
 client:b1.7.3|f|da.h:Ldu;	particles	the ScreenParticleEngine
-client:b1.7.3|f|dc.bN:Lcu;	smoothFloat1	unused SmoothFloat
-client:b1.7.3|f|dc.bO:Lcu;	smoothFloat2	unused SmoothFloat
-client:b1.7.3|f|dc.bP:Lcu;	smoothFloat3	unused SmoothFloat
 client:b1.7.3|f|do.a:Lnh;	language	the Language singleton
 client:b1.7.3|f|du.a:Ljava/util/List;	particles	dev ParticleEngine.particles
 client:b1.7.3|f|du.b:Lnet/minecraft/client/Minecraft;	minecraft	the Minecraft
@@ -280,7 +277,6 @@ client:b1.7.3|f|hw.a:[I	pixels	dev GrassColor.pixels
 client:b1.7.3|f|hy.b:Lcv;	tileRenderer	the TileRenderer
 client:b1.7.3|f|hz.b:I	x	chunk position passed to writeChunk
 client:b1.7.3|f|hz.c:I	z	chunk position passed to writeChunk
-client:b1.7.3|f|iq.z:I	LONGEST_NAME	length of the longest motive name
 client:b1.7.3|f|iu.g:I	tickCount	dev vocabulary
 client:b1.7.3|f|iu.h:Ljava/util/List;	viewers	every MapViewer
 client:b1.7.3|f|iu.i:Ljava/util/List;	markers	every MapMarker
@@ -372,16 +368,10 @@ client:b1.7.3|f|ki.d:Ljava/util/Set;	receivedByServer	packet ids a server may re
 client:b1.7.3|f|ki.e:Ljava/util/HashMap;	counters	id -> Counter
 client:b1.7.3|f|ki.f:I	packetCount	counts received packets
 client:b1.7.3|f|kt.a:I	tile	tile id, like PE TallgrassFeature
-client:b1.7.3|f|kv.D:Z	wheelZoom	mouse wheel changes cameraZoom when set (never set in b1.7.3)
-client:b1.7.3|f|kv.F:Z	freeCamera	third-person camera uses its own yaw/pitch (never set in b1.7.3)
-client:b1.7.3|f|kv.G:F	cameraZoom	changed by the wheel when wheelZoom is set
-client:b1.7.3|f|kv.H:F	cameraZoomO	unused companion of cameraZoom
-client:b1.7.3|f|kv.I:I	guiScale	saved as "guiScale"
 client:b1.7.3|f|kv.L:[Ljava/lang/String;	GUI_SCALE_NAMES	like RENDER_DISTANCE_NAMES / DIFFICULTY_NAMES
 client:b1.7.3|f|kv.M:[Ljava/lang/String;	FRAMERATE_LIMIT_NAMES	performance.max/balanced/powersaver
 client:b1.7.3|f|kv.h:Z	advancedOpengl	saved as "advancedOpengl"
 client:b1.7.3|f|kv.i:I	fpsLimit	saved as "fpsLimit" (int replaced the dev boolean limitFramerate)
-client:b1.7.3|f|kv.k:Z	ao	saved as "ao"
 client:b1.7.3|f|kv.r:Lqb;	keyInventory	key.inventory (named like keyUp, keyJump, ...)
 client:b1.7.3|f|kw.a:D	x	screen position
 client:b1.7.3|f|kw.b:D	y	screen position
@@ -478,8 +468,6 @@ client:b1.7.3|f|qm.o:I	face	unused value from the constructor
 client:b1.7.3|f|qq.a:D	exactWidth	before rounding up
 client:b1.7.3|f|qq.b:D	exactHeight	before rounding up
 client:b1.7.3|f|qs.f:Z	shiftDown	shift was held
-client:b1.7.3|f|qt.l:Ljava/lang/String;	yesText	first button
-client:b1.7.3|f|qt.m:Ljava/lang/String;	noText	second button
 client:b1.7.3|f|ra.f:Liy;	mapDrawer	the MapDrawer
 client:b1.7.3|f|rj.a:Ljava/util/Map;	files	File -> RegionFile, softly referenced
 client:b1.7.3|f|ro.b:Z	active	dev Button.active
@@ -492,9 +480,8 @@ client:b1.7.3|f|rq.m:I	selectedWorld	row, -1 = none
 client:b1.7.3|f|rq.p:Ljava/lang/String;	worldText	lang key selectWorld.world
 client:b1.7.3|f|rq.q:Ljava/lang/String;	conversionText	lang key selectWorld.conversion
 client:b1.7.3|f|rq.r:Z	deleting	the ConfirmScreen for a deletion is open
-client:b1.7.3|f|rq.s:Lke;	renameButton	lang key selectWorld.rename
-client:b1.7.3|f|rq.t:Lke;	selectButton	lang key selectWorld.select
-client:b1.7.3|f|rq.u:Lke;	deleteButton	lang key selectWorld.delete
+client:b1.7.3|f|rq.s:Lke;	bRename	lang key selectWorld.rename; named like PE SelectWorldScreen::bDelete
+client:b1.7.3|f|rq.t:Lke;	bSelect	lang key selectWorld.select; named like PE SelectWorldScreen::bDelete
 client:b1.7.3|f|rs.a:Ljava/util/regex/Pattern;	PATTERN	c.x.z.dat
 client:b1.7.3|f|si.a:Lgs;	player	the Player
 client:b1.7.3|f|si.b:[I	yMin	first changed pixel of each column, -1 = none
@@ -507,7 +494,6 @@ client:b1.7.3|f|so.e:I	xa	AddEntityPacket: motion x 8000; dev SetEntityMotionPac
 client:b1.7.3|f|so.f:I	ya	dev SetEntityMotionPacket.ya
 client:b1.7.3|f|so.g:I	za	dev SetEntityMotionPacket.za
 client:b1.7.3|f|so.i:I	data	PE AddEntityPacket(e, data); entity id of the owner (arrow, fireball), else 0
-client:b1.7.3|f|tc.a:Ljava/util/Random;	random	the Random
 client:b1.7.3|f|th.h:Lls;	player	PE EntityRenderDispatcher::prepare(level, font, player, ...)
 client:b1.7.3|f|tq.a:Ljava/io/File;	baseDir	folder with all worlds
 client:b1.7.3|f|tw.a:I	itemId	id given to the constructor
@@ -571,7 +557,6 @@ client:b1.7.3|f|xm.v:I	MAX_Y	scroll limits
 client:b1.7.3|f|xm.w:I	dragState	0 = mouse up, 1 = dragging
 client:b1.7.3|f|xm.x:Lxi;	stats	the PlayerStats
 client:b1.7.3|f|xq.a:Ljava/util/Random;	random	dev ChestTile.random
-client:b1.7.3|f|yk.c:Z	editable	"just tried to change non-editable sign"
 client:b1.7.3|f|yv.e:Lgs;	player	gets the craft stat
 client:b1.7.3|m|ay.c()Z	hasLowerSky	false in the sky dimension: no plane below the horizon
 client:b1.7.3|m|b.a(I)Ljava/lang/String;	get	id string for a number
@@ -614,7 +599,6 @@ client:b1.7.3|m|dw.a(Liz;IIZ)V	moveItemTo	(item, first slot, last slot, backward
 client:b1.7.3|m|ep.a()V	init	empty: loads the class
 client:b1.7.3|m|eq.a()V	clearPool	empties the pool; dev AABB.resetPool only rewinds it
 client:b1.7.3|m|ew.a(IIII)F	getBrightness	overload with a minimum light level
-client:b1.7.3|m|fd.A()Z	allPlayersAsleep	every player has slept long enough
 client:b1.7.3|m|fd.C()Z	isRaining	rain level above 0.2; dev Minecraft.isRaining
 client:b1.7.3|m|fd.E()V	initWeather	rain and thunder level from the saved state
 client:b1.7.3|m|fd.F()V	endWeather	sets rain and thunder off with time 0, after sleeping
@@ -730,10 +714,8 @@ client:b1.7.3|m|ki.a(Ljava/lang/String;Ljava/io/DataOutputStream;)V	writeString	
 client:b1.7.3|m|kw.a()V	saveOld	copies the values into the ...o fields
 client:b1.7.3|m|kw.a(Ldu;)V	tick	(engine): moves, fades
 client:b1.7.3|m|kw.b()V	remove	sets removed
-client:b1.7.3|m|le.f(I)Z	isOpen	data & 4, like PE TrapDoorTile::isOpen
 client:b1.7.3|m|lg.a(Ljava/util/List;II)V	init	(buttons, upId, downId)
 client:b1.7.3|m|lg.a(Lke;)V	buttonClicked	scroll up/down buttons
-client:b1.7.3|m|ll.a(Lfd;)V	setLevel	sets level and tells every renderer
 client:b1.7.3|m|lm.i()V	fixTiles	ChunkTileFixer.fix on the blocks
 client:b1.7.3|m|ln.j()I	getPistonReaction	returns pistonReaction
 client:b1.7.3|m|ln.k()Lln;	setBrokenByPiston	pistonReaction = 1
@@ -798,7 +780,6 @@ client:b1.7.3|m|ro.a(CI)V	keyPressed	(char, key); dev Screen.keyPressed
 client:b1.7.3|m|ro.a(I)V	setMaxLength	sets maxLength
 client:b1.7.3|m|ro.a(III)V	mouseClicked	focuses when clicked inside; dev Screen.mouseClicked
 client:b1.7.3|m|ro.a(Ljava/lang/String;)V	setText	sets text
-client:b1.7.3|m|ro.a(Z)V	setFocus	PE TextBox::setFocus is the same step
 client:b1.7.3|m|ro.b()V	tick	tickCount++; dev vocabulary
 client:b1.7.3|m|rp.d(Lxp;IIII)Z	hasSolidSide	material is solid; LiquidTile has its own rule
 client:b1.7.3|m|rq.c(I)Ljava/lang/String;	getWorldId	LevelSummary id of a row
@@ -1251,8 +1232,6 @@ server:b1.7.3|m|oo.b()V	broadcastChanges	dev AbstractContainerMenu.broadcastChan
 server:b1.7.3|m|oo.b(Ldl;)V	removePlayer	opposite of addPlayer
 server:b1.7.3|m|oo.c()I	getViewRange	view radius in blocks
 server:b1.7.3|m|oo.c(Ldl;)V	playerMoved	adds and removes chunks after 8 blocks of movement
-server:b1.7.3|m|pq.a()Z	isEditable	returns editable
-server:b1.7.3|m|pq.a(Z)V	setEditable	sets editable
 server:b1.7.3|m|pu.a()V	tick	dev GameMode.tick
 server:b1.7.3|m|pu.a(III)V	stopDestroyBlock	dev GameMode.stopDestroyBlock
 server:b1.7.3|m|pu.a(IIII)V	startDestroyBlock	dev GameMode.startDestroyBlock

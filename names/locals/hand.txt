@@ -1,0 +1,751 @@
+# Names for variables that no other evidence covers, chosen by reading the decompiled code (2026-12-03), in the short style of the
+# dev jar's own tables (xo, yy, br, tmp, ...). One line per method:
+#   Class.method: rawnumber=name ...      raw number 12 is var12 in the unnamed source (work/raw)
+#   Class.method(n): ...                  only the overload with n parameters
+#   =!name                                replaces an aligned dev/PE name that is wrong here
+#   type Class: name                      usual name for a local of this type
+# scripts/localnames.py copies the line of code that defines or first uses the variable into its note.
+type Stat: stat
+type ItemStat: stat
+type Achievement: achievement
+type PacketListener: listener
+type File: file
+
+CompoundTag.putByteArray: 2=value
+GameMode.handleInventoryMouseClick: 4=shiftDown
+AchievementPopup.render: 2=line2 3=line3 8=time 9=offs
+AchievementScreen.<init>: 2=w 3=h
+AchievementScreen.render: 4=xo 5=yo 6=x0 7=y0
+AchievementScreen.tick: 1=xd 3=yd
+AchievementScreen.renderLabels: 1=xo 2=yo
+AchievementScreen.renderMap: 4=xs 5=ys 7=tex 10=xMap 11=yMap 12=xTile 13=yTile 14=xTileOffs 15=yTileOffs 23=br 25=depth 26=tileTex 16=x2 17=y2 18=color 19=taken 20=available 35=ach 37=xx 39=yy 42=br 43=br 44=br 50=br 45=xIcon 47=yIcon 33=ach 38=desc 40=xt 46=yt 48=w 51=h 49=w 52=desc 54=h
+CreateWorldScreen.updateResultFolder: 4=ch
+CreateWorldScreen.buttonClicked: 4=str
+Font.drawWordWrap: 4=w 7=words 10=n
+Font.getWordWrapHeight: 2=w 4=words 9=h 6=h 8=n
+Gui.render: 12=blink 40=bg 29=count 34=extra 31=amount 26=max 37=total 46=free 21=used 27=time 32=alpha 38=col 28=max 33=isChatting 42=time 20=alpha 47=xx
+Gui.renderTp: 7=v1
+Gui.renderSlot: 6=time 7=ss
+GuiComponent.fillRow: 2=x1 5=tmp
+GuiComponent.fillColumn: 2=y0 5=tmp
+GuiComponent.fill: 6=tmp
+AbstractContainerScreen.render: 4=xo 5=yo 11=w
+AbstractContainerScreen.renderSlot: 5=icon
+AbstractContainerScreen.findSlot: 1=x 2=y
+AbstractContainerScreen.isHovering: 2=xm 3=ym 4=xo 5=yo
+AbstractContainerScreen.mouseClicked: 5=xo 6=yo 7=clickedOutside 9=shiftDown
+JoinMultiplayerScreen.buttonClicked: 6=port
+PauseScreen.init: 1=yo
+RenameWorldScreen.init: 3=levelData
+ScreenParticleEngine.render: 1=a 6=alpha 7=r 8=g 9=b
+ScreenSizeCalculator.<init>: 4=maxScale
+ScrolledSelectionList.capYPosition: 1=max
+ScrolledSelectionList.render: 7=drag 8=xItem0 9=xItem1 10=yList 22=max 13=barHeight 17=s 14=xItem0 15=xItem1 24=max 26=barHeight
+SelectWorldScreen.getWorldId: 1=i
+SelectWorldScreen.getWorldName: 1=i
+SelectWorldScreen.worldSelected: 1=i 2=levelId
+SelectWorldScreen$WorldSelectionList.selectItem: 3=active
+SelectWorldScreen$WorldSelectionList.renderItem: 9=size 11=info
+StatisticsScreen.addButtons: 3=button
+StatisticsScreen.renderSlotItem: 1=x 2=y 3=id
+StatisticsScreen$BlocksList.<init>: 4=show 5=id
+StatisticsScreen$BlocksList$1.compare: 3=id0 4=id1 7=v0 8=v1
+StatisticsScreen$BlocksList.renderItem: 7=id
+StatisticsScreen$ItemsList.<init>: 4=show 5=id
+StatisticsScreen$ItemsList$1.compare: 3=id0 4=id1 7=v0 8=v1
+StatisticsScreen$ItemsList.renderItem: 7=id
+StatisticsScreen$StatList.renderHeader: 4=xo
+StatisticsScreen$StatList.getStat: 1=i
+StatisticsScreen$StatList.renderValue: 2=x 3=y 4=bright
+StatisticsScreen$StatList.renderDecorations: 3=i 4=x0 5=name 8=w
+StatisticsScreen$StatList.renderItemName: 2=xm 3=ym 8=w
+TextBox.mouseClicked: 3=buttonNum
+TextBox.render: 1=cursor
+MemoryTracker.release: 0=id
+Minecraft.<init>: 1=component
+Minecraft.checkGlError: 2=err 3=str
+Minecraft.run: 3=frames 24=elapsed
+Minecraft.renderFpsMeter: 1=tickTime 3=nsPerFrame 8=hh 9=total 20=hh 13=age 14=cc 15=cc2 16=time 18=time2
+Minecraft.handleMouseClick: 2=mayUse 8=oldCount
+Minecraft.tick: 3=xt 4=zt 7=wheel
+Minecraft.selectLevel: 2=levelName 3=seed 5=levelStorage
+Minecraft.toggleDimension: 5=scale
+Minecraft.setLevel: 2=message 6=xt 7=zt
+Minecraft.convertLevel: 2=levelName
+Minecraft.prepareLevel: 2=r 3=pp 4=max 10=maxTicks
+Minecraft.fileDownloaded: 4=category
+Minecraft.start: 0=name 1=sessionId
+Minecraft.startAndConnectTo: 0=userName 2=ip 3=fullscreen
+Minecraft.main: 0=args 1=name 2=sessionId
+Minecraft.runChatCommand: 1=message
+WolfModel.prepareMobModel: 6=zRot
+ClientConnection.handleAddEntity: 9=owner
+MultiPlayerGameMode.handleInventoryMouseClick: 4=shiftDown
+Options.<init>: 2=workingDirectory
+Options.getMessage: 3=caption 5=value 4=value
+Options.readFloat: 1=value
+Options$Option.getItem: 0=id
+FootstepParticle.render: 8=time 9=alpha 10=r 11=xx 13=zz
+TerrainParticle.<init>: 15=!face 16=!data
+RedDustParticle.<init>(7): 2=!x 4=!y 6=!z 8=!r 9=!g 10=!b
+DistanceChunkSorter.compare: 3=xd0 5=yd0 7=zd0 9=xd1 11=yd1 13=zd1
+CreeperRenderer.getOverlayColor: 6=alpha
+CreeperRenderer.prepareArmor: 4=time 5=uo 6=vo 7=br
+EntityRenderer.renderFlame: 22=zo 23=ss 24=tmp
+FishingHookRenderer.render: 26=swing2
+ItemRenderer.render: 23=col 24=r 25=g 26=b
+ItemRenderer.renderGuiItem: 3=id 5=icon 16=col 17=r 12=g 13=b 8=col 9=r 10=g 11=b
+LightningRenderer.render: 11=xOffs 12=zOffs 13=xOff 15=zOff 46=random 20=hs 21=ht 22=xo0 24=zo0 27=xo1 29=zo1 31=br 32=rr1 34=rr2 36=i 37=xx1 39=zz1 41=xx2 43=zz2
+MobRenderer.renderNameTag: 15=offs
+PlayerRenderer.render: 11=yp
+GameRenderer.moveCameraToPlayer: 13=tilt
+GameRenderer.setupCamera: 4=pt 5=ss
+GameRenderer.render: 7=maxFps 8=sleepTime 18=sleepTime
+GameRenderer.renderLevel: 2=until 15=xt 16=zt 20=diff 22=visible
+GameRenderer.tickRain: 4=x0 5=y0 6=z0 7=r 14=count 16=xt 17=zt 18=yt 20=xa 21=za
+GameRenderer.renderWeather: 1=a 5=x0 6=y0 7=z0 9=xo 11=yo 13=zo 15=yMin 16=r 18=p 22=yTop 24=yy0 25=yy1 26=s 27=time 28=ra 29=uo 30=vo 31=xd 33=zd 35=dd 41=yTop 43=yy1 44=s 45=ra 46=xd 47=zd 48=dd
+GameRenderer.setupClearColor: 11=rr 12=bb 18=ss
+GameRenderer.setupFog: 2=a 4=r 5=g 6=b 7=rr 8=gg 9=bb 10=r 12=g 14=b 16=rr 18=gg 20=bb 11=r 13=g 15=b 17=rr 19=gg 21=bb
+ItemInHandRenderer.render: 7=col 8=r 9=g 10=b 16=d 31=swing1 40=swing2 41=dir 13=s 44=swing3 46=vo 47=mapData
+ItemInHandRenderer.renderScreenEffect: 8=xo 9=yo 10=zo 11=xt 12=yt 13=zt
+LevelRenderer.renderSky: 12=rr 13=gg 14=bb 19=rainBr
+LevelRenderer.isCloudAt: 1=x 3=y 5=z 7=a
+LevelRenderer.setDirty: 7=xc0 8=yc0 9=zc0 10=xc1 11=yc1 12=zc1
+LevelRenderer.levelEvent: 8=xd 9=zd 10=xp 12=yp 14=zp 16=tileId
+MapDrawer.render: 3=data 5=col 6=rgb 7=shade 8=br 9=r 10=g 11=b 12=rr 13=gg 14=bb 18=vo 23=u1 24=v1
+Textures.loadPixels: 3=cached
+Textures.getPixels(1): 4=pixels
+Textures.getPixels(2): 2=pixels
+TileRenderer.tesselateBedInWorld: 31=u1 35=v1 73=yTex
+TileRenderer.tesselateDiodeInWorld: 5=data 6=dir 7=delay 10=yo 12=xo0 14=zo0 16=xo1 18=zo1
+type MessageDigest: digest
+TileRenderer.tesselatePistonBaseInWorld: 5=extended 7=isExtended 8=facing
+TileRenderer.renderPistonSideY: 1=!x0 3=!x1 5=!y0 7=!y1 9=!z0 11=!z1 13=br 14=w 17=xt 18=yt 24=u1 26=v1
+TileRenderer.renderPistonSideZ: 1=!x0 3=!x1 5=!y0 7=!y1 9=!z0 11=!z1 13=br 14=w 17=xt 18=yt 24=u1 26=v1
+TileRenderer.renderPistonSideX: 1=!x0 3=!x1 5=!y0 7=!y1 9=!z0 11=!z1 13=br 14=w 17=xt 18=yt 24=u1 26=v1
+TileRenderer.tesselatePistonArmInWorldNoCulling: 2=x 3=y 4=z 5=extended
+TileRenderer.tesselatePistonArmInWorld: 5=extended 7=facing 12=length 13=w
+TileRenderer.tesselateDustInWorld: 9=pow 10=red 11=green 12=blue
+TileRenderer.tesselateCrossInWorld: 11=rr 12=gg 13=bb
+TileRenderer.tesselateWaterInWorld: 7=r 8=g 9=b
+TileRenderer.tesselateBlockInWorld: 9=rr 10=gg 11=bb
+TileRenderer.tesselateCactusInWorld: 9=rr 10=gg 11=bb
+TileRenderer.renderTile: 3=br 6=r 7=g 8=b
+TitleScreen.init: 2=language
+TitleScreen.render: 5=logoWidth 6=xo 7=yo 8=ss
+Connection.<init>: 2=name
+Connection.writeTick: 1=didSomething
+Connection.readTick: 1=didSomething
+Connection.tick: 1=max
+BlockRegionUpdatePacket.read: 2=compressed
+ExplodePacket.write: 7=xx 8=yy 9=zz
+MovePlayerPacket$Pos.<init>: 1=!x 3=!y 5=!yView 7=!z
+Packet.map: 0=id 1=toClient 2=toServer 3=clazz
+Packet.getPacket: 0=id
+Packet.readPacket: 1=isServer
+Packet.writeString: 0=str
+Packet.readString: 1=maxLength 2=length
+Packet$Counter.add: 1=bytes
+SetEntityMotionPacket.<init>: 8=m
+SignUpdatePacket.getEstimatedSize: 1=size
+Pos.distanceTo: 1=x 2=y 3=z 4=xd 5=yd 6=zd
+SharedConstants.readAcceptableChars: 0=chars
+Achievement.<init>: 1=id 2=name 3=x 4=y
+AchievementIds.<init>: 4=id
+AchievementIds.get: 0=id
+DescriptionFormatter.format: 1=description
+GeneralStat.<init>: 1=id 2=name
+ItemStat.<init>: 1=id 2=name
+PlayerStats.<init>: 2=workDir 8=file
+PlayerStats.award: 2=count
+PlayerStats.add: 3=count 4=value 5=old
+PlayerStats.mergeTotals: 4=value 5=old
+PlayerStats.parse: 1=map 2=salt 10=id 11=value
+PlayerStats.toJson: 0=name 1=sessionId 2=map 4=data 5=first
+SaltedMD5.hash: 1=str 2=salted
+Stat$1.format: 1=value
+Stat$2.format: 1=value 2=seconds 4=minutes 6=hours 8=days 10=years
+Stat$3.format: 1=value 2=cm 3=meters 5=km
+Stat.<init>(2): 1=id 2=name
+Stat.formatValue: 1=value
+StatValueFormat.format: 1=value
+Stats.initCraftedStats: 3=name
+Stats.createMinedStats: 1=baseId 2=stats 4=name
+Stats.createUsedStats: 0=stats 2=baseId 3=from 4=to 6=name
+Stats.createBrokenStats: 0=stats 2=baseId 3=from 4=to 6=name
+Stats.mergeVariants: 0=stats
+Stats.mergeStat: 0=stats 1=from 2=to
+Stats.getStat: 0=id
+StatsSyncher.<init>: 3=dir
+StatsSyncher.renameOldCase: 1=dir 2=oldName 3=file 4=oldFile
+StatsSyncher.loadAny: 1=file 2=tmp 3=old
+StatsSyncher.save: 1=map 2=file 3=tmp 4=old
+StatsSyncher.saveNow: 2=tries
+Squid.dropDeathLoot: 1=count
+Squid.aiStep: 1=a 2=dd
+Squid.updateAi: 1=angle
+Wolf.readAdditionalSaveData: 2=owner
+Wolf.tick: 4=xo 5=zo
+Wolf.getWetBrightness: 1=a
+Wolf.getShakeAngle: 1=a 2=offs 3=progress
+Wolf.getHeadTilt: 1=a
+Wolf.goToOwner: 2=dist 4=x0 5=z0
+Wolf.addTamingParticles: 1=tamed
+Wolf.setOwner: 1=name
+Entity.baseTick: 7=xo 8=zo
+Entity.move: 51=offs
+Entity.absMoveTo: 9=yRotDiff
+Entity.newDoubleList: 1=values 6=value
+Entity.newFloatList: 1=values 6=value
+Entity.isInWall: 2=xo 3=yo 4=zo
+Entity.rideTick: 1=yra 3=xra 5=max
+Entity.getSharedFlag: 1=flag
+Entity.setSharedFlag: 1=flag
+EntityIO.setId: 0=clazz 1=id 2=idNum
+EntityIO.newById: 0=id 2=entity
+Boat.tick: 1=steps 2=water 5=y0 7=y1 21=bob 22=max 6=speed 8=cos 10=sin 13=side 15=!dir 14=yRotDiff 38=xt 20=zt
+Boat.positionRider: 1=xo 3=zo
+Minecart.tick: 1=xt 2=!yt 3=zt 4=max 6=pushing 7=slide 12=powered 13=braked 14=exits 15=xD 17=zD 19=dd 21=flip 23=pow 25=speed 57=progress 27=x0 29=z0 31=x1 33=z1 35=xx 37=zz 39=p 61=sd 41=acc 62=newPos 40=speed 63=xn 64=zn 42=sd 65=speed 44=acc
+Minecart.getPosOffs: 1=x 3=y 5=z 7=offs 9=xt 10=yt 11=zt 14=exits 15=xD 17=zD 19=dd
+Minecart.getPos: 1=x 3=y 5=z 7=xt 8=yt 9=zt 12=exits 13=progress 15=x0 17=y0 19=z0 21=x1 23=y1 25=z1 27=xD 29=yD 31=zD 33=xx 35=zz 37=p
+Minecart.push: 2=xa 4=za 6=dd 8=pow 10=xo 12=zo 14=dot 16=xdd 18=zdd
+Lightning.<init>: 8=xt 9=yt 10=zt 11=zz
+Lightning.tick: 6=r
+Mob.spawnAnim: 8=dd
+Mob.travel: 8=yo 13=max
+Mob.getViewVector: 4=yCos 5=ySin 6=xCos 7=xSin
+MobCategory.<init>: 3=base 4=!max 5=!spawnPositionMaterial 6=!isFriendly
+Ghast.updateAi: 1=xd 3=yd 5=zd 7=dd 9=maxDist 11=xdd 13=ydd 15=zdd 17=!fireball 18=d 12=current
+Ghast.canReach: 1=x 3=y 5=z 7=dist
+Monster.canSpawn: 5=tmp
+Slime.<init>: 2=size
+Slime.setSize: 1=size
+Slime.tick: 1=wasOnGround 4=dir 5=d 6=xd 7=zd
+Slime.remove: 3=xd 4=zd
+Painting.offs: 1=size
+Painting.survives: 3=xt 4=yt 5=zt
+Painting.readAdditionalSaveData: 2=name
+Inventory.swapPaint: 1=wheel
+Inventory.removeItem: 3=pile
+Inventory.setItem: 3=pile
+Inventory.getItem: 2=pile
+Inventory.getDestroySpeed: 2=speed
+Inventory.getArmor: 1=layer
+Inventory.getArmorValue: 1=defense 2=left 3=max 5=itemMax 6=damage 7=itemLeft 8=itemDefense
+Player.tick: 1=xca 3=yca 5=zca 7=m
+Player.rideTick: 1=x0 3=y0 5=z0
+Player.drop: 5=pow2 10=dir2
+Player.sendWolvesAgainst: 2=skipSitting
+Player.travel: 3=x0 5=y0 7=z0
+Player.countMovement: 1=xd 3=yd 5=zd
+Player.countRiding: 1=xd 3=yd 5=zd
+Arrow.tick: 23=sd
+Fireball.<init>(7): 8=xa 10=ya 12=za 14=dd
+Fireball.<init>(5): 3=xa 5=ya 7=za 9=dd
+Fireball.tick: 18=sd
+FishingHook.<init>(2): 3=pow
+FishingHook.tick: 6=nearest 9=e2 10=rr 12=hit 26=sd 27=inertia 28=steps 29=water 14=y0 16=y1 31=odds 33=yt 35=xo 17=zo 36=xo 37=zo 32=bob
+FishingHook.retrieve: 1=dmg 2=xa 4=ya 6=za 8=dist 10=speed 3=xa 5=ya 7=za 9=dist 11=speed
+Snowball.<init>(2): 3=pow
+Snowball.tick: 19=sd
+ThrownEgg.<init>(2): 3=pow
+ThrownEgg.tick: 18=count 20=sd
+SynchedEntityData.getInteger: 1=id
+SynchedEntityData.set: 1=id 2=!value
+SynchedEntityData.writeDataItem: 3=pos
+AbstractContainerMenu.getSlot: 1=index
+AbstractContainerMenu.shiftClicked: 1=slotIndex 2=!slot
+AbstractContainerMenu.clicked: 1=slotIndex 2=buttonNum 3=shiftDown 10=newCount 14=carried 16=taken 18=tmp
+AbstractContainerMenu.setItem: 1=index
+AbstractContainerMenu.setAll: 1=items
+AbstractContainerMenu.deleteBackup: 1=changeUid
+AbstractContainerMenu.rollbackToBackup: 1=changeUid
+AbstractContainerMenu.moveItemTo: 1=source 2=startSlot 3=endSlot 4=backwards 5=destSlot
+ContainerListener.slotChanged: 2=slotIndex
+ContainerListener.setContainerData: 2=id 3=value
+ContainerMenu.<init>: 1=inventory 2=container 3=yo
+ContainerMenu.shiftClicked: 1=slotIndex
+CraftingMenu.shiftClicked: 1=slotIndex
+FurnaceMenu.shiftClicked: 1=slotIndex
+InventoryMenu.shiftClicked: 1=slotIndex
+CraftingContainer.<init>: 4=size
+FurnaceResultSlot.<init>: 2=!container 3=!slot 4=!x 5=!y
+InventoryMenu.<init>: 8=slot
+ResultSlot.<init>: 3=!container 4=!slot 5=!x 6=!y
+Slot.<init>: 2=!slot 3=!x 4=!y
+ArmorItem.<init>: 2=!tier 3=!icon 4=!slot
+BoatItem.use: 4=a 6=yRot 14=yCos 15=ySin 16=xCos 17=xSin 18=xa 19=ya 20=za 21=range 25=xt 26=yt 27=zt
+type MaterialTint: tint
+#   Class.method[text]: only overloads whose descriptor contains the text;  12'=name  the second variable that has this raw number
+BucketItem.use: 4=a 6=yRot 14=yCos 15=ySin 16=xCos 17=xSin 18=xa 19=ya 20=za 21=range 25=xt 26=yt 27=zt
+ArmorRecipes.addRecipes: 3=material
+ToolRecipies.addRecipes: 3=material
+WeaponRecipies.addRecipes: 3=material
+FurnaceRecipes.addFurnaceRecipy: 1=itemId
+Recipes.addShapedRecipy: 2=args 3=pattern 4=p 5=width 6=height 11=rows 9=line 7=line 12=map 15=ingredient 14=ingredients 10=ch
+Recipes.addShapelessRecipy: 2=args 7=arg
+Item.hurtEnemy: 3=attacker
+SaddleItem.hurtEnemy: 3=attacker
+Item.tickInInventory: 4=slot 5=selected
+ItemInstance.tickInInventory: 3=slot 4=selected
+ItemInstance.useOn: 7=result
+ItemInstance.hurtEnemy: 2=!player 3=result
+ItemInstance.mineBlock: 6=result
+MapItem.<init>: 1=id
+MapItem.getSavedData[(S]: 0=mapId 2=id 3=data 4=nextId
+MapItem.getSavedData[ItemInstance]: 3=id 4=data
+MapItem.tickInInventory: 4=slot 5=selected 6=data
+MapItem.drawSurroundings: 3=data 4=w 5=h 6=scale 7=xo 8=zo 9=xc 10=zc 11=r 13=yMin 14=yMax 15=ho 18=xd 19=zd 20=edge 23=rSum 24=gSum 25=bSum 26=count 28=xt 29=zt 30=waterDepth 31=hh 33=ss 37=ok 38=yt 39=t2 47=best 48=bestTile 50=diff 53=br 54=col 57=old 40=color
+MapItem.crafted: 4=id 5=data
+StackableFoodItem.<init>: 1=!id 2=!nutrition 3=!isMeat
+BiomeSource.getBiomeBlock(5): 1=biomes
+FixedBiomeSource.getTemperatureBlock: 1=temperatures
+FixedBiomeSource.getBiomeBlock(5): 1=biomes
+ChunkCache.fits: 3=r
+ChunkCache.save: 3=saves 4=max 7=cc
+ChunkTileFixer.fix: 0=blocks
+ChunkTileFixer.<clinit>: 1=id
+LevelChunk.setBlocksAndData: 19=slot 22=len 20=slot 23=len 21=slot 24=len
+ServerChunkCache.save: 3=saves
+McRegionChunkStorage.save: 5=levelTag
+OldChunkStorage.getFile: 1=x 2=z 3=name 4=!xDir 5=zDir 6=!file
+OldChunkStorage.load[II)]: 5=fis
+OldChunkStorage.save(2): 5=fos 7=levelTag
+OldChunkStorage.save(3): 2=tag 11=teTag
+OldChunkStorage.load[CompoundTag]: 1=tag 5=entityTags 10=tileEntityTags
+SkyDimension.getFogColor: 3=col
+Explosion.explode: 22=xt 23=yt 24=zt
+Explosion.addParticles: 1=particles
+FoliageColor.init: 0=newPixels
+FoliageColor.get: 0=temperature 2=downfall 4=x 5=y
+GrassColor.init: 0=newPixels
+GrassColor.get: 0=temperature 2=downfall 4=x 5=y
+WaterColor.init: 0=newPixels
+Level.<init>[Dimension;J]: 2=levelName 4=seed
+Level.<init>(3): 2=levelName 3=seed
+Level.<init>[JLnet]: 3=seed 6=isNew
+Level.loadPlayer: 3=cache 4=xt 5=zt
+Level.save: 1=force
+Level.pauseSave: 1=step
+Level.getBrightness(4): 4=min 5=br
+LevelSource.getBrightness(4): 4=min
+Region.getBrightness(4): 3=!z 4=!min 5=br
+Region.getRawBrightness: 12=br
+Level.clip: 12=data 40=hasX 41=hasY 42=hasZ
+Level.getCubes: 14=rr
+Level.getSkyColor: 20=ba 15=ss 21=ff
+Level.getCloudColor: 15=ba 10=ss
+Level.tickEntities: 8=it
+Level.tick: 1=spawned 2=newTime
+Level.tickTiles: 3=xx 4=zz 5=r 14=xo 15=zo 18=val 30=yt 19=val 25=val 29=x 32=z
+Level.countInstanceOf: 2=count
+Level.getPlayer: 1=name
+Level.setBlocksAndData: 1=x 2=y 3=z 4=xs 5=ys 6=zs 8=xc0 9=zc0 10=xc1 11=zc1
+Level.ensureAdded: 2=xc 3=zc 4=r
+Level.getThunderLevel: 1=a
+Level.getRainLevel: 1=a
+Level.setRainLevel: 1=level
+Level.setSavedData: 1=id
+Level.getSavedData: 2=id
+Level.getNextSavedDataId: 1=id
+LevelConflictException.<init>: 1=msg
+BasicTree.prepare: 1=clustersPerY 2=coords 3=y 4=count 5=trunkTop 6=relativeY 7=i 8=shape 9=offs 11=r 13=angle 15=x 16=z 17=foliage 18=foliageTop 19=trunk 20=dist 22=drop
+BasicTree.crossection: 1=x 2=y 3=z 4=radius 5=axis 7=r 8=axis1 9=axis2 10=center 11=pos 12=i 13=j 15=dist
+BasicTree.treeShape: 1=y 2=r 3=dist 4=length
+BasicTree.foliageShape: 1=y
+BasicTree.foliageCluster: 1=x 2=y 3=z 4=yy 6=r
+BasicTree.limb: 1=start 2=end 4=delta 5=i 6=axis 7=axis1 8=axis2 9=dir 10=slope1 12=slope2 14=pos 15=step
+BasicTree.makeFoliage: 1=i 3=x 4=y 5=z
+BasicTree.trimBranches: 1=y
+BasicTree.makeTrunk: 1=x 2=y0 3=y1 4=z 5=start 6=end
+BasicTree.makeBranches: 1=i 3=start 4=coord 5=end 6=y
+BasicTree.checkLine: 1=start 2=end 3=delta 4=i 5=axis 6=axis1 7=axis2 8=dir 9=slope1 11=slope2 13=pos 14=step 15=stop
+BasicTree.checkLocation: 1=start 2=end 4=length
+BasicTree.place: 6=seed
+ClayFeature.place: 35=yMax
+HellPortalFeature.place: 7=xt 8=yt 9=zt 10=count
+LightGemFeature.place: 7=xt 8=yt 9=zt 10=count
+LakeFeature.place: 47=check
+MonsterRoomFeature.place: 6=hr 7=xr 8=zr 9=holeCount 25=xc 26=yc 14=zc 15=count 16=chest
+MonsterRoomFeature.randomItem: 2=type
+MonsterRoomFeature.randomEntityId: 2=id
+HellRandomLevelSource.getHeights: 14=yoffs 16=dd 19=target
+HellRandomLevelSource.postProcess: 4=xo 5=zo 7=xx 9=zz 11=count 18=xx 10=zz 19=xx 24=yy 28=zz 20=xx 25=yy 29=zz 16=xx 26=zz 17=xx 27=zz
+LargeCaveFeature.addTunnel: 33=xDist 35=zDist 43=p
+LargeHellCaveFeature.addTunnel: 43=p
+RandomLevelSource.prepareHeights: 4=biomes
+RandomLevelSource.buildSurfaces: 4=biomes
+RandomLevelSource.postProcess: 39=x 51=y 16=z 62=count 74=grassCount
+SkyLevelSource.prepareHeights: 4=biomes
+SkyLevelSource.buildSurfaces: 4=biomes
+SkyLevelSource.getHeights: 44=slideHeight
+SkyLevelSource.postProcess: 37=x 49=y 16=z
+ImprovedNoise.<init>: 2=i
+ImprovedNoise.add: 64=A 92=Z 19=pp 20=scale 24=AA 25=AB 26=B 27=BA 28=BB 40=xf 41=X 47=zf 62=val
+PerlinSimplexNoise.getRegion: 12=!freqMul 14=ampMul 23=amp
+SimplexNoise.<init>: 2=i
+SimplexNoise.fastfloor: 0=x
+SimplexNoise.dot: 0=g 1=x 3=y
+SimplexNoise.add: 1=buffer 2=x 4=y 6=xSize 7=ySize 8=xs 10=ys 12=pow 14=pp 16=xx 19=yy 27=s 29=xf 30=yf 31=t 33=xo 35=yo 37=x0 39=y0 41=i1 42=j1 43=x1 45=y1 47=x2 49=y2 51=X 52=Y 53=gi0 54=gi1 55=gi2 56=t0 21=n0 58=t1 23=n1 60=t2 25=n2
+MobSpawner.tick: 13=total 27=xx 29=zz
+MobSpawner.spawnNearSleepers: 2=result 6=enemies 7=spawned 11=y0 12=type 14=xx 15=yy 16=zz 18=path 20=pos
+BinaryHeap.insert: 2=newHeap
+Path.current: 4=!y 6=!z
+PathFinder.reconstruct_path: 5=nodes
+PortalForcer.findPortal: 3=r 4=closest 6=xTarget 7=yTarget 8=zTarget 9=xc 10=zc 12=xd 15=zd 18=yd 20=dist 24=xt 16=yt 25=zt
+PortalForcer.createPortal: 3=r 4=closest 6=xc 7=yc 8=zc 9=xTarget 10=yTarget 11=zTarget 12=dirTarget 13=dirOffs 15=xd 18=zd 22=xa 23=za 27=xt 28=yt 29=zt 53=yd 63=dist 32=xd 36=zd 45=xa 49=za 64=xt 68=yt 69=zt 55=yd 65=dist 31=dir 33=x0 16=y0 35=z0 37=xa 19=za 66=border 67=border
+FileLevelStorage.<init>: 1=workDir 2=levelId 3=createPlayerDir
+McRegionLevelStorage.<init>: 1=workDir 2=levelId 3=createPlayerDir
+McRegionLevelStorageSource.<init>: 1=dir
+FileLevelStorage.prepareLevel: 3=data 8=data
+FileLevelStorage.saveLevelData(2): 3=data 6=oldFile 7=file
+FileLevelStorage.saveLevelData(1): 2=data 5=oldFile 6=file
+FileLevelStorage.getDataFile: 1=id
+LevelStorage.getDataFile: 1=id
+MemoryLevelStorage.getDataFile: 1=id
+FileLevelStorageSource.getLevelList: 3=levelId 4=levelData
+FileLevelStorageSource.getDataTagFor: 10=data 5=data
+FileLevelStorageSource.renameLevel: 6=data
+FileLevelStorageSource.deleteFiles: 0=files
+MapSavedData.<init>: 1=id
+MapSavedData.load: 2=w 3=h 4=colors 5=xo 6=yo 8=yt 10=xt
+MapSavedData.updateViewers: 1=!player 3=viewer 4=viewer 5=xd 6=zd 7=rw 8=rh 11=!z 12=rot 13=tt
+MapSavedData.setColumnDirty: 1=x 2=y0 3=y1 5=viewer
+MapSavedData.handleData: 1=data 2=x 3=y 5=z 6=rot
+MapSavedData$MapMarker.<init>: 2=!type 3=!x 4=!z
+McRegionLevelStorageSource.getLevelList: 6=file 8=levelData 9=requiresConversion
+McRegionLevelStorageSource.requiresConversion: 2=levelData
+McRegionLevelStorageSource.convertLevel: 3=!chunkFiles 4=folders 5=hellChunkFiles 6=hellFolders 8=hellDir 9=total 11=levelStorage
+McRegionLevelStorageSource.findChunkFiles: 1=dir 2=!chunkFiles 3=folders 10=xFolder 11=zFolders 15=zFolder 16=chunks 20=chunk
+McRegionLevelStorageSource.convertChunkFiles: 1=dir 2=!chunkFiles 3=progress 4=total 6=buffer
+McRegionLevelStorageSource.deleteFolders: 1=!folders 2=progress 3=total 6=folder
+McRegionLevelStorageSource$ChunkNameFilter.accept: 1=dir 2=name
+OldChunkFile.compareTo: 2=rx0 3=rx1 4=rz0 5=rz1
+RegionFile.<init>: 9=sectors 4=offset 12=time
+RegionFile.takeAddedBytes: 1=bytes
+RegionFile.log: 1=msg
+RegionFile.logLine: 1=msg
+RegionFile.logChunk: 1=type 2=x 3=z
+RegionFile.logChunk(4): 4=msg
+RegionFile.logChunk(5): 4=size 5=msg
+RegionFile.logChunkLine: 1=type
+RegionFile.readChunk: 4=sectorNum 5=sectors 6=length 7=version 11=data 8=data
+RegionFile.getChunkOutput: 1=x 2=z
+RegionFile.writeChunk: 3=data
+RegionFile.write: 1=sectorNum 2=data 3=size
+RegionFile.isOutOfBounds: 1=x 2=z
+RegionFile.getOffset: 1=x 2=z
+RegionFile.hasChunk: 1=x 2=z
+RegionFile.setOffset: 1=x 2=z 3=offset
+RegionFile.setChunkTime: 1=x 2=z 3=time
+RegionFiles.get: 0=dir 1=x 2=z 3=!regionDir
+RegionFiles.takeAddedBytes: 0=dir 1=x 2=z
+RegionFiles.getChunkInput: 0=dir 1=x 2=z
+RegionFiles.getChunkOutput: 0=dir 1=x 2=z
+SavedDataStorage.get: 1=clazz 2=id 3=data 4=file 5=fis
+SavedDataStorage.set: 1=id
+SavedDataStorage.save(1): 2=file 4=root 5=fos
+SavedDataStorage.loadIdCounts: 1=file
+SavedDataStorage.getNextId: 1=id 2=count 3=file
+BedTile.use: 17=result
+BedTile.getDirection: 0=data
+ButtonTile.setPlacedOnFace: 7=pressed
+ButtonTile.updateShape: 7=pressed 11=d
+ButtonTile.use: 7=dir 8=open
+ButtonTile.onRemove: 6=dir
+ButtonTile.getDirectSignal: 7=data2
+ButtonTile.tick: 7=dir
+ButtonTile.updateDefaultShape: 1=x 2=y 3=z
+CakeTile.updateDefaultShape: 1=r
+CakeTile.getAABB: 7=xx0 8=h
+CakeTile.getTileAABB: 7=xx0 8=h
+ChestTile.getTexture: 7=s 8=w 9=e 15=facing 14=offs 16=n2 17=s2 18=facing 10=offs 11=w2 12=e2 13=facing
+DetectorRailTile.checkPressed: 2=x 3=y 4=z 5=data 6=wasPressed 7=shouldBePressed 8=b 9=entities
+DiodeTile.tick: 7=input 8=delay
+DiodeTile.neighborChanged: 7=input 8=delay
+DiodeTile.hasInput: 5=data 6=dir
+DiodeTile.use: 7=delay
+DiodeTile.setPlacedBy: 7=input
+DiodeTile.animateTick: 7=xp 9=yp 11=zp 13=xo 15=zo 17=delay
+DispenserTile.fireArrow: 12=item 13=xp 15=yp 17=zp
+DispenserTile.neighborChanged: 6=signal
+DoorTile.getTexture: 4=t
+DoorTile.getDir: 1=data
+DispenserTileEntity.removeRandomItem: 2=odds
+MobSpawnerTileEntity.tick: 7=count 10=near 11=xp 13=yp 15=zp
+PistonPieceEntity.getProgress: 1=a
+PistonPieceEntity.getXOffset: 1=a
+PistonPieceEntity.getYOffset: 1=a
+PistonPieceEntity.getZOffset: 1=a
+PistonPieceEntity.moveEntities: 1=progress 2=amount
+TileEntity.setId: 1=id
+FireTile.tick: 13=burnOdds
+FireTile.checkBurn: 7=age
+FireTile.animateTick: 16=xx 21=yy 26=zz 17=xx 22=yy 27=zz 18=xx 23=yy 28=zz 19=xx 24=yy 29=zz 7=xx 8=yy 9=zz
+GrassTile.getColor: 5=temperature 7=downfall
+LeafTile.getColor[LevelSource]: 6=temperature 8=downfall
+LeverTile.setPlacedOnFace: 7=pressed
+LeverTile.use: 7=dir 8=open
+LeverTile.onRemove: 6=dir
+LeverTile.getDirectSignal: 7=data2
+LiquidTile.getFlow: 15=dir
+MusicTile.neighborChanged: 6=signal 7=mte
+MusicTile.use: 6=mte
+MusicTile.attack: 6=mte
+MusicTile.triggerEvent: 8=ss
+NotGateTile.isToggledTooFrequently: 5=add 6=count
+NotGateTile.tick: 6=signal 8=xx 10=yy 12=zz
+NotGateTile.animateTick: 7=xp 9=yp 11=zp
+PistonArmTile.onRemove: 6=facing
+PistonArmTile.getTexture: 3=facing
+PistonArmTile.neighborChanged: 6=facing
+PistonArmTile.getFacingFromData: 0=data
+PistonBaseTile.getTexture: 3=facing
+PistonBaseTile.checkSignal: 6=facing 7=signal
+PistonBaseTile.hasSignal: 5=facing
+PistonBaseTile.triggerEvent: 7=facing 9=xx 10=yy 11=zz 14=pulled 15=te2
+PistonBaseTile.getFacingFromData: 0=data
+PistonBaseTile.isArmOut: 0=data
+PistonBaseTile.getFacingFor: 1=x 2=y 3=z 5=yHead 7=dir
+PistonBaseTile.isPushableTile: 0=t 5=mayBreak
+PistonBaseTile.canPushLine: 1=x 2=y 3=z 4=facing 5=!xx 6=!yy 7=!zz
+PistonBaseTile.pushLine: 2=x 3=y 4=z 5=!facing 6=!xx 7=!yy 8=!zz 9=count 11=zo 15=yo
+PistonPieceTile.spawnResources: 7=piece
+PistonPieceTile.newTileEntity(5): 0=!blockId 1=!blockData 2=!facing 3=extending 4=isBase
+PistonPieceTile.getAABB(4): 5=piece 6=progress
+PistonPieceTile.updateShape: 5=piece
+PistonPieceTile.getAABB(7): 5=t 6=progress 7=facing 8=!aabb
+PistonPieceTile.getPieceEntity: 2=x 3=y 4=z
+PortalTile.updateShape: 7=xr 8=zr 5=xr 6=zr
+PortalTile.trySpawnPortal: 5=xd 6=zd 9=edge
+PortalTile.neighborChanged: 6=xd 7=zd 8=yBottom 9=height 10=we 11=ns
+PortalTile.shouldRenderFace: 6=w 7=e 8=n 9=s 10=we 11=ns
+PortalTile.animateTick: 7=xp 9=yp 11=zp 19=flip
+PressurePlateTile.<init>: 5=o
+PressurePlateTile.checkPressed: 2=x 3=y 4=z 5=wasPressed 6=shouldBePressed 7=b
+PressurePlateTile.updateShape: 5=pressed 6=o
+PressurePlateTile.updateDefaultShape: 1=x 2=y 3=!z
+PumpkinTile.<init>: 1=!id 2=!tex
+PumpkinTile.getTexture: 3=t
+RailTile.<init>: 1=!id 2=!tex 3=!straightOnly
+RailTile.neighborChanged: 7=dir 8=remove 9=signal 10=changed
+RailTile.updateDir: 5=first
+RailTile.findPower: 2=x 3=y 4=z 5=data 6=forward 7=searchDepth 8=dir 9=checkBelow
+RailTile.isPoweredRail: 5=forward 6=searchDepth 7=dir 10=myDir
+RailTile$Rail.updateConnections: 1=direction
+RailTile$Rail.hasRail: 1=x 2=y 3=z
+RailTile$Rail.hasConnection: 1=x 2=y 3=z
+RailTile$Rail.countPotentialConnections: 1=count
+RailTile$Rail.connectTo: 2=n 3=s 4=w 5=e 6=dir
+RailTile$Rail.place: 1=hasSignal 2=first 3=n 4=s 5=w 6=e 7=dir
+RecordPlayerTile.setRecording: 5=record 6=rte
+RecordPlayerTile.dropRecording: 5=rte
+RedStoneDustTile.updatePowerStrength(4): 2=x 3=y 4=z
+RedStoneDustTile.updatePowerStrength(7): 2=x 3=y 4=z 5=xFrom 6=yFrom 7=zFrom 10=signal 15=old
+RedStoneDustTile.getSignal: 6=w 7=e 8=n 9=s
+RedStoneDustTile.animateTick: 7=xp 9=yp 11=zp 13=pow
+RedStoneDustTile.shouldConnectTo: 4=direction
+Sponge.onRemove: 5=r
+StoneSlabTile.onPlace: 7=belowData
+TallGrass.getColor: 6=seed 8=temperature 10=downfall
+IntHashMap.indexFor: 0=hash 1=length
+IntHashMap.resize: 1=newCapacity 2=oldTable 3=oldCapacity 4=newTable
+IntHashMap.transfer: 1=newTable 2=src
+IntHashMap.clear: 1=tab
+IntHashMap$Entry.equals: 4=k2 5=v1 6=v2
+Mth.sin: 0=i
+Mth.cos: 0=i
+Mth.sqrt: 0=x
+Mth.floor: 0=v 1=i 2=i
+Mth.abs: 0=v
+AddEntityPacket.<init>(3): 2=!type 3=data 10=m
+BlockRegionUpdatePacket.<init>(7): 8=data
+ChunkTilesUpdatePacket.<init>(5): 3=tiles 8=xt 9=zt
+MoveEntityPacket$PosRot.<init>: 2=!xa 3=!ya 4=!za 5=!yRot
+MoveEntityPacket$Rot.<init>: 1=!id 2=!yRot
+MoveEntityPacket$Pos.<init>: 2=!xa 3=!ya 4=!za
+CommandIssuer.sendMessage: 1=message
+ConnectionAcceptor.<init>: 2=address 3=port
+ConnectionAcceptor$1.run: 1x=connectTimes 3x=address
+EntityViewMap.addEntity(3): 2=range 3=packetInterval
+EntityViewMap.addEntity(4): 2=range 3=packetInterval 4=sendMotion
+EntityViewMap.removeEntity: 5=viewed
+LogAreaHandler.publish: 2=oldLength 3=length
+MemoryUseComponent.update: 1=used
+MemoryUseComponent.paint: 3=value 5=text
+MinecraftServer.init: 2=ip 3=address 4=port 7=levelName 8=levelSeed
+MinecraftServer.loadLevel: 2=levelName 3=!seed 18=r 14=now 16=total 17=progress
+MinecraftServer.run: 3=unprocessed 5=now 7=passed
+MinecraftServer.tick: 3=name
+MinecraftServer.queueCommand: 1=command
+MinecraftServer.main: 0=args
+MinecraftServer.getFile: 1=name
+MinecraftServer.sendMessage: 1=message
+MinecraftServer.warn: 1=message
+MinecraftServer.getLevel: 1=dimension
+MinecraftServer.getEntityViewMap: 1=dimension
+PendingConnection.acceptLogin: 2=player
+PendingConnection$1.run: 1x=id
+PlayerPacketListener.handleMovePlayer: 3=yDiff 28=xp 29=yp 30=zp 26=startY 5=xt 7=yt 9=zt 13=stance 19=dist 21=r 22=oldOk 23=fail 24=newOk
+PlayerPacketListener.handlePlayerAction: 3=mayEdit 4=checkDist 8=xDist 10=yDist 12=zDist 14=dist 9=xd 20=zd 11=xDist 13=yDist 15=zDist 17=dist
+PlayerPacketListener.handleUseItem: 4=mayEdit 10=xd 11=zd 13=slot
+PlayerPacketListener.sendMessage: 1=message
+PlayerPacketListener.handleContainerAck: 2=uid
+PlayerPacketListener.handleSignUpdate: 5=ok
+PlayerViewMap.getChunk: 3=create
+PlayerViewMap.tileChanged: 6=chunk
+PlayerViewMap.addPlayer: 4=dir 5=r 6=xo 7=zo 10=step
+PlayerViewMap.removePlayer: 2=xc 3=zc 6=chunk
+PlayerViewMap.isInView: 1=x 2=z 3=xc 4=zc 5=xd 6=zd
+PlayerViewMap.playerMoved: 2=xc 3=zc 4=xd 6=zd 8=dist 10=xOld 11=zOld 12=xa 13=za 16=chunk
+PlayerViewMap$ViewedChunk.tileChanged: 1=x 2=y 3=z 4=tile
+PlayerViewMap$ViewedChunk.broadcastChanges: 5=xs 6=ys 7=zs 8=tes
+ServerCommandHandler.handle: 19=target 20=target 21=ip 22=ip 23=target 24=target 25=target 9=p2 35=target 36=method 39=amount
+ServerCommandHandler.handleWhiteList: 1=name 2=message 5=action 6=whiteList 7=names 9=player 11=player 10=player
+ServerCommandHandler.logCommand: 1=name 2=message 3=str
+ServerCommandHandler.parseInt: 1=str 2=defaultValue
+ServerGameMode.tick: 1=ticksSpent 4=progress
+ServerGameMode.stopDestroyBlock: 4=ticksSpent 7=progress
+ServerGameMode.destroyBlock: 6=changed
+ServerLevel.<init>: 3=!levelName 4=!dimension 5=!seed
+LinkedServerLevel.<init>: 3=!levelName 4=!dimension 5=!seed
+ServerLevel.mayInteract: 5=xd 6=zd
+ServerLevel.tickWeather: 1=wasRaining
+ServerLevelChunkCache.unloadLater: 4=xd 5=zd 6=r
+ServerLevelChunkCache.save: 3=saves
+ServerPlayer.getEquipment: 1=slot
+ServerPlayer.hurt: 1=!source
+ServerPlayer.playerTick: 1=sendChunks 8=send 5=tes
+ServerPlayer.take: 3=viewMap
+ServerPlayer.swing: 1=viewMap
+ServerPlayer.startSleepInBed: 4=result 5=viewMap
+ServerPlayer.stopSleepInBed: 4=viewMap
+ServerPlayer.setInput: 4=sneaking
+ServerPlayers.<init>: 2=viewDistance
+ServerPlayers.setLevels: 1=levels
+ServerPlayers.getViewMap: 1=dimension
+ServerPlayers.login: 2=name
+ServerPlayers.respawn: 2=dimension 3=respawnPos 4=player 6=bedPos
+ServerPlayers.toggleDimension: 1=!player 3=dimension 9=scale
+ServerPlayers.sendToAll(2): 2=dimension
+ServerPlayers.getNames: 1=str
+ServerPlayers.ban: 1=name
+ServerPlayers.pardon: 1=name
+ServerPlayers.banIp: 1=ip
+ServerPlayers.pardonIp: 1=ip
+ServerPlayers.op: 1=name
+ServerPlayers.deop: 1=name
+ServerPlayers.saveWhiteList: 3=name
+ServerPlayers.mayJoin: 1=name
+ServerPlayers.isOp: 1=name
+ServerPlayers.getPlayer: 1=name
+ServerPlayers.sendMessage: 1=name
+ServerPlayers.sendToNearby(6): 1=x 3=y 5=z 7=range 9=dimension
+ServerPlayers.sendToNearby(7): 2=x 4=y 6=z 8=range 10=dimension 14=xd 16=yd 18=zd
+ServerPlayers.sendTo: 1=name
+ServerPlayers.broadcastTileEntity: 1=x 2=y 3=z
+ServerPlayers.addToWhiteList: 1=name
+ServerPlayers.removeFromWhiteList: 1=name
+ServerProperties.getString: 1=key 2=defaultValue
+ServerProperties.getInt: 1=key 2=defaultValue
+ServerProperties.getBoolean: 1=key 2=defaultValue
+ServerProperties.setBoolean: 1=key 2=value
+ServerWindow.sendMessage: 1=message
+ViewedEntity.tick: 5=yRotn 6=xRotn 7=xa 8=ya 9=za 11=pos 12=rot 13=xd 15=yd 17=zd 19=tolerance 21=dd
+# last ones
+#   *.method: every class
+*.getTexture[(II)]: 1=!face 2=!data
+GuiComponent.fillRow: 1=!x0 3=!y
+GuiComponent.fillColumn: 1=!x 3=!y1
+ParticleEngine.destroy: 5=!data 17=!face
+Lightning.<init>: 2=!x 4=!y 6=!z
+ResultSlot.onTake: 1=carried
+MapSavedData.getData: 1=!item
+Minecraft.respawnPlayer: 1=skipBed 2=dimension 3=respawnPos 4=pos 5=hasBed 8=oldId
+StatisticsScreen$BlocksList$1.compare: 5=!stat0 6=!stat1
+StatisticsScreen$ItemsList$1.compare: 5=!stat0 6=!stat1
+Font.drawWordWrap: 6=lines
+Font.getWordWrapHeight: 3=lines
+TextBox.mouseClicked: 4=hovered
+Minecraft.tick: 5=passed
+Minecraft.startAndConnectTo: 9=parts
+Options.load: 3=parts
+PlayerRenderer.renderName: 11=maxDist
+ItemInHandRenderer.render: 4=xr
+LevelRenderer.levelEvent: 32=pow
+AchievementIds.<init>: 3=parts
+Boat.tick: 33=yrd 32=xDiff 34=zDiff
+Minecart.tick: 48=yrd 49=xDiff 50=zDiff
+Mob.aiStep: 7=yrd
+FishingHook.tick: 7=yrd
+Ghast.tick: 1=current
+Ghast.updateAi: 21=old
+Painting.survives: 1=ws 2=hs
+Inventory.grabTexture: 2=creative
+AbstractContainerMenu.moveItemTo: 8=count
+BoatItem.use: 5=xRot 7=x 9=y 11=z
+BucketItem.use: 5=xRot 7=x 9=y 11=z
+MapItem.drawSurroundings: 35=height
+Level.tickTiles: 36=tile
+RegionFile.readChunk: 2=z
+DispenserTile.fireArrow: 20=pow
+TopSnowTile.getAABB: 5=height
+TopSnowTile.updateShape: 5=height
+AABB.clipXCollide: 6=max
+AABB.clipYCollide: 6=max
+AABB.clipZCollide: 6=max
+MinecraftServer.tick: 4=ticks
+PlayerPacketListener.runChatCommand: 2=parts
+ServerCommandHandler.handle: 26=parts 27=parts 28=parts 29=parts
+ServerCommandHandler.handleWhiteList: 4=parts
+ViewedEntity.updateViewer: 2=xd 4=zd
+AbstractContainerMenu.getSlotFor: 2=index
+AbstractContainerMenu.setSynched: 2=synched
+Slot.isAt: 2=index
+MapSavedData$MapViewer.getData: 9=same 10=x 12=ys 5=y0 6=data
+LongHashMap.hash: 0=h
+LongHashMap.indexFor: 0=h 1=length
+LevelChunk.getBlocksAndData: 9=xs 10=ys 11=zs 25=slot 28=len 26=slot 29=len 27=slot 30=len
+Level.getBlocksAndData: 1=x 2=y 3=z 4=xs 5=ys 6=zs 8=xc0 9=zc0 10=xc1 11=zc1
+*.hasSolidSide: 1=!level 2=!x 3=!y 4=!z 5=!face
+*.hurtEnemy[ItemInstance;Lnet]: 1=!itemInstance 2=!mob 3=!attacker
+ParticleEngine.destroy: 4=tid
+CraftingContainer.<init>: 2=!w 3=h
+Level.extinguishFire: 5=face
+DoorTile.isOpen: 0=data
+PathFinder.reconstruct_path: 1=!from 2=!to
+ServerLevelChunkCache.hasChunk: 2=!z
+Level.findPath(5): 2=!xBest 3=!yBest 4=!zBest
+AchievementScreen.renderMap: 53=alpha
+PlayerViewMap.addPlayer: 3=!z
+PlayerViewMap.removePlayer: 5=!z
+PlayerViewMap.playerMoved: 14=!x 15=!z
+ViewedEntity.tick: 4=!z
+EntityViewMap.addEntity: 5=viewedEntity
+MinecraftServer.loadLevel: 5=storage
+MapItem.getDataPacket: 4=data
+Wolf.tick: 2=count
+Entity.move: 29=soundType
+Boat.tick: 9=slice
+Arrow.tick: 17=from
+Fireball.tick: 15=from
+FishingHook.tick: 20=from
+Snowball.tick: 15=from
+ThrownEgg.tick: 15=from
+BoatItem.use: 13=from
+BucketItem.use: 13=from
+FishingHookRenderer.render: 27=handOffset
+ServerChunkCache.tick: 2=hash
+ServerLevelChunkCache.tick: 2=hash
+Minecart.tick: 51=yRotDiff
+AbstractContainerMenu.broadcastChanges: 2=current 3=expected
+RedStoneDustTile.updatePowerStrength(7): 9=target 12=xt 13=zt
+StatisticsScreen$BlocksList$1.compare: 1=!s0 2=!s1
+StatisticsScreen$ItemsList$1.compare: 1=!s0 2=!s1
+Recipes$1.compare: 1=!r0 2=!r1
+TickNextTickData.compareTo: 1=that
+LevelSummary.compareTo: 1=that
+OldChunkFile.compareTo: 1=that
+LeafFunctor.typeSafeApplyTo: 1=!jsonNode
+AddMobPacket.read: 1=!dis
+SetEntityDataPacket.read: 1=!dis

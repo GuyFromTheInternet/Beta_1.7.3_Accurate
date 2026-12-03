@@ -1,0 +1,4 @@
+# EntityRenderDispatcher.player and TileEntityRenderDispatcher.player: the type changed from Player to Mob in b1.3, the code around
+# the field (prepare() stores its argument and reads playerRotY, playerRotX, xPlayer, ... from it) did not.
+f oc.h:Leu; pd.h:Liz;
+f ia.g:Leu; is.g:Liz;

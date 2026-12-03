@@ -651,13 +651,13 @@ FIELD	ct	a	J	seed	pe	PE LevelData.h	client:b1.3-1713|f|dc.a:J
 FIELD	ct	b	I	xSpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.b:I
 FIELD	ct	c	I	ySpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.c:I
 FIELD	ct	d	I	zSpawn	pe	PE LevelData.h	client:b1.3-1713|f|dc.d:I
-FIELD	ct	e	J	time	inferred	auto: NBT key	client:b1.3-1713|f|dc.e:J
-FIELD	ct	f	J	lastPlayed	inferred	auto: NBT key	client:b1.3-1713|f|dc.f:J
-FIELD	ct	g	J	sizeOnDisk	inferred	auto: NBT key	client:b1.3-1713|f|dc.g:J
+FIELD	ct	e	J	time	pe	PE LevelData::time	client:b1.3-1713|f|dc.e:J
+FIELD	ct	f	J	lastPlayed	pe	PE LevelData::lastPlayed	client:b1.3-1713|f|dc.f:J
+FIELD	ct	g	J	sizeOnDisk	pe	PE LevelData::sizeOnDisk	client:b1.3-1713|f|dc.g:J
 FIELD	ct	h	Liq;	loadedPlayerTag	pe	PE LevelData.h	client:b1.3-1713|f|dc.h:Lks;
-FIELD	ct	i	I	dimension	inferred	auto: NBT key	client:b1.3-1713|f|dc.i:I
-FIELD	ct	j	Ljava/lang/String;	levelName	inferred	auto: NBT key	client:b1.3-1713|f|dc.j:Ljava/lang/String;
-FIELD	ct	k	I	version	inferred	auto: NBT key	client:b1.3-1713|f|dc.k:I
+FIELD	ct	i	I	dimension	pe	PE LevelData::dimension	client:b1.3-1713|f|dc.i:I
+FIELD	ct	j	Ljava/lang/String;	levelName	pe	PE LevelData::levelName	client:b1.3-1713|f|dc.j:Ljava/lang/String;
+FIELD	ct	k	I	storageVersion	pe	PE LevelData::storageVersion, returned by getStorageVersion	client:b1.3-1713|f|dc.k:I
 FIELD	ct	l	Z	raining	inferred	auto: NBT key	client:b1.5|f|dy.l:Z
 FIELD	ct	m	I	rainTime	inferred	auto: NBT key	client:b1.5|f|dy.m:I
 FIELD	ct	n	Z	thundering	inferred	auto: NBT key	client:b1.5|f|dy.n:Z
@@ -672,13 +672,13 @@ METHOD	ct	b	()J	getSeed	pe	PE LevelData::getSeed	client:b1.3-1713|m|dc.b()J
 METHOD	ct	c	()I	getXSpawn	pe	PE LevelData::getXSpawn	client:b1.3-1713|m|dc.c()I
 METHOD	ct	d	()I	getYSpawn	pe	PE LevelData::getYSpawn	client:b1.3-1713|m|dc.d()I
 METHOD	ct	e	()I	getZSpawn	pe	PE LevelData::getZSpawn	client:b1.3-1713|m|dc.e()I
-METHOD	ct	f	()J	getTime	inferred	auto: accessor	client:b1.3-1713|m|dc.f()J
-METHOD	ct	g	()J	getSizeOnDisk	inferred	auto: accessor	client:b1.3-1713|m|dc.g()J
-METHOD	ct	h	()I	getDimension	inferred	auto: accessor	client:b1.3-1713|m|dc.i()I
-METHOD	ct	a	(J)V	setTime	inferred	auto: accessor	client:b1.3-1713|m|dc.a(J)V
-METHOD	ct	b	(J)V	setSizeOnDisk	inferred	auto: accessor	client:b1.3-1713|m|dc.b(J)V
+METHOD	ct	f	()J	getTime	pe	PE LevelData::getTime	client:b1.3-1713|m|dc.f()J
+METHOD	ct	g	()J	getSizeOnDisk	pe	PE LevelData::getSizeOnDisk	client:b1.3-1713|m|dc.g()J
+METHOD	ct	h	()I	getDimension	pe	PE LevelData::getDimension	client:b1.3-1713|m|dc.i()I
+METHOD	ct	a	(J)V	setTime	pe	PE LevelData::setTime	client:b1.3-1713|m|dc.a(J)V
+METHOD	ct	b	(J)V	setSizeOnDisk	pe	PE LevelData::setSizeOnDisk	client:b1.3-1713|m|dc.b(J)V
 METHOD	ct	a	(III)V	setSpawn	pe	PE LevelData::setSpawn(x, y, z)	client:b1.3-1713|m|dc.a(III)V
-METHOD	ct	a	(Ljava/lang/String;)V	setLevelName	inferred	auto: accessor	client:b1.3-1713|m|dc.a(Ljava/lang/String;)V
+METHOD	ct	a	(Ljava/lang/String;)V	setLevelName	pe	PE LevelData::setLevelName	client:b1.3-1713|m|dc.a(Ljava/lang/String;)V
 METHOD	ct	i	()I	getStorageVersion	pe	PE LevelData::getStorageVersion	client:b1.3-1713|m|dc.k()I
 METHOD	ct	a	(I)V	setStorageVersion	pe	PE LevelData::setStorageVersion	client:b1.3-1713|m|dc.d(I)V
 METHOD	ct	j	()Z	isThundering	inferred	auto: accessor	client:b1.5|m|dy.m()Z
@@ -707,7 +707,7 @@ METHOD	cu	b	(Lcu;)I	access$100	inferred	javac synthetic accessor	server:b1.2_01|
 METHOD	cu	a	(Lcu;Lee;)V	access$200	inferred	javac synthetic accessor	server:b1.2_01|m|ev.a(Lev;Lhc;)V
 METHOD	cu	<clinit>	()V	<clinit>	official	kept	server:b1.2_01|m|ev.<clinit>()V
 CLASS	cv			net/minecraft/server/PendingConnection$1	inferred	anonymous inner class (javac numbering)	server:b1.2_01|c|ex
-FIELD	cv	a	Liv;	val$oginPacket	inferred	javac captured variable (name guessed from type)	server:b1.2_01|f|ex.a:Lan;
+FIELD	cv	a	Liv;	val$loginPacket	inferred	javac captured variable (name guessed from type)	server:b1.2_01|f|ex.a:Lan;
 FIELD	cv	b	Lee;	this$0	inferred	javac outer instance	server:b1.2_01|f|ex.b:Lhc;
 METHOD	cv	<init>	(Lee;Liv;)V	<init>	official	kept	server:b1.2_01|m|ex.<init>(Lhc;Lan;)V
 METHOD	cv	run	()V	run	official	kept	server:b1.2_01|m|ex.run()V
@@ -829,7 +829,7 @@ METHOD	de	a	()Lde;	getInstance	official	dev	dev:dev|m|net/minecraft/world/item/c
 METHOD	de	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/world/item/crafting/FurnaceRecipes.<init>()V
 METHOD	de	a	(ILfy;)V	addFurnaceRecipy	official	dev	dev:dev|m|net/minecraft/world/item/crafting/FurnaceRecipes.addFurnaceRecipy(ILnet/minecraft/world/item/ItemInstance;)V
 METHOD	de	a	(I)Lfy;	getResult	official	dev	dev:dev|m|net/minecraft/world/item/crafting/FurnaceRecipes.getResult(I)Lnet/minecraft/world/item/ItemInstance;
-METHOD	de	b	()Ljava/util/Map;	getRecipies	inferred	auto: accessor	client:b1.4-1507|m|dx.b()Ljava/util/Map;
+METHOD	de	b	()Ljava/util/Map;	getRecipes	pe	PE FurnaceRecipes::getRecipes	client:b1.4-1507|m|dx.b()Ljava/util/Map;
 METHOD	de	<clinit>	()V	<clinit>	official	kept	dev:dev|m|net/minecraft/world/item/crafting/FurnaceRecipes.<clinit>()V
 CLASS	df			net/minecraft/network/packet/AddLevelEntityPacket	inferred	id 71: type 1 = Lightning (like dev AddEntityPacket)	client:b1.5|c|eq
 FIELD	df	a	I	id	inferred	dev AddEntityPacket.id	client:b1.5|f|eq.a:I
@@ -955,7 +955,7 @@ METHOD	dj	b	(Llq;)Z	addEntity	official	dev	dev:dev|m|net/minecraft/world/level/L
 METHOD	dj	c	(Llq;)V	entityAdded	official	dev	dev:dev|m|net/minecraft/world/level/Level.entityAdded(Lnet/minecraft/world/entity/Entity;)V
 METHOD	dj	d	(Llq;)V	entityRemoved	official	dev	dev:dev|m|net/minecraft/world/level/Level.entityRemoved(Lnet/minecraft/world/entity/Entity;)V
 METHOD	dj	e	(Llq;)V	removeEntity	official	dev	dev:dev|m|net/minecraft/world/level/Level.removeEntity(Lnet/minecraft/world/entity/Entity;)V
-METHOD	dj	f	(Llq;)V	ensureAdded	official	dev	dev:dev|m|net/minecraft/world/level/Level.ensureAdded(Lnet/minecraft/world/entity/Entity;)V
+METHOD	dj	f	(Llq;)V	removeEntityImmediately	official	dev	dev:dev|m|net/minecraft/world/level/Level.removeEntityImmediately(Lnet/minecraft/world/entity/Entity;)V
 METHOD	dj	a	(Ljp;)V	addListener	official	dev	dev:dev|m|net/minecraft/world/level/Level.addListener(Lnet/minecraft/world/level/LevelListener;)V
 METHOD	dj	a	(Llq;Lcz;)Ljava/util/List;	getCubes	official	dev	dev:dev|m|net/minecraft/world/level/Level.getCubes(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;
 METHOD	dj	a	(F)I	getSkyDarken	official	dev	dev:dev|m|net/minecraft/world/level/Level.getSkyDarken(F)I
@@ -1010,7 +1010,7 @@ METHOD	dj	r	(III)Z	hasNeighborSignal	official	dev	dev:dev|m|net/minecraft/world/
 METHOD	dj	a	(Llq;D)Lem;	getNearestPlayer	official	dev	dev:dev|m|net/minecraft/world/level/Level.getNearestPlayer(Lnet/minecraft/world/entity/Entity;D)Lnet/minecraft/world/entity/player/Player;
 METHOD	dj	a	(DDDD)Lem;	getNearestPlayer	official	dev	dev:dev|m|net/minecraft/world/level/Level.getNearestPlayer(DDDD)Lnet/minecraft/world/entity/player/Player;
 METHOD	dj	a	(Ljava/lang/String;)Lem;	getPlayer	inferred	by name	client:b1.4-1507|m|eb.a(Ljava/lang/String;)Lfm;
-METHOD	dj	c	(IIIIII)[B	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/Level.setBlocksAndData(IIIIII[B)V
+METHOD	dj	c	(IIIIII)[B	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/Level.getBlocksAndData(IIIIII)[B
 METHOD	dj	k	()V	checkSession	pe	PE Level.cpp:2019 checkSession() { levelStorage.checkSession(); }; also dev Level.checkSession	client:b1.3-1713|m|dt.p()V
 METHOD	dj	a	(J)V	setTime	official	dev	dev:dev|m|net/minecraft/world/level/Level.setTime(J)V
 METHOD	dj	l	()J	getSeed	pe	PE getSeed	client:b1.3-1713|m|dt.q()J
@@ -1020,11 +1020,11 @@ METHOD	dj	a	(Lem;III)Z	mayInteract	official	dev	dev:dev|m|net/minecraft/world/le
 METHOD	dj	a	(Llq;B)V	broadcastEntityEvent	official	dev	dev:dev|m|net/minecraft/world/level/Level.broadcastEntityEvent(Lnet/minecraft/world/entity/Entity;B)V
 METHOD	dj	o	()Lbl;	getChunkSource	official	dev	dev:dev|m|net/minecraft/world/level/Level.getChunkSource()Lnet/minecraft/world/level/chunk/ChunkSource;
 METHOD	dj	d	(IIIII)V	tileEvent	official	dev	dev:dev|m|net/minecraft/world/level/Level.tileEvent(IIIII)V
-METHOD	dj	p	()Lom;	getLevelStorage	inferred	auto: accessor	server:b1.3-1647|m|cp.m()Lmi;
+METHOD	dj	p	()Lom;	getLevelStorage	pe	PE Level::getLevelStorage	server:b1.3-1647|m|cp.m()Lmi;
 METHOD	dj	q	()Lct;	getLevelData	pe	PE getLevelData	client:b1.3-1713|m|dt.v()Ldc;
 METHOD	dj	r	()V	updateSleepingPlayerList	pe	PE updateSleepingPlayerList	client:b1.3-1713|m|dt.w()V
 METHOD	dj	s	()V	awakenAllPlayers	pe	PE awakenAllPlayers	client:b1.3-1713|m|dt.x()V
-METHOD	dj	t	()Z	allPlayersAsleep	inferred	every player has slept long enough	client:b1.3-1713|m|dt.y()Z
+METHOD	dj	t	()Z	allPlayersSleeping	pe	PE ServerLevel::allPlayersSleeping, same body	client:b1.3-1713|m|dt.y()Z
 METHOD	dj	c	(F)F	getThunderLevel	pe	PE Level.cpp:1205/1219: same use in the cloud colour code	client:b1.5|m|et.f(F)F
 METHOD	dj	d	(F)F	getRainLevel	pe	PE Level.cpp:1205/1219: same use in the cloud colour code	client:b1.5|m|et.g(F)F
 METHOD	dj	u	()Z	isThundering	pe	PE Monster.cpp:78 level->isThundering() (commented), same use in Monster	client:b1.5|m|et.B()Z
@@ -1569,9 +1569,9 @@ FIELD	em	v	D	zCloakO	official	dev	dev:dev|f|net/minecraft/world/entity/player/Pl
 FIELD	em	w	D	xCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.xCloak:D
 FIELD	em	x	D	yCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.yCloak:D
 FIELD	em	y	D	zCloak	official	dev	dev:dev|f|net/minecraft/world/entity/player/Player.zCloak:D
-FIELD	em	z	Z	sleeping	inferred	auto: NBT key	client:b1.3-1713|f|fd.a:Z
+FIELD	em	z	Z	playerIsSleeping	pe	PE Player::playerIsSleeping, also saved as "Sleeping"	client:b1.3-1713|f|fd.a:Z
 FIELD	em	A	Lay;	bedPosition	pe	Pos set when sleeping	client:b1.3-1713|f|fd.b:Lav;
-FIELD	em	a	I	sleepTimer	inferred	auto: NBT key	client:b1.3-1713|f|fd.c:I
+FIELD	em	a	I	sleepCounter	pe	PE Player::sleepCounter, also saved as "SleepTimer"	client:b1.3-1713|f|fd.c:I
 FIELD	em	B	F	bedOffsetX	pe	set by setBedOffset	client:b1.3-1713|f|fd.x:F
 FIELD	em	C	F	bedOffsetZ	pe		client:b1.3-1713|f|fd.z:F
 FIELD	em	b	Lay;	respawnPosition	pe	SpawnX/SpawnY/SpawnZ	client:b1.4-1507|f|fm.d:Lay;
@@ -1626,7 +1626,7 @@ METHOD	em	e	(I)V	setBedOffset	pe	by bed direction	client:b1.3-1713|m|fd.e(I)V
 METHOD	em	a	(ZZZ)V	stopSleepInBed	pe	(forcefulWakeUp, updateLevelList, saveRespawnPoint)	client:b1.3-1713|m|fd.a(ZZ)V
 METHOD	em	o	()Z	checkBed	pe	bed tile still at bedPosition	client:b1.3-1713|m|fd.q()Z
 METHOD	em	a	(Ldj;Lay;)Lay;	getBedRespawnPosition	inferred	static: loads the chunks around a bed, null if the bed is gone	client:b1.4-1507|m|fm.a(Leb;Lay;)Lay;
-METHOD	em	L	()Z	isSleeping	inferred	auto: accessor	client:b1.3-1713|m|fd.K()Z
+METHOD	em	L	()Z	isSleeping	pe	PE Mob::isSleeping	client:b1.3-1713|m|fd.K()Z
 METHOD	em	M	()Z	isSleepingLongEnough	pe	sleeping && sleepTimer >= 100	client:b1.3-1713|m|fd.L()Z
 METHOD	em	a	(Ljava/lang/String;)V	displayClientMessage	pe		client:b1.3-1713|m|fd.b(Ljava/lang/String;)V
 METHOD	em	N	()Lay;	getRespawnPosition	pe		client:b1.4-1507|m|fm.P()Lay;
@@ -1730,7 +1730,7 @@ METHOD	ey	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/world/item/cra
 METHOD	ey	a	(Lfy;[Ljava/lang/Object;)V	addShapedRecipy	official	dev	dev:dev|m|net/minecraft/world/item/crafting/Recipes.addShapedRecipy(Lnet/minecraft/world/item/ItemInstance;[Ljava/lang/Object;)V
 METHOD	ey	b	(Lfy;[Ljava/lang/Object;)V	addShapelessRecipy	official	dev	dev:dev|m|net/minecraft/world/item/crafting/Recipes.addShapelessRecipy(Lnet/minecraft/world/item/ItemInstance;[Ljava/lang/Object;)V
 METHOD	ey	a	(Lhz;)Lfy;	getItemFor	official	dev	dev:dev|m|net/minecraft/world/item/crafting/Recipes.getItemFor(Lnet/minecraft/world/inventory/CraftingContainer;)Lnet/minecraft/world/item/ItemInstance;
-METHOD	ey	b	()Ljava/util/List;	getRecipies	inferred	auto: accessor	client:b1.4-1507|m|ga.b()Ljava/util/List;
+METHOD	ey	b	()Ljava/util/List;	getRecipes	pe	PE Recipes::getRecipes	client:b1.4-1507|m|ga.b()Ljava/util/List;
 METHOD	ey	<clinit>	()V	<clinit>	official	kept	dev:dev|m|net/minecraft/world/item/crafting/Recipes.<clinit>()V
 CLASS	ez			net/minecraft/world/entity/item/ItemEntity	official	dev	dev:dev|c|net/minecraft/world/entity/item/ItemEntity
 FIELD	ez	a	Lfy;	item	official	dev	dev:dev|f|net/minecraft/world/entity/item/ItemEntity.item:Lnet/minecraft/world/item/ItemInstance;
@@ -1978,9 +1978,9 @@ METHOD	fp	a	(III)F	getWalkTargetValue	official	dev	dev:dev|m|net/minecraft/world
 METHOD	fp	o	()Llq;	findAttackTarget	official	dev	dev:dev|m|net/minecraft/world/entity/PathfinderMob.findAttackTarget()Lnet/minecraft/world/entity/Entity;
 METHOD	fp	d	()Z	canSpawn	official	dev	dev:dev|m|net/minecraft/world/entity/PathfinderMob.canSpawn()Z
 METHOD	fp	C	()Z	isPathFinding	pe	PE PathfinderMob::isPathFinding	client:b1.4-1507|m|gv.E()Z
-METHOD	fp	a	(Lcb;)V	setPath	inferred	auto: accessor	client:b1.4-1507|m|gv.a(Lcm;)V
-METHOD	fp	F	()Llq;	getAttackTarget	inferred	auto: accessor	client:b1.4-1507|m|gv.F()Lpb;
-METHOD	fp	c	(Llq;)V	setAttackTarget	inferred	auto: accessor	client:b1.4-1507|m|gv.c(Lpb;)V
+METHOD	fp	a	(Lcb;)V	setPath	pe	PE PathfinderMob::setPath	client:b1.4-1507|m|gv.a(Lcm;)V
+METHOD	fp	F	()Llq;	getAttackTarget	pe	PE PathfinderMob::getAttackTarget	client:b1.4-1507|m|gv.F()Lpb;
+METHOD	fp	c	(Llq;)V	setAttackTarget	pe	PE PathfinderMob::setAttackTarget	client:b1.4-1507|m|gv.c(Lpb;)V
 CLASS	fq			util/Mth	official	dev	dev:dev|c|util/Mth
 FIELD	fq	a	[F	sin	official	dev	dev:dev|f|util/Mth.sin:[F
 METHOD	fq	<init>	()V	<init>	official	kept	dev:dev|m|util/Mth.<init>()V
@@ -2019,7 +2019,7 @@ FIELD	fr	v	Lfr;	Pigscene	official	dev	dev:dev|f|net/minecraft/world/entity/Paint
 FIELD	fr	w	Lfr;	BurningSkull	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.BurningSkull:Lnet/minecraft/world/entity/Painting$Motive;
 FIELD	fr	x	Lfr;	Skeleton	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.Skeleton:Lnet/minecraft/world/entity/Painting$Motive;
 FIELD	fr	y	Lfr;	DonkeyKong	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.DonkeyKong:Lnet/minecraft/world/entity/Painting$Motive;
-FIELD	fr	z	I	LONGEST_NAME	inferred	length of the longest motive name	client:b1.5|f|ib.z:I
+FIELD	fr	z	I	MAX_MOTIVE_NAME_LENGTH	pe	PE Motive::MAX_MOTIVE_NAME_LENGTH, "SkullAndRoses".length()	client:b1.5|f|ib.z:I
 FIELD	fr	A	Ljava/lang/String;	name	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.name:Ljava/lang/String;
 FIELD	fr	B	I	w	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.w:I
 FIELD	fr	C	I	h	official	dev	dev:dev|f|net/minecraft/world/entity/Painting$Motive.h:I
@@ -2147,7 +2147,7 @@ METHOD	fy	e	()Z	isStackedByData	official	dev	dev:dev|m|net/minecraft/world/item/
 METHOD	fy	f	()Z	isDamaged	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.isDamaged()Z
 METHOD	fy	g	()I	getDamageValue	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.getDamageValue()I
 METHOD	fy	h	()I	getAuxValue	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.getAuxValue()I
-METHOD	fy	b	(I)V	setAuxValue	inferred	auto: accessor	client:b1.6-tb3|m|iw.b(I)V
+METHOD	fy	b	(I)V	setAuxValue	pe	PE ItemInstance::setAuxValue	client:b1.6-tb3|m|iw.b(I)V
 METHOD	fy	i	()I	getMaxDamage	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.getMaxDamage()I
 METHOD	fy	a	(ILlq;)V	hurt	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.hurt(I)V
 METHOD	fy	a	(Lhl;Lem;)V	hurtEnemy	official	dev	dev:dev|m|net/minecraft/world/item/ItemInstance.hurtEnemy(Lnet/minecraft/world/entity/Mob;)V
@@ -2602,7 +2602,7 @@ METHOD	hc	a	(ILjava/util/Random;)I	getResource	official	dev	dev:dev|m|net/minecr
 METHOD	hc	a	(Ldj;IIILba;Lba;)Lnh;	clip	official	dev	dev:dev|m|net/minecraft/world/level/tile/DoorTile.clip(Lnet/minecraft/world/level/Level;IIILnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/HitResult;
 METHOD	hc	d	(I)I	getDir	official	dev	dev:dev|m|net/minecraft/world/level/tile/DoorTile.getDir(I)I
 METHOD	hc	a	(Ldj;III)Z	mayPlace	official	dev	dev:dev|m|net/minecraft/world/level/tile/DoorTile.mayPlace(Lnet/minecraft/world/level/Level;III)Z
-METHOD	hc	e	(I)Z	isOpen	inferred	data & 4, like PE TrapDoorTile::isOpen	client:b1.5|m|ki.e(I)Z
+METHOD	hc	e	(I)Z	isOpen	pe	PE DoorTile::isOpen	client:b1.5|m|ki.e(I)Z
 CLASS	hd			net/minecraft/world/level/pathfinder/BinaryHeap	official	dev	dev:dev|c|net/minecraft/world/level/pathfinder/BinaryHeap
 FIELD	hd	a	[Ld;	heap	official	dev	dev:dev|f|net/minecraft/world/level/pathfinder/BinaryHeap.heap:[Lnet/minecraft/world/level/pathfinder/Node;
 FIELD	hd	b	I	size	official	dev	dev:dev|f|net/minecraft/world/level/pathfinder/BinaryHeap.size:I
@@ -2671,7 +2671,7 @@ METHOD	hg	f	()V	markUnsaved	official	dev	dev:dev|m|net/minecraft/world/level/chu
 METHOD	hg	a	(Llq;Lcz;Ljava/util/List;)V	getEntities	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	hg	a	(Ljava/lang/Class;Lcz;Ljava/util/List;)V	getEntitiesOfClass	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	hg	a	(Z)Z	shouldSave	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.shouldSave(Z)Z
-METHOD	hg	a	([BIIIIIII)I	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.setBlocksAndData([BIIIIIII)I
+METHOD	hg	a	([BIIIIIII)I	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getBlocksAndData([BIIIIIII)I
 METHOD	hg	a	(J)Ljava/util/Random;	getRandom	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.getRandom(J)Ljava/util/Random;
 METHOD	hg	g	()Z	isEmpty	official	dev	dev:dev|m|net/minecraft/world/level/chunk/EmptyLevelChunk.isEmpty()Z
 CLASS	hh			net/minecraft/world/entity/MobCategory	official	dev	dev:dev|c|net/minecraft/world/entity/MobCategory
@@ -2742,7 +2742,7 @@ METHOD	hi	f	()V	markUnsaved	official	dev	dev:dev|m|net/minecraft/world/level/chu
 METHOD	hi	a	(Llq;Lcz;Ljava/util/List;)V	getEntities	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	hi	a	(Ljava/lang/Class;Lcz;Ljava/util/List;)V	getEntitiesOfClass	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/List;)V
 METHOD	hi	a	(Z)Z	shouldSave	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.shouldSave(Z)Z
-METHOD	hi	a	([BIIIIIII)I	setBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.setBlocksAndData([BIIIIIII)I
+METHOD	hi	a	([BIIIIIII)I	getBlocksAndData	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getBlocksAndData([BIIIIIII)I
 METHOD	hi	a	(J)Ljava/util/Random;	getRandom	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.getRandom(J)Ljava/util/Random;
 METHOD	hi	g	()Z	isEmpty	official	dev	dev:dev|m|net/minecraft/world/level/chunk/LevelChunk.isEmpty()Z
 METHOD	hi	h	()V	fixTiles	inferred	ChunkTileFixer.fix on the blocks	client:b1.4-1507|m|jg.i()V
@@ -2903,7 +2903,7 @@ METHOD	hl	Y	()V	outOfWorld	official	dev	dev:dev|m|net/minecraft/world/entity/Mob
 METHOD	hl	Z	()Lba;	getLookAngle	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.getLookAngle()Lnet/minecraft/world/phys/Vec3;
 METHOD	hl	b	(F)Lba;	getViewVector	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.getViewVector(F)Lnet/minecraft/world/phys/Vec3;
 METHOD	hl	l	()I	getMaxSpawnClusterSize	official	dev	dev:dev|m|net/minecraft/world/entity/Mob.getMaxSpawnClusterSize()I
-METHOD	hl	L	()Z	isSleeping	inferred	auto: accessor	client:b1.3-1713|m|iz.K()Z
+METHOD	hl	L	()Z	isSleeping	pe	PE Mob::isSleeping	client:b1.3-1713|m|iz.K()Z
 CLASS	hm			net/minecraft/server/MemoryUseComponent$1	inferred	anonymous inner class (javac numbering)	server:b1.2_01|c|mk
 FIELD	hm	a	Lgy;	this$0	inferred	javac outer instance	server:b1.2_01|f|mk.a:Lll;
 METHOD	hm	<init>	(Lgy;)V	<init>	official	kept	server:b1.2_01|m|mk.<init>(Lll;)V
@@ -3951,7 +3951,7 @@ FIELD	lp	f	I	zTile	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/
 FIELD	lp	g	I	lastTile	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/Arrow.lastTile:I
 FIELD	lp	h	I	lastData	pe	PE Arrow::lastData	client:b1.6-tb3|f|sg.h:I
 FIELD	lp	i	Z	inGround	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/Arrow.inGround:Z
-FIELD	lp	a	Z	player	inferred	auto: NBT key	client:b1.6-tb3|f|sg.a:Z
+FIELD	lp	a	Z	playerArrow	pe	PE Arrow::playerArrow, also saved as "player"	client:b1.6-tb3|f|sg.a:Z
 FIELD	lp	b	I	shakeTime	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/Arrow.shakeTime:I
 FIELD	lp	c	Lhl;	owner	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/Arrow.owner:Lnet/minecraft/world/entity/Mob;
 FIELD	lp	j	I	life	official	dev	dev:dev|f|net/minecraft/world/entity/projectile/Arrow.life:I
@@ -4193,7 +4193,7 @@ FIELD	ly	bk	[Lna;	diggables	official	dev	dev:dev|f|net/minecraft/world/item/Hatc
 METHOD	ly	<init>	(ILbb;)V	<init>	official	kept	dev:dev|m|net/minecraft/world/item/HatchetItem.<init>(ILnet/minecraft/world/item/Item$Tier;)V
 METHOD	ly	<clinit>	()V	<clinit>	official	kept	dev:dev|m|net/minecraft/world/item/HatchetItem.<clinit>()V
 CLASS	lz			net/minecraft/world/level/tile/FurnaceTile	official	dev	dev:dev|c|net/minecraft/world/level/tile/FurnaceTile
-FIELD	lz	a	Ljava/util/Random;	random	inferred	the Random	client:b1.6-tb3|f|sx.a:Ljava/util/Random;
+FIELD	lz	a	Ljava/util/Random;	random	pe	PE FurnaceTile::random	client:b1.6-tb3|f|sx.a:Ljava/util/Random;
 FIELD	lz	b	Z	lit	official	dev	dev:dev|f|net/minecraft/world/level/tile/FurnaceTile.lit:Z
 FIELD	lz	c	Z	noDrop	pe	PE FurnaceTile::noDrop	client:b1.6.3|f|sx.c:Z
 METHOD	lz	<init>	(IZ)V	<init>	official	kept	dev:dev|m|net/minecraft/world/level/tile/FurnaceTile.<init>(IZ)V
@@ -5395,12 +5395,12 @@ METHOD	pp	a	(Ljava/util/Random;)Ljm;	getTreeFeature	official	dev	dev:dev|m|net/m
 CLASS	pq			net/minecraft/world/level/tile/entity/SignTileEntity	official	dev	dev:dev|c|net/minecraft/world/level/tile/entity/SignTileEntity
 FIELD	pq	a	[Ljava/lang/String;	messages	official	dev	dev:dev|f|net/minecraft/world/level/tile/entity/SignTileEntity.messages:[Ljava/lang/String;
 FIELD	pq	b	I	selectedLine	official	dev	dev:dev|f|net/minecraft/world/level/tile/entity/SignTileEntity.selectedLine:I
-FIELD	pq	c	Z	editable	inferred	"just tried to change non-editable sign"	client:b1.4-1507|f|uf.c:Z
+FIELD	pq	c	Z	editable	pe	PE SignTileEntity::editable	client:b1.4-1507|f|uf.c:Z
 METHOD	pq	<init>	()V	<init>	official	kept	dev:dev|m|net/minecraft/world/level/tile/entity/SignTileEntity.<init>()V
 METHOD	pq	b	(Liq;)V	save	official	dev	dev:dev|m|net/minecraft/world/level/tile/entity/SignTileEntity.save(Lcom/mojang/nbt/CompoundTag;)V
 METHOD	pq	a	(Liq;)V	load	official	dev	dev:dev|m|net/minecraft/world/level/tile/entity/SignTileEntity.load(Lcom/mojang/nbt/CompoundTag;)V
 METHOD	pq	f	()Lgt;	getUpdatePacket	official	dev	dev:dev|m|net/minecraft/world/level/tile/entity/SignTileEntity.getUpdatePacket()Lnet/minecraft/network/packet/Packet;
-METHOD	pq	a	()Z	isEditable	inferred	returns editable	server:b1.4|m|ob.a()Z
+METHOD	pq	a	()Z	isEditable	pe	PE SignTileEntity::isEditable	server:b1.4|m|ob.a()Z
 CLASS	pr			net/minecraft/world/entity/item/Minecart	official	dev	dev:dev|c|net/minecraft/world/entity/item/Minecart
 FIELD	pr	h	[Lfy;	items	official	dev	dev:dev|f|net/minecraft/world/entity/item/Minecart.items:[Lnet/minecraft/world/item/ItemInstance;
 FIELD	pr	a	I	damage	official	dev	dev:dev|f|net/minecraft/world/entity/item/Minecart.damage:I
@@ -5516,7 +5516,7 @@ FIELD	px	a	I	nutrition	official	dev	dev:dev|f|net/minecraft/world/item/FoodItem.
 FIELD	px	bk	Z	isMeat	pe	PE FoodItem::_isMeat	client:b1.4-1507|f|uo.bi:Z
 METHOD	px	<init>	(IIZ)V	<init>	official	kept	dev:dev|m|net/minecraft/world/item/FoodItem.<init>(II)V
 METHOD	px	a	(Lfy;Ldj;Lem;)Lfy;	use	official	dev	dev:dev|m|net/minecraft/world/item/FoodItem.use(Lnet/minecraft/world/item/ItemInstance;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemInstance;
-METHOD	px	k	()I	getNutrition	inferred	auto: accessor	client:b1.4-1507|m|uo.l()I
+METHOD	px	k	()I	getNutrition	pe	PE FoodItem::getNutrition	client:b1.4-1507|m|uo.l()I
 METHOD	px	l	()Z	isMeat	pe	PE FoodItem::isMeat	client:b1.4-1507|m|uo.m()Z
 CLASS	py			net/minecraft/world/inventory/ResultSlot	official	dev	dev:dev|c|net/minecraft/world/inventory/ResultSlot
 FIELD	py	d	Lhp;	craftSlots	official	dev	dev:dev|f|net/minecraft/world/inventory/ResultSlot.craftSlots:Lnet/minecraft/world/Container;

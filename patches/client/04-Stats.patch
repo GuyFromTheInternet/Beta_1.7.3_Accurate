@@ -8,5 +8,5 @@
 -            HashSet var0 = new HashSet();
 +            HashSet<Integer> var0 = new HashSet<>();
  
-             for (Recipy var2 : Recipes.getInstance().getRecipies()) {
+             for (Recipy var2 : Recipes.getInstance().getRecipes()) {
                  var0.add(var2.getResult().id);

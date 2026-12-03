@@ -4,3 +4,12 @@
 # the client's MultiPlayerChunkCache$ChunkPos, but the server has no MultiPlayerChunkCache; linking them would force the
 # server chunk cache into net/minecraft/client/multiplayer.
 server:b1.2_01|c|mi
+# Members: the cut applies to the same member of every build of that side.
+# Found by scripts/check_bodies.py (2026-12-03). The dev jar has both methods of each pair; ProGuard kept one on each side, and the
+# cross-side step had linked the two that are left.
+#   dev getBlocksAndData copies out of the chunk (server, for BlockRegionUpdatePacket), setBlocksAndData copies into it (client)
+server:b1.2_01|m|fv.c(IIIIII)[B
+server:b1.2_01|m|me.a([BIIIIIII)I
+server:b1.2_01|m|lz.a([BIIIIIII)I
+#   dev Level.removeEntityImmediately (server), ensureAdded (client)
+server:b1.2_01|m|fv.e(Lfe;)V

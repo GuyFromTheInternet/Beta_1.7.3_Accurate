@@ -83,8 +83,57 @@ def main():
         if r.returncode != 0:
             sys.exit(f"PATCH FAILED {os.path.basename(p)} {r.stderr[:2000]}")
 
+    # names for parameters and local variables (names/locals/<side>.tsv); work/raw keeps the source as it was before
+    raw = os.path.join(ROOT, "work", "raw", side)
+    shutil.rmtree(raw, ignore_errors=True)
+    shutil.copytree(src, raw)
+    list_locals(raw, raw + ".tsv", libs + [bundled])
+    if "--raw" in sys.argv:             # for localnames.py
+        return
+    apply_locals(side, raw, src)
+
     if compile_src(side, tag, libs + [bundled], orig):
         sys.exit(1)
+
+
+def list_locals(src, tsv, cp, lenient=False):
+    """Run Locals.java: every variable of the source tree with its positions."""
+    out = os.path.join(ROOT, "work", "javabin")
+    java, cls = os.path.join(ROOT, "scripts", "java", "Locals.java"), os.path.join(out, "Locals.class")
+    if not os.path.exists(cls) or os.path.getmtime(cls) < os.path.getmtime(java):
+        os.makedirs(out, exist_ok=True)
+        run(["javac", "-d", out, java])
+    r = run(["java", "-Xmx2g", "-cp", out, "Locals", src, tsv, ";".join(cp)] + (["lenient"] if lenient else []))
+    print("locals:", r.stdout.strip())
+
+
+def apply_locals(side, raw, src):
+    """Write the names of names/locals/<side>.tsv into src. Every variable must have exactly one row."""
+    import bodies, localnames
+    texts, meths = bodies.java_tree(raw, raw + ".tsv")
+    rows = {}
+    for l in open(os.path.join(ROOT, "names", "locals", side + ".tsv"), encoding="utf-8"):
+        if not l.startswith("#"):
+            r = l.rstrip("\n").split("\t")
+            rows[tuple(r[:4])] = r[4]
+    key = localnames.keys(meths)
+    edits, missing = {}, []
+    for m in meths:
+        for v in m.vars:
+            n = rows.pop((*key[m.id], "%d:%s" % (v.index, v.name)), None)
+            if not n:
+                missing.append("%s.%s %s" % (*key[m.id][:2], v.name))
+            elif n != v.name:
+                edits.setdefault(m.file, []).extend((p, len(v.name), n) for p in [v.decl] + v.uses)
+    if missing or rows:
+        sys.exit(f"{side}: {len(missing)} variables without a name {missing[:5]}, {len(rows)} rows without a variable {list(rows)[:3]}; run localnames.py")
+    for f, es in edits.items():
+        t, out, at = texts[f], [], 0
+        for p, ln, n in sorted(es):
+            out += [t[at:p], n]
+            at = p + ln
+        open(os.path.join(src, f), "w", encoding="utf-8", newline="").write("".join(out) + t[at:])
+    print(f"{side}: {sum(len(m.vars) for m in meths)} variables named")
 
 
 def compile_src(side, tag, cp, orig):
