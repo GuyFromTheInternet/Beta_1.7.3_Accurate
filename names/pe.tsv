@@ -1,4 +1,4 @@
-# pe names: node key (build|kind|obfkey) <TAB> name <TAB> note. Written by scripts/add_names.py.
+# pe names: node key (build|kind|obfkey) <TAB> name <TAB> note. Edited by hand: see "To change a name" in HANDOFF.md.
 client:b1.3-pcgamer|m|du.c()V	setInitialSpawn	PE Level::setInitialSpawn
 client:b1.3-pcgamer|m|ea.a(Lkk;Ljava/lang/String;)Ljava/lang/String;	getUniqueLevelName	PE ChooseLevelScreen::getUniqueLevelName
 client:b1.4-1634|m|ox.a(Ljava/lang/String;IIII)V	drawWordWrap	PE Font::drawWordWrap

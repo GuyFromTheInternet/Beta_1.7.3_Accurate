@@ -1,2 +1,3 @@
-# keep bytes as they are: patches must apply, and regenerated mappings are compared byte for byte
-* -text
+# Text files are stored and checked out with LF on every system, whatever core.autocrlf says: patches must apply, and
+# regenerated mappings are compared byte for byte.
+* text=auto eol=lf

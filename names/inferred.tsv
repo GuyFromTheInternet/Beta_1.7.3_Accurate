@@ -1,4 +1,4 @@
-# inferred names: node key (build|kind|obfkey) <TAB> name <TAB> note. Written by scripts/add_names.py.
+# inferred names: node key (build|kind|obfkey) <TAB> name <TAB> note. Edited by hand: see "To change a name" in HANDOFF.md.
 client:b1.3-pcgamer|c|cf	net/minecraft/client/gamemode/DemoMode	PC Gamer demo game mode (demo.reminder)
 client:b1.3-pcgamer|c|eo	net/minecraft/client/gui/BuyGameScreen	PC Gamer demo "Purchase now!" (PE has a BuyGameScreen with the same purpose)
 client:b1.3-pcgamer|c|nl	net/minecraft/world/level/DemoLevel	PC Gamer demo level ("glacier")
