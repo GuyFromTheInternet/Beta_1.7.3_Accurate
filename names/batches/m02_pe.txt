@@ -1,0 +1,19 @@
+# Level: names from PE Level.h, matched by body
+f_828   pendingTileEntities          # added while updatingTileEntities, merged after the update loop
+f_538   addend                       # PE _addend = 1013904223 (random tick LCG)
+f_816   levelStorage                 # PE LevelStorage* const levelStorage
+f_817   levelData                    # PE LevelData levelData
+f_14    allPlayersAreSleeping        # PE allPlayersAreSleeping; set by updateSleepingPlayerList
+f_792   updatingTileEntities         # PE updatingTileEntities
+m_538   clip                         # PE clip(a, b, liquid, solidOnly)
+m_539   extinguishFire               # PE extinguishFire(x, y, z, face): offset by face, remove fire
+m_537   isSolidRenderTile            # PE isSolidRenderTile
+m_23    getSeed                      # PE getSeed
+m_24    getTime                      # PE getTime
+m_25    getSharedSpawnPos            # PE getSharedSpawnPos
+m_21    setSpawnPos                  # PE setSpawnPos(Pos)
+m_26    getLevelData                 # PE getLevelData
+m_27    updateSleepingPlayerList     # PE updateSleepingPlayerList
+m_28    awakenAllPlayers             # PE awakenAllPlayers
+m_544   levelEvent                   # PE levelEvent(type, x, y, z, data) overload without source player
+m_540   levelEvent                   # PE levelEvent(Player* source, type, x, y, z, data)

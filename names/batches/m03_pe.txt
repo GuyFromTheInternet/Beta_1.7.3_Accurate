@@ -1,0 +1,21 @@
+# Player / Mob: PE Player.h, Mob.h (matched by body)
+f_28    bedPosition                  # Pos set when sleeping
+f_29    bedOffsetX                   # set by setBedOffset
+f_30    bedOffsetY
+f_31    bedOffsetZ
+f_386   respawnPosition              # SpawnX/SpawnY/SpawnZ
+m_58    isImmobile                   # Player: dead or sleeping; Mob: dead
+m_51    setDefaultHeadHeight         # heightOffset = 1.62
+m_55    startSleepInBed              # returns BedSleepingResult
+m_56    setBedOffset                 # by bed direction
+m_54    stopSleepInBed               # (forcefulWakeUp, updateLevelList, saveRespawnPoint)
+m_57    checkBed                     # bed tile still at bedPosition
+m_52    getSleepRotation
+m_53    isSleepingLongEnough         # sleeping && sleepTimer >= 100
+m_4     displayClientMessage
+m_357   getRespawnPosition
+m_358   setRespawnPosition
+m_553   getItemInHandIcon
+m_74    playAmbientSound
+m_481   checkDespawn
+m_378   isLookingAtAnEntity

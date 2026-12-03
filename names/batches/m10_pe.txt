@@ -1,0 +1,42 @@
+# PE headers opened for this batch: RegionFile.h/.cpp, LevelStorageSource.h, LevelStorage.h, BedTile.h, DirectionalTile.h, TextBox.h
+f_48    emptyChunk              # PE RegionFile::emptyChunk: zero sector written to grow the file
+f_49    filename                # PE RegionFile::filename
+f_50    file                    # PE RegionFile::file
+f_51    offsets                 # PE RegionFile::offsets[x + z * 32]
+f_53    sectorFree              # PE RegionFile::sectorFree
+m_51    readChunk               # PE RegionFile::readChunk(x, z, ...)
+m_53    writeChunk              # PE RegionFile::writeChunk(x, z, data)
+m_54    write                   # PE RegionFile::write(sector, data)
+m_58    close                   # PE RegionFile::close
+f_89    id                      # PE LevelSummary::id
+f_90    name                    # PE LevelSummary::name
+f_91    lastPlayed              # PE LevelSummary::lastPlayed (newest first)
+f_92    sizeOnDisk              # PE LevelSummary::sizeOnDisk
+m_35    getName                 # PE LevelStorageSource::getName
+m_40    selectLevel             # PE LevelStorageSource::selectLevel(levelId, createPlayerDir)
+m_42    getLevelList            # PE LevelStorageSource::getLevelList
+m_43    clearAll                # PE LevelStorageSource::clearAll
+m_46    getDataTagFor           # PE LevelStorageSource::getDataTagFor(levelId)
+m_47    deleteLevel             # PE LevelStorageSource::deleteLevel(levelId)
+m_45    renameLevel             # PE LevelStorageSource::renameLevel(levelId, newLevelName)
+m_38    requiresConversion      # PE LevelStorageSource::requiresConversion(levelId)
+m_39    convertLevel            # PE LevelStorageSource::convertLevel(levelId, progress)
+m_19    prepareLevel            # PE LevelStorage::prepareLevel
+m_18    checkSession            # PE LevelStorage.h:35
+m_17    createChunkStorage      # PE LevelStorage::createChunkStorage(dimension)
+m_16    saveLevelData           # PE LevelStorage::saveLevelData(levelData, players)
+m_15    saveLevelData           # PE LevelStorage::saveLevelData(levelData)
+f_94    HEAD_DIRECTION_OFFSETS  # PE BedTile::HEAD_DIRECTION_OFFSETS
+m_101   setOccupied             # PE BedTile::setOccupied(level, x, y, z, occupied)
+m_102   getDirection            # PE DirectionalTile::getDirection(data)
+m_103   isHeadPiece             # PE BedTile::isHeadPiece(data)
+m_104   isOccupied              # PE BedTile::isOccupied(data)
+m_105   findStandUpPosition     # PE BedTile::findStandUpPosition(level, x, y, z, skipCount, ...)
+m_106   setShape                # PE BedTile::setShape()
+f_68    x                       # PE TextBox::x
+f_69    y                       # PE TextBox::y
+f_70    w                       # PE TextBox::w
+f_71    h                       # PE TextBox::h
+f_72    text                    # PE TextBox::text
+f_65    focused                 # PE TextBox::focused
+m_81    render                  # PE TextBox::render

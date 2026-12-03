@@ -1,0 +1,35 @@
+# Tile / Material / Item / Biome: PE Tile.h, Material.h, Item.h, Biome.h, WeighedRandom.h
+f_757   sendTileData                 # PE static bool sendTileData[]; Level.setData notifies via tileUpdated for these
+m_607   sendTileData                 # PE Tile::sendTileData() setter (commented out in PE's tile list)
+m_593   mayPlace                     # PE mayPlace(level, x, y, z, face)
+m_384   getName                      # PE Tile::getName: <descriptionId>.name translated
+m_686   popResource                  # PE popResource(level, x, y, z, itemInstance)
+f_829   bed
+f_830   web
+f_831   tallgrass
+f_755   button
+f_144   diode_off
+f_145   diode_on
+f_464   trapdoor
+f_717   neverBuildable               # PE _neverBuildable
+m_584   neverBuildable
+m_583   isSolidBlocking              # PE: neverBuildable ? false : blocksMotion()
+f_800   isAlwaysDestroyable          # PE _isAlwaysDestroyable (default true)
+m_671   notAlwaysDestroyable
+m_667   isAlwaysDestroyable
+f_767   replaceable                  # PE _replaceable
+m_620   replaceable
+m_621   isReplaceable
+f_802   coral                        # PE Material list order: ..., explosive, coral, ice, ...
+f_798   web                          # PE Material::web (cloth colour, after cake)
+f_26    bed                          # PE Item::bed
+f_27    diode                        # PE Item::diode
+f_793   shears                       # PE Item::shears
+m_354   canBeDepleted                # PE: maxDamage > 0 && !isStackedByData
+m_331   hurtEnemy
+m_330   mineBlock
+m_355   getName
+f_420   enemies                      # PE _enemies
+f_421   friendlies                   # PE _friendlies
+f_422   waterFriendlies              # PE _waterFriendlies
+f_366   randomWeight                 # PE WeighedRandomItem::randomWeight (spawn weight)

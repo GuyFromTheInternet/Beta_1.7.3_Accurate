@@ -1,0 +1,2 @@
+# ServerGameMode: md.a(IIII) is the code of dev SurvivalMode.continueDestroyBlock; b1.3 replaced it with a stop method (III)
+!m md.a(IIII)V

@@ -1,0 +1,12 @@
+# wildcard capture
+--- a/net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher.java
++++ b/net/minecraft/client/renderer/tileentity/TileEntityRenderDispatcher.java
+@@ -41,7 +41,7 @@
+     public <T extends TileEntity> TileEntityRenderer<T> getRenderer(Class<? extends TileEntity> var1) {
+         TileEntityRenderer var2 = this.renderers.get(var1);
+         if (var2 == null && var1 != TileEntity.class) {
+-            var2 = this.getRenderer(var1.getSuperclass());
++            var2 = this.getRenderer((Class<? extends TileEntity>)var1.getSuperclass());
+             this.renderers.put(var1, var2);
+         }
+ 

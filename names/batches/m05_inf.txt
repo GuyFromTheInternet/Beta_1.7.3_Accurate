@@ -1,0 +1,34 @@
+# Minecraft
+f_664   reserve                      # 10 MB freed when memory runs out
+f_110   instance                     # static Minecraft
+f_663   hasCrashed                   # set before onCrash; destroy() then skips System.exit
+f_111   cameraEntity                 # mob the view follows (the player)
+f_444   achievementPopup
+f_662   unlicensedTime               # set when login.minecraft.net rejects the session (HTTP 400)
+f_443   statsCounter
+m_514   crashed                      # marks hasCrashed and calls onCrash
+m_515   onOutOfMemory                # frees the reserve, clears caches, shows OutOfMemoryScreen
+m_513   checkSessionLater            # thread that validates the session at login.minecraft.net
+m_79    convertLevel                 # converts an old-format level, then selects it
+m_81    isGuiEnabled                 # static: GUI not hidden (F1)
+m_82    useFancyGraphics             # static
+m_83    useAmbientOcclusion          # static (PE keeps a static flag of this name)
+m_84    renderDebug                  # static: debug screen (F3) on
+m_78    handleClientCommand          # chat starting with "/": nothing handled on the client
+# Options
+f_408   GUI_SCALE_NAMES              # like RENDER_DISTANCE_NAMES / DIFFICULTY_NAMES
+f_726   FRAMERATE_LIMIT_NAMES        # performance.max/balanced/powersaver
+f_540   advancedOpengl               # saved as "advancedOpengl"
+f_727   fpsLimit                     # saved as "fpsLimit" (int replaced the dev boolean limitFramerate)
+f_47    ao                           # saved as "ao"
+f_147   keyInventory                 # key.inventory (named like keyUp, keyJump, ...)
+f_148   keyDrop
+f_149   keyChat
+f_48    hideGui                      # toggled by F1
+f_41    renderDebug                  # toggled by F3 (fps meter, debug text)
+f_43    smoothCamera                 # toggled by F8: mouse input through SmoothFloat
+f_42    wheelZoom                    # mouse wheel changes cameraZoom when set (never set in b1.7.3)
+f_44    freeCamera                   # third-person camera uses its own yaw/pitch (never set in b1.7.3)
+f_45    cameraZoom                   # changed by the wheel when wheelZoom is set
+f_46    cameraZoomO                  # unused companion of cameraZoom
+f_407   guiScale                     # saved as "guiScale"

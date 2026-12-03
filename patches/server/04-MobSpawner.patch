@@ -1,0 +1,20 @@
+# element type; lost declaration
+--- a/net/minecraft/world/level/MobSpawner.java
++++ b/net/minecraft/world/level/MobSpawner.java
+@@ -60,7 +60,7 @@
+                 label130:
+                 for (ChunkPos var10 : chunksToPoll) {
+                     Biome var11 = level.getBiomeSource().getBiome(var10);
+-                    List var12 = var11.getMobs(var40);
++                    List<Biome.MobSpawnerData> var12 = var11.getMobs(var40);
+                     if (var12 != null && !var12.isEmpty()) {
+                         int var13 = 0;
+ 
+@@ -106,6 +106,7 @@
+                                             float var32 = var29 - var36.z;
+                                             float var33 = var30 * var30 + var31 * var31 + var32 * var32;
+                                             if (!(var33 < 576.0F)) {
++                                                Mob var46;
+                                                 try {
+                                                     var46 = (Mob)var43.mobClass.getConstructor(Level.class).newInstance(level);
+                                                 } catch (Exception var34) {

@@ -1,0 +1,8 @@
+# ScrolledSelectionList (inferred)
+f_50    upId                         # id of the scroll-up button
+f_51    downId                       # id of the scroll-down button
+f_53    yDragScale                   # scroll per pixel while dragging the bar
+f_55    lastSelection                # item clicked last (double click within 250 ms)
+f_491   headerHeight                 # setRenderHeader(boolean, headerHeight)
+m_54    init                         # (buttons, upId, downId)
+m_53    buttonClicked                # scroll up/down buttons

@@ -1,0 +1,6 @@
+# Classes whose cross-side (client<->server) links are cut, with their members: copies of the same code that live
+# in different source classes.
+# server b1.2_01 'mi': package-private key class (x, z) used only by the server level's chunk cache 'ly'. Its code equals
+# the client's MultiPlayerChunkCache$ChunkPos, but the server has no MultiPlayerChunkCache; linking them would force the
+# server chunk cache into net/minecraft/client/multiplayer.
+server:b1.2_01|c|mi

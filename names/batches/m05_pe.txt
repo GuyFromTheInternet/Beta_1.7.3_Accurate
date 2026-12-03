@@ -1,0 +1,3 @@
+# Minecraft: PE Minecraft.h
+f_109   storageSource                # PE LevelStorageSource* storageSource
+m_80    getLevelSource               # PE getLevelSource()

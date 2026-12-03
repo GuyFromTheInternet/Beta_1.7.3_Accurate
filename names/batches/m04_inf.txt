@@ -1,0 +1,53 @@
+# Tile / Material / MaterialColor / Item / Biome
+f_591   goldenRail                   # descriptionId goldenRail (named like the other tile fields)
+f_592   detectorRail
+f_832   pistonStickyBase
+f_826   deadBush
+f_833   pistonBase
+f_834   pistonExtension
+f_835   pistonMovingPiece
+f_756   lockedChest
+f_594   collectStatistics            # tiles with mined statistics; cleared for bed, diode, ...
+m_507   setNotCollectStatistics
+m_506   isCollectingStatistics       # Stats creates a mined stat only when true
+m_606   init                         # called on every tile after all are constructed (FireTile sets flammability)
+m_687   setIndestructible            # setDestroyTime(-1)
+m_603   isFaceSolid                  # material at the position isSolid (LiquidTile adds the top face)
+m_649   getColor                     # colour for a data value (white by default)
+m_675   getPistonPushReaction        # material's push reaction
+f_718   grass                        # Material between air and dirt (grass colour); PE has none
+f_799   piston                       # stone colour, blocks pistons
+f_801   pushReaction                 # 0 normal, 1 destroyed by pistons, 2 blocks pistons
+m_669   destroyOnPush                # pushReaction = 1
+m_670   notPushable                  # pushReaction = 2
+m_668   getPushReaction
+f_716   color                        # MaterialColor of the material (map colour)
+f_645   colors                       # MaterialColor[16] by id
+f_646   none
+f_647   grass
+f_648   sand
+f_649   cloth
+f_650   fire
+f_651   ice
+f_652   metal
+f_653   plant
+f_654   snow
+f_655   clay
+f_656   dirt
+f_657   stone
+f_658   water
+f_659   wood
+f_660   col                          # RGB colour
+f_661   id
+f_385   cookie
+f_669   map
+m_457   getColor                     # item colour for a data value (white by default)
+m_551   inventoryTick                # (item, level, holder, slot, selected): MapItem updates its data
+m_552   onCraftedBy                  # (item, level, player)
+f_713   sky                          # Biome.sky ("Sky")
+f_562   snowCovered                  # set by setSnowCovered
+f_563   hasRain
+m_474   setNoRain
+m_472   hasSnow
+m_473   hasRain                      # !snowCovered && rain allowed
+f_365   mobClass

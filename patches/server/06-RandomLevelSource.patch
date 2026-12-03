@@ -1,0 +1,12 @@
+# int cactus count
+--- a/net/minecraft/world/level/levelgen/RandomLevelSource.java
++++ b/net/minecraft/world/level/levelgen/RandomLevelSource.java
+@@ -569,7 +569,7 @@
+             new PumpkinFeature().place(this.level, this.random, var83, var92, var103);
+         }
+ 
+-        byte var84 = 0;
++        int var84 = 0;
+         if (var6 == Biome.desert) {
+             var84 += 10;
+         }

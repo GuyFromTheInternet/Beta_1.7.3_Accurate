@@ -1,0 +1,17 @@
+# TileRenderer
+f_552   fancy                                   # static; set from options.fancyGraphics each frame
+f_846   useColor                                # renderTile applies the tile's data colour when set (ItemRenderer toggles it)
+f_847   northRotation                           # texture rotation (0-3) used by renderNorth; set for piston facings
+f_848   southRotation                           # used by renderSouth
+f_849   eastRotation                            # used by renderEast
+f_850   westRotation                            # used by renderWest
+f_851   downRotation                            # used by renderFaceDown
+f_852   upRotation                              # used by renderFaceUp
+m_6     tesselateDiodeInWorld                   # render shape 15: repeater base + torches by delay
+m_654   tesselatePistonBaseInWorld              # render shape 16; boolean = render as extended
+m_657   tesselatePistonBaseInWorldNoCulling     # noCulling + extended base (moving piece renderer)
+m_656   tesselatePistonExtensionInWorld         # render shape 17; boolean = full-length arm
+m_652   tesselatePistonExtensionInWorldNoCulling
+m_651   renderPistonArmUpDown                   # arm side quads for facings 0/1
+m_653   renderPistonArmNorthSouth               # arm side quads for facings 2/3
+m_655   renderPistonArmWestEast                 # arm side quads for facings 4/5

@@ -1,0 +1,275 @@
+# PlayerViewMap
+f_179   players                 # dev Level.players
+f_180   chunks                  # (x, z) -> ViewedChunk
+f_181   changedChunks           # chunks with changed tiles to send
+f_182   server                  # the MinecraftServer
+f_499   dimension               # dimension id of the level it serves
+f_504   viewRadius              # "Too big view radius!"
+f_228   spiralSteps             # the four directions walked when a player is added
+m_402   getLevel                # level of dimension
+m_135   broadcastChanges        # dev AbstractContainerMenu.broadcastChanges
+m_138   getChunk                # (x, z, create)
+m_136   tileChanged             # dev LevelListener.tileChanged
+m_139   addPlayer               # "Failed to add player."
+m_142   removePlayer            # opposite of addPlayer
+m_137   isInView                # chunk within viewRadius of another chunk
+m_144   playerMoved             # adds and removes chunks after 8 blocks of movement
+m_403   getViewRange            # view radius in blocks
+f_79    players                 # players that see the chunk
+f_80    x                       # chunk x
+f_81    z                       # chunk z
+f_82    pos                     # ChunkPos of x, z
+f_83    changedTiles            # up to ten packed x, y, z
+f_84    changedCount            # entries in changedTiles
+f_85    x0                      # box of the changed tiles; dev AABB.x0
+f_86    x1                      # box of the changed tiles
+f_87    y0                      # box of the changed tiles
+f_88    y1                      # box of the changed tiles
+f_89    z0                      # box of the changed tiles
+f_90    z1                      # box of the changed tiles
+m_65    addPlayer               # "Failed to add player. ... already is in chunk"
+m_67    removePlayer            # opposite of addPlayer
+m_63    tileChanged             # remembers a changed tile; dev LevelListener.tileChanged
+m_66    sendToPlayers           # packet to the players that have the chunk
+m_62    broadcastChanges        # sends one tile, a list, or a region
+m_64    sendTileEntity          # its update packet
+# TrackedEntity
+f_158   entity                  # the tracked Entity
+f_159   range                   # distance in which players are told
+f_160   updateInterval          # ticks between movement packets
+f_161   xSent                   # position last sent (x 32), named like PE sentHealth
+f_162   ySent                   # position last sent
+f_163   zSent                   # position last sent
+f_164   yRotSent                # rotation last sent (x 256 / 360)
+f_165   xRotSent                # rotation last sent
+f_166   xdSent                  # motion last sent
+f_167   ydSent                  # motion last sent
+f_168   zdSent                  # motion last sent
+f_169   tickCount               # dev vocabulary
+f_172   xScan                   # position when the viewers were last updated
+f_173   yScan                   # position when the viewers were last updated
+f_174   zScan                   # position when the viewers were last updated
+f_175   scanned                 # xScan, yScan, zScan are set
+f_176   sendMotion              # SetEntityMotionPacket is sent for it
+f_503   ticksSinceTeleport      # a TeleportEntityPacket is sent after 400
+f_170   moved                   # moved 4 blocks since the last scan
+f_171   viewers                 # players that know the entity
+m_128   tick                    # sends what changed
+m_129   sendToViewers           # packet to viewers
+m_133   sendToViewersAndSelf    # and to the entity when it is a player
+m_126   sendRemove              # RemoveEntityPacket to viewers
+m_127   removeViewer            # drops a player, without a packet
+m_131   updateViewer            # adds or removes one player by distance
+m_132   updateViewers           # updateViewer for each player
+m_130   getAddPacket            # "Don't know how to add "
+m_134   stopViewing             # drops a player and sends it a RemoveEntityPacket
+f_482   xa                      # AddEntityPacket: motion x 8000; dev SetEntityMotionPacket.xa
+f_483   ya                      # dev SetEntityMotionPacket.ya
+f_484   za                      # dev SetEntityMotionPacket.za
+# EntityTracker
+f_154   entities                # every TrackedEntity
+f_155   entityMap               # entity id -> TrackedEntity
+f_156   server                  # the MinecraftServer
+f_157   maxRange                # view range of the players
+f_498   dimension               # dimension id of the level it serves
+m_119   addEntity               # picks range and interval by entity class; dev Level.addEntity
+m_120   addEntity               # (entity, range, interval)
+m_121   addEntity               # (entity, range, interval, sendMotion)
+m_124   removeEntity            # dev Level.removeEntity
+m_118   tick                    # ticks every TrackedEntity
+m_122   sendToViewers           # packet to the viewers of an entity
+m_125   sendToViewersAndSelf    # packet to the viewers and the entity itself
+m_123   removeViewer            # player stops seeing every entity
+# ServerPlayer
+f_117   packetListener          # PlayerPacketListener; dev Connection.packetListener
+f_121   server                  # the MinecraftServer
+f_126   gameMode                # dev Minecraft.gameMode
+f_127   xView                   # position for which the PlayerViewMap last chose chunks
+f_128   zView                   # position for which the PlayerViewMap last chose chunks
+f_129   chunksToSend            # chunks in view whose data was not sent yet
+f_118   visibleChunks           # chunks the client was told about (ChunkVisibilityPacket)
+f_123   joinProtection          # 60 ticks after joining in which nothing hurts
+f_124   sentEquipment           # last equipment sent, named like PE sentHealth
+f_120   noSlotUpdates           # set while the client's own click is being handled
+m_88    initMenu                # makes the player listen to its own container menu
+m_85    getEquipment            # (slot): hand, then armor
+m_288   isPvpOn                 # Player: whether players can hurt it; server property pvp
+m_89    playerTick              # tick of the player itself, run for each move packet
+m_86    sendTileEntity          # its update packet
+m_87    checkPlayerFallDamage   # calls the normal checkFallDamage with the moved distance
+m_395   refreshContainer        # refreshContainer(menu, menu.getItems())
+m_393   getItems                # AbstractContainerMenu: the items of all slots
+m_82    sendCarried             # ContainerSetSlotPacket(-1, -1, carried)
+m_175   setInput                # values of an InputPacket
+m_408   leaveAll                # leaves the vehicle, throws off the rider, gets out of bed
+m_409   resetSentHealth         # forces the health to be sent again
+# ServerGameMode (dev SurvivalMode / GameMode vocabulary)
+f_505   level                   # the ServerLevel
+f_204   player                  # the Player
+f_207   destroyProgress         # dev SurvivalMode.destroyProgress; only set to zero
+f_229   destroyStart            # tickCount when digging began
+f_230   xDestroyBlock           # dev SurvivalMode.xDestroyBlock
+f_231   yDestroyBlock           # dev SurvivalMode.yDestroyBlock
+f_232   zDestroyBlock           # dev SurvivalMode.zDestroyBlock
+f_233   tickCount               # dev vocabulary
+f_234   finishing               # client finished early: keep digging until the tile would break
+f_235   xFinish                 # tile being finished
+f_236   yFinish                 # tile being finished
+f_237   zFinish                 # tile being finished
+f_238   finishStart             # destroyStart of the tile being finished
+m_195   tick                    # dev GameMode.tick
+m_159   startDestroyBlock       # dev GameMode.startDestroyBlock
+m_160   stopDestroyBlock        # dev GameMode.stopDestroyBlock
+m_163   removeTile              # sets the tile to 0 and calls Tile.destroy
+m_164   destroyBlock            # dev GameMode.destroyBlock
+m_161   useItem                 # dev GameMode.useItem
+m_162   useItemOn               # dev GameMode.useItemOn
+# PlayerPacketListener
+f_186   logger                  # the Logger
+f_187   connection              # the Connection; dev vocabulary
+f_188   disconnected            # dev Connection.disconnected
+f_189   server                  # the MinecraftServer
+f_190   player                  # the ServerPlayer
+f_223   tickCount               # compared with sentTick; never counted up in b1.7.3
+f_224   sentTick                # tickCount when a packet was last sent
+f_490   floatingTicks           # "was kicked for floating too long!"
+f_225   gotMove                 # a move packet came since the last tick
+f_192   xLast                   # last accepted position
+f_193   yLast                   # last accepted position
+f_194   zLast                   # last accepted position
+f_195   positionAccepted        # false until the client confirms a position the server set
+f_196   rejectedClicks          # container id -> click id that still has to be acknowledged
+m_148   tick                    # ticks the connection, keeps it alive
+m_150   disconnect              # sends a DisconnectPacket and removes the player
+m_56    handleInput             # InputPacket; named like the other handlers
+m_149   setPosition             # moves the player and sends the position
+m_152   send                    # dev Connection.send
+m_153   handleCommand           # chat that starts with "/"
+m_151   countDelayedPackets     # dev Connection.countDelayedPackets
+m_301   isServer                # PacketListener: true in the server's listeners
+m_373   wakeThreads             # Connection: interrupts the read and write threads
+# PendingConnection
+f_136   logger                  # the Logger
+f_139   random                  # for the server id
+f_137   connection              # the Connection
+f_138   done                    # logged in or disconnected
+f_140   server                  # the MinecraftServer
+f_141   tickCount               # "Took too long to log in" at 600
+f_142   userName                # from the LoginPacket
+f_143   acceptedLogin           # LoginPacket whose name was verified
+f_144   serverId                # "&serverId="
+m_93    tick                    # handles acceptedLogin, else ticks the connection
+m_96    disconnect              # "Disconnecting "
+m_98    acceptLogin             # creates the player; " logged in with entity id "
+m_97    getDescription          # user name and address for the log
+# ConnectionAcceptor
+f_107   logger                  # the Logger
+f_110   serverSocket            # the ServerSocket
+f_111   listenThread            # "Listen thread"
+f_108   running                 # loop condition of the thread
+f_112   connectionCount         # "Connection #"
+f_113   pending                 # PendingConnection list
+f_114   playerListeners         # PlayerPacketListener list
+f_109   server                  # the MinecraftServer
+m_79    addPlayer               # adds a PlayerPacketListener
+m_78    addPending              # "Got null pendingconnection!"
+m_75    tick                    # ticks both lists
+# ServerPlayers
+f_494   viewMaps                # PlayerViewMap per dimension
+f_153   playerIO                # PE getPlayerIO
+f_222   whiteListOn             # property white-list
+m_398   updateViewMap           # removes the player from the view maps, adds it to that of its dimension
+m_105   getViewRange            # PlayerViewMap.getViewRange
+m_397   getViewMap              # by dimension
+m_106   login                   # (connection, name): "You are banned from this server!"
+m_107   sendToAll               # packet to every player
+m_404   sendToAll               # packet to every player in a dimension
+m_108   getNames                # "Connected players: "
+m_182   mayJoin                 # white-list off, or op, or on the white-list
+m_116   sendToOps               # chat line to every op
+m_181   reloadWhiteList         # console command whitelist reload
+m_399   sendLevelState          # time, and rain if it rains
+m_410   refresh                 # sends the inventory menu and the health again
+# PlayerIO
+m_178   load                    # reads a player's file
+m_177   save                    # writes a player's file
+# ServerLevel
+f_131   chunkCache              # the ServerLevelChunkCache
+f_132   mayEditSpawn            # set while an op, or anyone outside the overworld, acts
+f_133   noSave                  # console command save-off
+f_134   server                  # the MinecraftServer
+f_135   entityMap               # entity id -> Entity
+m_91    forceTick               # tick without the spawn-animals and rider checks
+m_92    getTileEntities         # inside a box
+m_90    getEntity               # by entity id
+m_283   addLevelEntity          # Level: adds to the Level's own list (LevelEntity)
+# ServerLevelChunkCache
+f_197   toDrop                  # chunk positions to unload
+f_198   emptyChunk              # an EmptyLevelChunk; dev vocabulary
+f_199   source                  # the generator
+f_200   storage                 # the ChunkStorage
+f_496   autoCreate              # getChunk creates missing chunks (set while a portal is searched)
+f_201   chunkMap                # position -> chunk
+f_202   chunks                  # every loaded chunk
+f_203   level                   # the ServerLevel
+m_156   drop                    # marks a chunk for unloading unless it is near the spawn
+m_157   load                    # from storage
+m_154   saveEntities            # dev ChunkStorage.saveEntities
+m_155   save                    # dev ChunkStorage.save
+# ServerLevelListener
+f_130   server                  # the MinecraftServer
+f_491   level                   # the ServerLevel
+# TickListener, PlayerNameList
+m_81    tick                    # called every server tick
+f_214   server                  # the MinecraftServer
+f_215   tickCount               # the list is refreshed every 20
+# ServerProperties
+f_102   logger                  # the Logger
+f_103   properties              # java.util.Properties
+f_104   file                    # server.properties
+m_70    generate                # "Generating new properties file"
+m_74    save                    # "Failed to save "
+m_72    getString               # (key, default)
+m_71    getInt                  # (key, default)
+m_73    getBoolean              # (key, default)
+m_189   setBoolean              # (key, value)
+# ServerCommandHandler
+f_226   logger                  # the Logger
+f_227   server                  # the MinecraftServer
+m_190   handle                  # runs one QueuedCommand
+m_194   sendHelp                # command help
+m_192   logCommand              # tells the ops and the log: (issuer name, text)
+f_91    command                 # text of the QueuedCommand
+f_92    issuer                  # its CommandIssuer
+# ServerWindow
+f_146   logger                  # the Logger
+f_147   server                  # the MinecraftServer
+m_102   open                    # builds the "Minecraft server" frame
+m_100   createStatsPanel        # border "Stats"
+m_103   createPlayerPanel       # border "Players"
+m_104   createLogPanel          # border "Log and chat"
+# MemoryUseComponent
+f_183   values                  # last 256 percentages
+f_184   valueCount              # next position in values
+f_185   texts                   # "Memory use: ", "Threads: "
+m_146   update                  # every 500 ms
+# LogAreaHandler, LogFormatter, ServerLogger
+f_99    lineLengths             # length of each of the last 1024 entries
+f_100   line                    # next position in lineLengths
+f_98    formatter               # the Formatter
+f_101   textArea                # the JTextArea
+f_178   dateFormat              # yyyy-MM-dd HH:mm:ss
+f_145   logger                  # the Logger
+m_99    init                    # console and server.log handlers
+# MinecraftServer
+f_217   progressText            # what is being prepared
+f_220   tickListeners           # TickListener list
+m_172   clearProgress           # sets the text to null and the percent to 0
+m_173   saveLevels              # "Saving chunks"
+m_174   shutDown                # "Stopping server"
+m_165   stop                    # running = false
+m_167   queueCommand            # adds to pendingCommands
+m_170   runCommands             # handles pendingCommands
+m_166   addTickListener         # adds to tickListeners
+# ChunkPos
+m_60    hashCode                # static: the int that hashCode() returns for (x, z)

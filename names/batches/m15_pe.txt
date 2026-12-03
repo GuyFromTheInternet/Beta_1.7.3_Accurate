@@ -1,0 +1,9 @@
+# PE files read: LevelStorage.h, Inventory.h, StoneSlabTile.h, TorchTile.h, Level.h, ChooseLevelScreen.cpp, Font.h
+m_50    closeAll                # PE LevelStorage::closeAll; McRegionLevelStorage closes its region files
+m_64    getSelectionSize        # PE Inventory::getSelectionSize
+f_4     SLAB_NAMES              # PE StoneSlabTile::SLAB_NAMES
+m_119   isConnection            # PE TorchTile::isConnection: solid tile or fence
+m_52    setInitialSpawn         # PE Level::setInitialSpawn
+m_53    getUniqueLevelName      # PE ChooseLevelScreen::getUniqueLevelName
+m_60    drawWordWrap            # PE Font::drawWordWrap
+f_63    name                    # PE LocalPlayer.h:64 stat.name

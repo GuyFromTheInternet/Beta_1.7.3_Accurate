@@ -1,0 +1,4 @@
+# Dev-jar classes that ProGuard stripped from public b1.2_02 (unused there) and that come back in later builds.
+# Pos: same fields (3 ints) and the same members with identical instruction counts: <init>() 3, <init>(III) 12,
+# equals 27, hashCode 13, compareTo 28.
+c net/minecraft/Pos av

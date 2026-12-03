@@ -1,0 +1,10 @@
+# game files, downloads and everything scripts/regenerate.py produces from them
+*.jar
+*.class
+/jars/
+/libs/
+/tools/
+/src/
+/build/
+/work/
+__pycache__/

@@ -1,0 +1,2 @@
+client/gui/GuiComponent_1  net/minecraft/client/gui/TextBox              # PE TextBox: id, x, y, w, h, text, focused; '_' cursor
+unnamed/Class_1            net/minecraft/client/gui/ScrolledSelectionList   # PE ScrolledSelectionList: abstract getNumberOfItems/selectItem/isSelectedItem/renderItem, /gui/background.png hole

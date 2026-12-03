@@ -1,0 +1,120 @@
+# classes named from what the code does (2011 dev style)
+User_1                  net/minecraft/client/DemoUser                       # PC Gamer demo: name "DemoUser"
+SurvivalMode_1          net/minecraft/client/gamemode/DemoMode              # PC Gamer demo game mode (demo.reminder)
+GuiComponent_2          net/minecraft/client/gui/GuiParticles               # draws /gui/particles.png particles over GUIs
+Class_40                net/minecraft/client/gui/GuiParticle                # one GUI particle (position, velocity, colour)
+GuiComponent_3          net/minecraft/client/gui/AchievementPopup           # achievement.get toast (and the unlicensed-copy notice)
+Screen_1                net/minecraft/client/gui/CreateWorldScreen          # selectWorld.create
+Screen_2                net/minecraft/client/gui/RenameWorldScreen          # selectWorld.renameTitle
+Screen_3                net/minecraft/client/gui/VideoSettingsScreen        # options.videoTitle
+Screen_4                net/minecraft/client/gui/BuyGameScreen              # PC Gamer demo "Purchase now!" (PE has a BuyGameScreen with the same purpose)
+Screen_5                net/minecraft/client/gui/SupplyCrateScreen          # b1.4 "Steve Co. Supply Crate" store screen
+Screen_6                net/minecraft/client/gui/StatsScreen                # gui.stats
+Screen_6$Inner_7        $StatisticsList                                     # base list of the stats screen
+Screen_6$Inner_8        $GeneralStatisticsList                              # stat.generalButton list
+Screen_6$Inner_6        $BlockStatisticsList                                # stat.mined column
+Screen_6$Inner_14       $ItemStatisticsList                                 # stat.depleted column
+Screen_7                net/minecraft/client/gui/AchievementScreen          # "Achievements", achievement/bg.png
+Screen_8                net/minecraft/client/gui/OutOfMemoryScreen          # "Out of memory!"
+SelectWorldScreen$Inner_2  $WorldSelectionList                              # list of worlds
+TexturePackSelectScreen$Inner_1  $TexturePackList                           # list of texture packs
+Model_1                 net/minecraft/client/model/WolfModel                # model of the wolf (/mob/wolf.png)
+MobRenderer_1           net/minecraft/client/renderer/entity/WolfRenderer   # renderer for the wolf
+Animal_1                net/minecraft/world/entity/animal/Wolf              # /mob/wolf.png, Angry/Sitting/Owner
+Particle_1              net/minecraft/client/particle/HeartParticle         # addParticle "heart"
+Particle_2              net/minecraft/client/particle/FootstepParticle      # addParticle "footstep"
+Particle_3              net/minecraft/client/particle/SnowShovelParticle    # addParticle "snowshovel"
+Entity_1                net/minecraft/world/entity/GlobalEntity             # abstract entity kept in the level's global list (lightning)
+Entity_2                net/minecraft/world/entity/LightningBolt            # ambient.weather.thunder
+EntityRenderer_1        net/minecraft/client/renderer/entity/LightningBoltRenderer
+TileEntityRenderer_1    net/minecraft/client/renderer/tileentity/PistonPieceRenderer   # renders the moving piston piece
+TileEntity_2            net/minecraft/world/level/tile/entity/PistonPieceTileEntity    # blockId, blockData, facing, progress, extending
+Tile_8                  net/minecraft/world/level/tile/PistonBaseTile       # pistonBase / pistonStickyBase
+Tile_7                  net/minecraft/world/level/tile/PistonExtensionTile  # id 34, the extended piston head
+EntityTile_2            net/minecraft/world/level/tile/PistonMovingPieceTile   # id 36, holds a PistonPieceTileEntity
+TileItem_3              net/minecraft/world/item/PistonTileItem             # item for both piston bases (aux value 7)
+Tile_2                  net/minecraft/world/level/tile/DiodeTile            # descriptionId diode (ids 93/94)
+RailTile_1              net/minecraft/world/level/tile/DetectorRailTile     # descriptionId detectorRail
+Bush_1                  net/minecraft/world/level/tile/DeadBush             # id 32, descriptionId deadbush (named like TallGrass)
+EntityTile_1            net/minecraft/world/level/tile/RecordPlayerTile     # Tile.recordPlayer (id 84)
+TileEntity_1            net/minecraft/world/level/tile/entity/RecordPlayerTileEntity   # saves "Record"
+FoodItem_1              net/minecraft/world/item/StackableFoodItem          # food with its own max stack size (cookie)
+Item_3                  net/minecraft/world/item/MapItem                    # descriptionId map
+Material_3              net/minecraft/world/level/material/PortalMaterial   # only Material.portal uses it
+Biome_1                 net/minecraft/world/level/biome/SkyBiome            # setName("Sky")
+Dimension_1             net/minecraft/world/level/dimension/SkyDimension    # Dimension.getNew(1)
+Feature_2               net/minecraft/world/level/levelgen/feature/DeadBushFeature   # places Tile deadbush
+Class_2                 net/minecraft/world/level/storage/ChunkFile         # an old-format chunk file c.<x>.<z>.dat being converted
+Class_4                 net/minecraft/world/level/storage/DirectoryLevelStorage   # level in a folder: level.dat, players/, data/, session.lock (PE: ExternalFileLevelStorage)
+Class_8                 net/minecraft/world/level/storage/McRegionLevelStorage    # DirectoryLevelStorage with McRegion chunk storage
+Class_11                net/minecraft/world/level/storage/DirectoryLevelStorageSource   # getName "Old Format" (PE: ExternalFileLevelStorageSource)
+Class_61                net/minecraft/world/level/storage/McRegionLevelStorageSource    # getName "Scaevolus' McRegion"
+Class_61$Inner_11       $ChunkFilter                                        # c.<x>.<z>.dat files
+Class_61$Inner_16       $FolderFilter                                       # 1-2 character base-36 folders
+Class_6                 net/minecraft/world/level/chunk/storage/McRegionChunkStorage   # ChunkStorage on region files
+Class_9$Inner_10        $ChunkBuffer                                        # ByteArrayOutputStream written back to the region
+Class_10                net/minecraft/world/level/storage/RegionFileCache   # region/r.<x>.<z>.mcr files
+Class_34                net/minecraft/stats/AchievementMap                  # /achievement/map.txt id -> name
+Class_37                net/minecraft/locale/I18n                           # static get(key) / get(key, args) via Language
+Class_38                net/minecraft/stats/Achievements                    # b1.4 achievement list (achievement.openInventory...)
+Class_39                net/minecraft/stats/Stats                           # stat.useItem, stat.breakItem, ...
+Class_41                net/minecraft/stats/Stat                            # "Duplicate stat id"
+Class_62                net/minecraft/stats/GeneralStat                     # adds itself to the general stats list
+Class_63                net/minecraft/stats/Achievement                     # achievement.<id>.desc
+Class_64                net/minecraft/stats/ItemStat                        # stat with an item id
+Interface_8             net/minecraft/stats/StatFormatter                   # formats a stat value
+Interface_7             net/minecraft/stats/DescriptionFormatter            # formats an achievement description
+Class_42                net/minecraft/stats/StatsCounter                    # client stats values, stats_<user>.dat
+Class_45                net/minecraft/stats/StatsSyncher                    # named in its own messages ("StatsSyncher is busy!")
+Class_46                net/minecraft/stats/Achievements                    # b1.5+ achievement list
+Class_48                net/minecraft/stats/MD5String                       # salted MD5 hex for stats files
+Class_53                net/minecraft/world/level/material/MaterialColor    # map colours passed to every Material
+Class_54                net/minecraft/world/level/saveddata/SavedDataStorage   # data/<id>.dat, idcounts
+Class_55                net/minecraft/world/level/saveddata/SavedData       # base of saved data objects
+Class_57                net/minecraft/world/level/saveddata/MapItemSavedData   # dimension, xCenter, zCenter, scale, colors
+Class_58                net/minecraft/client/renderer/MapRenderer           # /misc/mapicons.png
+Class_56                net/minecraft/world/level/WaterColor                # set from /misc/watercolor.png (like GrassColor/FoliageColor)
+Class_59                net/minecraft/world/level/levelgen/SkyLevelSource   # chunk generator of the sky dimension
+Class_60                net/minecraft/world/level/chunk/ServerChunkCache    # gatherStats "ServerChunkCache: "
+Class_44                net/minecraft/world/level/chunk/ChunkTileFixer      # zeroes unknown tile ids in loaded chunks
+Packet_1                net/minecraft/network/packet/UseBedPacket           # id 17: entity, action 0 = sleep in bed at x,y,z
+Packet_2                net/minecraft/network/packet/PlayerInputPacket      # id 27: strafe/forward/pitch/yaw/jump/sneak
+Packet_3                net/minecraft/network/packet/GameEventPacket        # id 70: tile.bed.notValid, rain start/stop
+Packet_4                net/minecraft/network/packet/AddGlobalEntityPacket  # id 71: lightning bolt
+Packet_5                net/minecraft/network/packet/AwardStatPacket        # id 200
+Packet_6                net/minecraft/network/packet/ComplexItemDataPacket  # id 131: item type, item id, data bytes (maps)
+Item_2                  net/minecraft/world/item/ComplexItem                # base of items whose data is sent separately (maps)
+Packet$Inner_3          $PacketStatistics                                   # per-id count and size
+Level_2                 net/minecraft/world/level/DemoLevel                 # PC Gamer demo level ("glacier")
+Class_15                net/minecraft/server/ServerCommand                  # command text + its source
+Class_16                net/minecraft/server/PlayerDataStorage              # b1.2 server players/<name>.dat
+Interface_6             net/minecraft/world/level/storage/PlayerIO          # save(Player)/load(Player)
+Class_17                net/minecraft/server/GuiLogOutputHandler            # logging Handler that writes to the GUI log area
+Class_18                net/minecraft/server/ServerProperties               # server.properties
+Class_19                net/minecraft/server/ServerConnectionListener       # "Listen thread"; hands sockets to pending connections
+PacketListener_1        net/minecraft/server/PendingConnection              # named in ServerConnectionListener's log ("Got null pendingconnection!"); login handshake
+PacketListener_2        net/minecraft/server/PlayerConnection               # server side of a logged-in player's connection (cf. ClientConnection)
+Class_20                net/minecraft/server/ServerLevelListener            # LevelListener that forwards level events to players
+Class_22                net/minecraft/server/ServerLogger                   # sets up console + server.log handlers
+Class_23                net/minecraft/server/ServerGui                      # "Minecraft server" window
+Class_24                net/minecraft/server/PlayerList                     # players, bans, ops, white-list
+Class_25                net/minecraft/server/EntityTracker                  # "Entity is already tracked!"
+Class_26                net/minecraft/server/TrackedEntity                  # one tracked entity: sends add/move packets
+Class_27                net/minecraft/server/LogFormatter                   # yyyy-MM-dd HH:mm:ss [LEVEL]
+Class_28                net/minecraft/server/PlayerChunkMap                 # "Too big view radius!"
+Class_28$Inner_12       $PlayerChunk                                        # players watching one chunk
+Class_29                net/minecraft/server/StatsComponent                 # "Memory use: "
+Class_31                net/minecraft/server/ServerPlayerGameMode           # server-side digging/using for one player
+Class_32                net/minecraft/server/PlayerListComponent            # JList of player names
+Interface_4             net/minecraft/server/Tickable                       # tick()
+Class_33                net/minecraft/server/ServerCommandHandler           # help, list, stop, save-all, ...
+Interface_5             net/minecraft/server/CommandSource                  # sendMessage(String), getName()
+MinecraftServer$Inner_4  $ServerWindowAdapter                               # stops the server when the GUI window closes
+MinecraftServer$Inner_5  $ConvertProgressListener                           # "Converting... "
+Level_1                 net/minecraft/server/ServerLevel                    # server's Level (EntityTracker, chunk map)
+Level_3                 net/minecraft/server/DerivedServerLevel             # a ServerLevel sharing another one's data (b1.6+ nether)
+Player_1                net/minecraft/server/ServerPlayer                   # server-side player
+Class_30                net/minecraft/server/ServerLevelChunkCache          # ServerLevel's chunk cache (drops chunks no player sees)
+Slot_1                  net/minecraft/world/inventory/FurnaceResultSlot     # awards achievements when taking iron ingots / cooked fish
+Class_47                argo/jdom/JsonStringNodeBuilder                     # older Argo: builds aJsonString(value)
+Class_49                argo/jdom/JsonNumberNodeBuilder                     # older Argo: builds aJsonNumber(value)

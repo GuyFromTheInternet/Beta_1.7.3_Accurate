@@ -1,0 +1,119 @@
+# b1.7.3
+m_98    clearPool               # empties the pool; dev AABB.resetPool only rewinds it
+m_97    clearPool               # empties the pool; dev Vec3.resetPool only rewinds it
+m_111   getDataPacket           # DataItem: ItemDataPacket to send, or null
+m_94    checkPressed            # dev PressurePlateTile.checkPressed, for minecarts
+f_90    random                  # dev ChestTile.random
+f_91    dataDir                 # "data"
+m_63    loadPlayerTag           # players/<name>.dat
+m_110   containsAnyTile         # like dev containsAnyLiquid, for any tile
+m_112   getTopMotionBlock       # highest tile whose material blocks motion
+m_120   setTimeAndMoveTicks     # sets the time and shifts the waiting ticks with it
+m_114   getData                 # bytes of an ItemDataPacket for a player
+m_115   getData                 # markers when due, else a changed column
+f_94    sentMarkers             # marker bytes last sent
+f_92    portalTime              # dev LocalPlayer.portalTime
+m_99    setRecording            # opposite of dev dropRecording
+m_49    closeStorage            # levelStorage.closeAll
+m_48    respawn                 # empty; stands after swing like dev Player.respawn
+f_70    editable                # "just tried to change non-editable sign"
+m_121   setEditable             # sets editable
+m_65    isEditable              # returns editable
+# b1.4 statistics
+f_59    x                       # position on the achievement screen
+f_60    y                       # position on the achievement screen
+f_61    title                   # first line
+f_62    text                    # second line
+f_52    achievements            # every Achievement
+f_53    openInventory           # id string
+f_54    mineWood                # id string
+f_55    buildWorkBench          # id string
+f_51    decimalFormat           # DecimalFormat("########0.00")
+f_69    decimalFormat           # DecimalFormat("########0.00")
+f_64    mapId                   # AchievementIds entry
+f_56    general                 # stats that are neither achievement nor ItemStat
+f_57    blockStats              # ItemStats with a tile id
+f_58    itemStats               # other ItemStats
+m_58    register                # "Duplicate stat id: "
+f_67    unsent                  # unused first map, where b1.5 has unsent
+f_68    totals                  # count of each stat
+# PC Gamer demo
+f_44    imageWidth              # dev AbstractContainerScreen.imageWidth
+f_45    imageHeight             # dev AbstractContainerScreen.imageHeight
+f_46    link                    # url under the mouse, opened on a click
+f_47    day                     # "The demo is over (day "
+m_55    renderBg                # dev AbstractContainerScreen.renderBg
+f_50    SEED                    # "glacier".hashCode()
+f_40    demoOver                # after time 120500
+f_41    reminderTicks           # ticks since the last demo.reminder
+m_51    showReminder            # demo.reminder
+f_42    multiplayerButton       # switched off when offline
+f_43    resetDemoButton         # "Reset demo world"
+m_54    getDemoWorld            # LevelSummary with id "Demo"
+f_48    exactWidth              # before rounding up
+f_49    exactHeight             # before rounding up
+# b1.4 store
+f_65    imageWidth              # dev AbstractContainerScreen.imageWidth
+f_66    imageHeight             # dev AbstractContainerScreen.imageHeight
+m_61    renderBg                # dev AbstractContainerScreen.renderBg
+m_62    renderLabels            # dev AbstractContainerScreen.renderLabels
+m_56    openSupplyCrate         # opens the SupplyCrateScreen
+m_59    isFullChest             # dev ChestTile.isFullChest
+# other client builds
+f_86    flushNeeded             # the write thread flushes the stream when set
+f_88    tileBoxes               # filled by Tile.addAABBs
+m_103   isInsideTile            # one of the tile's boxes touches the entity
+f_84    tileBoxes               # filled by Tile.addAABBs
+f_89    decimalFormat           # unused DecimalFormat
+m_66    moveItemTo              # (item, first slot, last slot)
+m_57    isResultSlot            # true in ResultSlot and FurnaceResultSlot; PE BaseContainerMenu::isResultSlot
+f_106   deadBush                # null, between ids 31 and 33: the trailer server has no dead bush
+# servers before b1.7.3
+f_36    level                   # the only ServerLevel
+f_37    entityTracker           # the only EntityTracker
+f_38    pvp                     # property pvp
+m_45    logCommand              # (issuer name, text) to the ops and the log
+m_47    parseInt                # (text, default)
+m_123   handleBlockRegionUpdate # dev PacketListener.handleBlockRegionUpdate
+f_14    logger                  # the Logger
+f_15    dir                     # players folder
+m_23    save                    # writes <name>.dat through _tmp_.dat
+m_24    load                    # reads <name>.dat
+f_27    tickCount               # a KeepAlivePacket every 20
+f_95    viewRadius              # "Too big view radius!"
+m_40    getViewRange            # 144: ten chunks in blocks, less one
+f_100   xLast                   # dev ChunkCache.xLast
+f_101   zLast                   # dev ChunkCache.zLast
+f_102   chunks                  # dev ChunkCache.chunks
+f_103   last                    # dev ChunkCache.last
+f_104   xCenter                 # dev ChunkCache.xCenter
+f_105   zCenter                 # dev ChunkCache.yCenter, which is the z coordinate
+m_122   fits                    # dev ChunkCache.fits
+f_28    level                   # the Level
+f_96    level                   # the ServerLevel
+f_97    level                   # the Level
+f_29    oDestroyProgress        # dev SurvivalMode.oDestroyProgress
+f_30    destroyDelay            # dev SurvivalMode.destroyDelay
+f_31    destroyTicks            # dev SurvivalMode.destroyTicks
+f_32    xDestroyBlock           # dev SurvivalMode.xDestroyBlock
+f_33    yDestroyBlock           # dev SurvivalMode.yDestroyBlock
+f_34    zDestroyBlock           # dev SurvivalMode.zDestroyBlock
+m_44    stopDestroyBlock        # dev SurvivalMode.stopDestroyBlock: resets progress and delay
+f_98    x                       # chunk x
+f_99    z                       # chunk z
+f_20    yView                   # dev MovePlayerPacket.yView of the last packet
+f_21    viewMap                 # the only PlayerViewMap
+f_22    ipBans                  # banned-ips.txt
+f_23    ops                     # ops.txt
+f_24    ipBanFile               # banned-ips.txt
+f_25    opFile                  # ops.txt
+m_31    banIp                   # console command ban-ip
+m_32    pardonIp                # console command pardon-ip
+m_33    op                      # console command op
+m_34    deop                    # console command deop
+m_35    loadIpBans              # reads banned-ips.txt
+m_36    saveIpBans              # writes banned-ips.txt
+m_37    loadOps                 # reads ops.txt
+m_38    saveOps                 # writes ops.txt
+m_113   sendToNearby            # packet to players within range of a point in one dimension
+f_93    ticksSinceTeleport      # a TeleportEntityPacket is sent after 400

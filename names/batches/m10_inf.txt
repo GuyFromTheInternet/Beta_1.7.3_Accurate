@@ -1,0 +1,38 @@
+# RegionFile
+f_52    chunkTimes              # second table of the header: seconds of each chunk's last write
+f_54    addedBytes              # bytes the file grew by since the last call of takeAddedBytes
+m_50    takeAddedBytes          # returns addedBytes and sets it to zero
+f_55    lastModified            # File.lastModified of the file when opened
+m_55    log                     # empty
+m_61    logLine                 # log with a line break ("REGION LOAD ...")
+m_57    logChunk                # "REGION <what> <file>[x,z] = <text>"
+m_56    logChunk                # same with a byte count
+m_62    logChunkLine            # logChunk with a line break
+m_59    getChunkOutput          # stream that calls writeChunk when closed
+m_64    isOutOfBounds           # "out of bounds": x or z outside 0..31
+m_65    getOffset               # offsets[x + z * 32]
+m_63    hasChunk                # getOffset is not zero
+m_52    setOffset               # offsets table and header
+m_60    setChunkTime            # chunkTimes table and header
+f_23    x                       # chunk position passed to writeChunk
+f_24    z                       # chunk position passed to writeChunk
+# LevelSummary
+f_93    requiresConversion      # from LevelStorageSource.requiresConversion
+m_99    requiresConversion      # returns the field
+# LevelStorage
+m_430   getDataFile             # File for a saved data id; MemoryLevelStorage returns null
+# TextBox
+f_67    font                    # the Font passed in
+f_73    maxLength               # 0 = no limit
+f_74    tickCount               # blinks the cursor; dev vocabulary
+f_66    active                  # dev Button.active
+f_475   screen                  # owning Screen, told when tab is pressed
+m_79    setText                 # sets text
+m_75    getText                 # returns text
+m_80    tick                    # tickCount++; dev vocabulary
+m_76    keyPressed              # (char, key); dev Screen.keyPressed
+m_78    mouseClicked            # focuses when clicked inside; dev Screen.mouseClicked
+m_391   setFocus                # PE TextBox::setFocus is the same step
+m_77    setMaxLength            # sets maxLength
+# Screen
+m_328   tabPressed              # called by a TextBox on '\t'; CreateWorldScreen moves the focus

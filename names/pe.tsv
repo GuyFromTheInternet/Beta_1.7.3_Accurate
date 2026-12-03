@@ -1,0 +1,374 @@
+# pe names: node key (build|kind|obfkey) <TAB> name <TAB> note. Written by scripts/add_names.py.
+client:b1.3-pcgamer|m|du.c()V	setInitialSpawn	PE Level::setInitialSpawn
+client:b1.3-pcgamer|m|ea.a(Lkk;Ljava/lang/String;)Ljava/lang/String;	getUniqueLevelName	PE ChooseLevelScreen::getUniqueLevelName
+client:b1.4-1634|m|ox.a(Ljava/lang/String;IIII)V	drawWordWrap	PE Font::drawWordWrap
+client:b1.4_01|f|ru.e:Ljava/lang/String;	name	PE LocalPlayer.h:64 stat.name
+client:b1.7.3|c|ap	net/minecraft/world/level/levelgen/feature/TallgrassFeature	PE TallgrassFeature(tile, data)
+client:b1.7.3|c|aq	net/minecraft/world/level/material/DecorationMaterial	PE: plant, decoration and topSnow are DecorationMaterial (same overrides)
+client:b1.7.3|c|bj	net/minecraft/world/level/biome/Biome$MobSpawnerData	PE Biome::MobSpawnerData: mob class + spawn weight
+client:b1.7.3|c|bl	net/minecraft/world/item/ShearsItem	PE ShearsItem
+client:b1.7.3|c|cu	util/SmoothFloat	PE util/SmoothFloat.h: same getNewDeltaValue body
+client:b1.7.3|c|cw	net/minecraft/world/entity/player/BedSleepingResult	PE BedSleepingResult (Player.h): OK, NOT_POSSIBLE_HERE, NOT_POSSIBLE_NOW, ...
+client:b1.7.3|c|do	net/minecraft/locale/I18n	PE locale/I18n: get(id)
+client:b1.7.3|c|ei	net/minecraft/world/level/storage/LevelData	PE LevelData: same NBT keys and accessors
+client:b1.7.3|c|en	net/minecraft/world/item/StoneSlabTileItem	PE StoneSlabTileItem
+client:b1.7.3|c|fn	net/minecraft/network/packet/LevelEventPacket	PE LevelEventPacket(eventId, x, y, z, data)
+client:b1.7.3|c|gh	net/minecraft/client/gui/InBedScreen	PE InBedScreen: chat screen with a leave-bed button
+client:b1.7.3|c|jj	net/minecraft/Direction	PE Direction: DIRECTION_FACING {3,4,2,5}, DIRECTION_OPPOSITE {2,3,0,1}, RELATIVE_DIRECTION_FACING[4][6]
+client:b1.7.3|c|jl	net/minecraft/stats/Stats	PE Tile.cpp:10 "stats/Stats.h", Stats.blockMined
+client:b1.7.3|c|lg	net/minecraft/client/gui/ScrolledSelectionList	PE ScrolledSelectionList: abstract getNumberOfItems/selectItem/isSelectedItem/renderItem, /gui/background.png hole
+client:b1.7.3|c|lp	net/minecraft/world/item/BedItem	PE BedItem
+client:b1.7.3|c|mg	$WorldSelectionList	PE SelectWorldScreen.cpp WorldSelectionList
+client:b1.7.3|c|mr	net/minecraft/world/item/SaplingTileItem	PE SaplingTileItem
+client:b1.7.3|c|nl	net/minecraft/world/level/storage/LevelStorageSource	PE LevelStorageSource: getName/getLevelList/getDataTagFor/selectLevel/...
+client:b1.7.3|c|oq	net/minecraft/world/level/tile/TrapDoorTile	PE TrapDoorTile (descriptionId trapdoor)
+client:b1.7.3|c|qj	net/minecraft/world/level/storage/RegionFile	PE RegionFile: sector offsets, readChunk/writeChunk
+client:b1.7.3|c|rn	net/minecraft/world/level/tile/WebTile	PE WebTile (descriptionId web)
+client:b1.7.3|c|ro	net/minecraft/client/gui/TextBox	PE TextBox: id, x, y, w, h, text, focused; '_' cursor
+client:b1.7.3|c|ru	net/minecraft/world/level/tile/TallGrass	PE TallGrass (id 31, descriptionId tallgrass)
+client:b1.7.3|c|uk	net/minecraft/world/level/tile/entity/PistonPieceEntity	PE TileEntity.cpp:46 setId(PistonPieceEntity.class, "Piston")
+client:b1.7.3|c|uy	net/minecraft/world/item/LeafTileItem	PE LeafTileItem
+client:b1.7.3|c|vb	net/minecraft/world/level/storage/LevelSummary	PE LevelSummary: id, name, lastPlayed, sizeOnDisk; sorted by lastPlayed
+client:b1.7.3|c|ve	net/minecraft/world/level/tile/BedTile	PE BedTile
+client:b1.7.3|c|vr	net/minecraft/stats/Stat	PE LocalPlayer.h awardStat(Stat*, int)
+client:b1.7.3|c|wt	net/minecraft/world/level/storage/LevelStorage	PE LevelStorage: prepareLevel/createChunkStorage/saveLevelData
+client:b1.7.3|c|wy	net/minecraft/world/level/storage/MemoryLevelStorage	PE MemoryLevelStorage: no-op storage used by the multiplayer level
+client:b1.7.3|f|ap.a:I	tile	PE TallgrassFeature(tile, type)
+client:b1.7.3|f|ap.b:I	type	PE TallgrassFeature(tile, type)
+client:b1.7.3|f|bj.b:I	randomWeight	PE WeighedRandomItem::randomWeight (spawn weight)
+client:b1.7.3|f|cu.a:F	targetValue
+client:b1.7.3|f|cu.b:F	remainingValue
+client:b1.7.3|f|cu.c:F	lastAmount
+client:b1.7.3|f|cv.A:F	llXy0
+client:b1.7.3|f|cv.B:F	llXyZ
+client:b1.7.3|f|cv.C:F	llxYz
+client:b1.7.3|f|cv.D:F	llxY0
+client:b1.7.3|f|cv.E:F	llxYZ
+client:b1.7.3|f|cv.F:F	ll0Yz
+client:b1.7.3|f|cv.G:F	llXYz
+client:b1.7.3|f|cv.H:F	llXY0
+client:b1.7.3|f|cv.I:F	ll0YZ
+client:b1.7.3|f|cv.J:F	llXYZ
+client:b1.7.3|f|cv.K:F	llx0z
+client:b1.7.3|f|cv.L:F	llX0z
+client:b1.7.3|f|cv.M:F	llx0Z
+client:b1.7.3|f|cv.N:F	llX0Z
+client:b1.7.3|f|cv.O:I	blsmooth
+client:b1.7.3|f|cv.P:F	c1r
+client:b1.7.3|f|cv.Q:F	c2r
+client:b1.7.3|f|cv.R:F	c3r
+client:b1.7.3|f|cv.S:F	c4r
+client:b1.7.3|f|cv.T:F	c1g
+client:b1.7.3|f|cv.U:F	c2g
+client:b1.7.3|f|cv.V:F	c3g
+client:b1.7.3|f|cv.W:F	c4g
+client:b1.7.3|f|cv.X:F	c1b
+client:b1.7.3|f|cv.Y:F	c2b
+client:b1.7.3|f|cv.Z:F	c3b
+client:b1.7.3|f|cv.aa:F	c4b
+client:b1.7.3|f|cv.ab:Z	llTrans0Yz
+client:b1.7.3|f|cv.ac:Z	llTransXY0
+client:b1.7.3|f|cv.ad:Z	llTransxY0
+client:b1.7.3|f|cv.ae:Z	llTrans0YZ
+client:b1.7.3|f|cv.af:Z	llTransx0z
+client:b1.7.3|f|cv.ag:Z	llTransX0Z
+client:b1.7.3|f|cv.ah:Z	llTransx0Z
+client:b1.7.3|f|cv.ai:Z	llTransX0z
+client:b1.7.3|f|cv.aj:Z	llTrans0yz
+client:b1.7.3|f|cv.ak:Z	llTransXy0
+client:b1.7.3|f|cv.al:Z	llTransxy0
+client:b1.7.3|f|cv.am:Z	llTrans0yZ
+client:b1.7.3|f|cv.m:Z	applyAmbienceOcclusion
+client:b1.7.3|f|cv.n:F	ll000
+client:b1.7.3|f|cv.o:F	llx00
+client:b1.7.3|f|cv.p:F	ll0y0
+client:b1.7.3|f|cv.q:F	ll00z
+client:b1.7.3|f|cv.r:F	llX00
+client:b1.7.3|f|cv.s:F	ll0Y0
+client:b1.7.3|f|cv.t:F	ll00Z
+client:b1.7.3|f|cv.u:F	llxyz
+client:b1.7.3|f|cv.v:F	llxy0
+client:b1.7.3|f|cv.w:F	llxyZ
+client:b1.7.3|f|cv.x:F	ll0yz
+client:b1.7.3|f|cv.y:F	ll0yZ
+client:b1.7.3|f|cv.z:F	llXyz
+client:b1.7.3|f|ei.a:J	seed	PE LevelData.h
+client:b1.7.3|f|ei.b:I	xSpawn	PE LevelData.h
+client:b1.7.3|f|ei.c:I	ySpawn	PE LevelData.h
+client:b1.7.3|f|ei.d:I	zSpawn	PE LevelData.h
+client:b1.7.3|f|ei.h:Lnu;	loadedPlayerTag	PE LevelData.h
+client:b1.7.3|f|fd.G:Ljava/util/List;	pendingTileEntities	added while updatingTileEntities, merged after the update loop
+client:b1.7.3|f|fd.J:Z	allPlayersAreSleeping	PE allPlayersAreSleeping; set by updateSleepingPlayerList
+client:b1.7.3|f|fd.L:Z	updatingTileEntities	PE updatingTileEntities
+client:b1.7.3|f|fd.h:I	addend	PE _addend = 1013904223 (random tick LCG)
+client:b1.7.3|f|fd.i:F	oRainLevel	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|f|fd.j:F	rainLevel	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|f|fd.k:F	oThunderLevel	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|f|fd.l:F	thunderLevel	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|f|fd.m:I	lightningTime	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|f|fd.w:Lwt;	levelStorage	PE LevelStorage* const levelStorage
+client:b1.7.3|f|fd.x:Lei;	levelData	PE LevelData levelData
+client:b1.7.3|f|fd.z:Lhc;	savedDataStorage	PE MultiPlayerLevel.h:46 this.savedDataStorage = connection.savedDataStorage, same statement
+client:b1.7.3|f|fn.a:I	eventId	PE LevelEventPacket::eventId
+client:b1.7.3|f|fn.b:I	data	PE LevelEventPacket::data
+client:b1.7.3|f|fn.c:I	x	PE LevelEventPacket::x
+client:b1.7.3|f|fn.d:I	y	PE LevelEventPacket::y
+client:b1.7.3|f|fn.e:I	z	PE LevelEventPacket::z
+client:b1.7.3|f|fp.b:[C	ILLEGAL_FILE_CHARACTERS	PE RenameMPLevelScreen.cpp:11
+client:b1.7.3|f|gm.aY:Lgm;	bed	PE Item::bed
+client:b1.7.3|f|gm.aZ:Lgm;	diode	PE Item::diode
+client:b1.7.3|f|gm.bc:Lbl;	shears	PE Item::shears
+client:b1.7.3|f|gs.b:Lbr;	respawnPosition	SpawnX/SpawnY/SpawnZ
+client:b1.7.3|f|gs.v:Lbr;	bedPosition	Pos set when sleeping
+client:b1.7.3|f|gs.w:F	bedOffsetX	set by setBedOffset
+client:b1.7.3|f|gs.x:F	bedOffsetY
+client:b1.7.3|f|gs.y:F	bedOffsetZ
+client:b1.7.3|f|jj.a:[I	DIRECTION_FACING
+client:b1.7.3|f|jj.b:[I	DIRECTION_OPPOSITE
+client:b1.7.3|f|jj.c:[[I	RELATIVE_DIRECTION_FACING
+client:b1.7.3|f|jl.C:[Lvr;	blockMined	PE Tile.cpp:644 Stats.blockMined[id]
+client:b1.7.3|f|jl.E:[Lvr;	itemUsed	PE ItemInstance.cpp:70 Stats.itemUsed[id] in useOn
+client:b1.7.3|f|kc.a:F	oSize	PE CritParticle2::oSize: same scaling
+client:b1.7.3|f|kd.s:Ljava/util/List;	enemies	PE _enemies
+client:b1.7.3|f|kd.t:Ljava/util/List;	friendlies	PE _friendlies
+client:b1.7.3|f|kd.u:Ljava/util/List;	waterFriendlies	PE _waterFriendlies
+client:b1.7.3|f|km.bk:[I	COLOR_RGB	PE DyePowderItem::COLOR_RGB
+client:b1.7.3|f|kv.B:Z	renderDebug	PE Options renderDebug; F3
+client:b1.7.3|f|kv.E:Z	smoothCamera	PE Options.h smoothCamera; F8, SmoothFloat mouse input
+client:b1.7.3|f|kv.s:Lqb;	keyDrop	PE Options key.drop
+client:b1.7.3|f|kv.t:Lqb;	keyChat	PE Options key.chat
+client:b1.7.3|f|kv.z:Z	hideGui	PE Options.h hideGui; F1
+client:b1.7.3|f|lg.a:Lnet/minecraft/client/Minecraft;	minecraft
+client:b1.7.3|f|lg.b:I	width
+client:b1.7.3|f|lg.c:I	height
+client:b1.7.3|f|lg.d:I	x1
+client:b1.7.3|f|lg.e:I	x0
+client:b1.7.3|f|lg.h:I	y0
+client:b1.7.3|f|lg.i:I	y1
+client:b1.7.3|f|lg.j:I	itemHeight
+client:b1.7.3|f|lg.k:F	yDrag
+client:b1.7.3|f|lg.m:F	yo
+client:b1.7.3|f|lg.o:J	lastSelectionTime
+client:b1.7.3|f|lg.p:Z	renderSelection
+client:b1.7.3|f|lg.q:Z	doRenderHeader
+client:b1.7.3|f|lg.r:I	headerHeight	PE ScrolledSelectionList.h
+client:b1.7.3|f|ln.A:Lln;	web	PE Material::web (cloth colour, after cake)
+client:b1.7.3|f|ln.E:Z	replaceable	PE _replaceable
+client:b1.7.3|f|ln.F:Z	neverBuildable	PE _neverBuildable
+client:b1.7.3|f|ln.G:Z	isAlwaysDestroyable	PE _isAlwaysDestroyable (default true)
+client:b1.7.3|f|ln.r:Lln;	coral	PE Material list order: ..., explosive, coral, ice, ...
+client:b1.7.3|f|md.a:Lls;	cameraEntity	PE DirtyChunkSorter::cameraEntity
+client:b1.7.3|f|mu.a:F	oSize	PE CritParticle2::oSize: same scaling
+client:b1.7.3|f|nb.b:Lhc;	savedDataStorage	PE MultiPlayerLevel.h:46 connection.savedDataStorage
+client:b1.7.3|f|net/minecraft/client/Minecraft.I:Lxi;	stats	PE LocalPlayer.h:63 minecraft->stats.award(stat, count)
+client:b1.7.3|f|net/minecraft/client/Minecraft.aa:Lnl;	storageSource	PE LevelStorageSource* storageSource
+client:b1.7.3|f|net/minecraft/client/Minecraft.i:Lls;	cameraTargetPlayer	PE Minecraft.h Mob* cameraTargetPlayer
+client:b1.7.3|f|net/minecraft/client/Minecraft.u:Lvu;	achievementPopup	PE LocalPlayer.h:64 minecraft->achievementPopup.popup(...)
+client:b1.7.3|f|ow.h:Z	removed	PE TileEntity isRemoved/setRemoved/clearRemoved
+client:b1.7.3|f|px.A:F	fovOffsetO
+client:b1.7.3|f|px.B:F	cameraRoll
+client:b1.7.3|f|px.C:F	cameraRollO
+client:b1.7.3|f|px.n:Lcu;	smoothTurnX	mouse X through SmoothFloat when smoothCamera
+client:b1.7.3|f|px.o:Lcu;	smoothTurnY
+client:b1.7.3|f|px.p:Lcu;	smoothDistance	PE GameRenderer.h:69-72, same order after smoothTurnX/Y
+client:b1.7.3|f|px.q:Lcu;	smoothRotation	PE GameRenderer.h:69-72, same order after smoothTurnX/Y
+client:b1.7.3|f|px.r:Lcu;	smoothTilt	PE GameRenderer.h:69-72, same order after smoothTurnX/Y
+client:b1.7.3|f|px.s:Lcu;	smoothRoll	PE GameRenderer.h:69-72, same order after smoothTurnX/Y
+client:b1.7.3|f|px.t:F	thirdDistance
+client:b1.7.3|f|px.u:F	thirdDistanceO
+client:b1.7.3|f|px.v:F	thirdRotation
+client:b1.7.3|f|px.w:F	thirdRotationO
+client:b1.7.3|f|px.x:F	thirdTilt
+client:b1.7.3|f|px.y:F	thirdTiltO
+client:b1.7.3|f|px.z:F	fovOffset	added in getFov
+client:b1.7.3|f|qj.a:[B	emptyChunk	PE RegionFile::emptyChunk: zero sector written to grow the file
+client:b1.7.3|f|qj.b:Ljava/io/File;	filename	PE RegionFile::filename
+client:b1.7.3|f|qj.c:Ljava/io/RandomAccessFile;	file	PE RegionFile::file
+client:b1.7.3|f|qj.d:[I	offsets	PE RegionFile::offsets[x + z * 32]
+client:b1.7.3|f|qj.f:Ljava/util/ArrayList;	sectorFree	PE RegionFile::sectorFree
+client:b1.7.3|f|ro.a:Z	focused	PE TextBox::focused
+client:b1.7.3|f|ro.d:I	x	PE TextBox::x
+client:b1.7.3|f|ro.e:I	y	PE TextBox::y
+client:b1.7.3|f|ro.f:I	w	PE TextBox::w
+client:b1.7.3|f|ro.g:I	h	PE TextBox::h
+client:b1.7.3|f|ro.h:Ljava/lang/String;	text	PE TextBox::text
+client:b1.7.3|f|rq.n:Ljava/util/List;	levels	PE SelectWorldScreen::levels
+client:b1.7.3|f|rq.o:Lmg;	worldsList	PE SelectWorldScreen::worldsList
+client:b1.7.3|f|sl.h:I	lastData	PE Arrow::lastData
+client:b1.7.3|f|tc.c:Z	noDrop	PE FurnaceTile::noDrop
+client:b1.7.3|f|uq.l:Z	animateOverlayMessageColor	PE Gui::animateOverlayMessageColor
+client:b1.7.3|f|uu.T:Luu;	bed
+client:b1.7.3|f|uu.X:Luu;	web
+client:b1.7.3|f|uu.Y:Lru;	tallgrass
+client:b1.7.3|f|uu.aS:Luu;	button
+client:b1.7.3|f|uu.bi:Luu;	diode_off
+client:b1.7.3|f|uu.bj:Luu;	diode_on
+client:b1.7.3|f|uu.bl:Luu;	trapdoor
+client:b1.7.3|f|uu.t:[Z	sendTileData	PE static bool sendTileData[]; Level.setData notifies via tileUpdated for these
+client:b1.7.3|f|vb.a:Ljava/lang/String;	id	PE LevelSummary::id
+client:b1.7.3|f|vb.b:Ljava/lang/String;	name	PE LevelSummary::name
+client:b1.7.3|f|vb.c:J	lastPlayed	PE LevelSummary::lastPlayed (newest first)
+client:b1.7.3|f|vb.d:J	sizeOnDisk	PE LevelSummary::sizeOnDisk
+client:b1.7.3|f|ve.a:[[I	HEAD_DIRECTION_OFFSETS	PE BedTile::HEAD_DIRECTION_OFFSETS
+client:b1.7.3|f|vr.f:Ljava/lang/String;	name	PE LocalPlayer.h:64 stat.name
+client:b1.7.3|f|wj.a:[I	OPPOSITE_FACING	PE Facing::OPPOSITE_FACING
+client:b1.7.3|f|wj.b:[I	STEP_X	PE Facing::STEP_X
+client:b1.7.3|f|wj.c:[I	STEP_Y	PE Facing::STEP_Y
+client:b1.7.3|f|wj.d:[I	STEP_Z	PE Facing::STEP_Z
+client:b1.7.3|f|ys.a:[Ljava/lang/String;	SLAB_NAMES	PE StoneSlabTile::SLAB_NAMES
+client:b1.7.3|f|yw.bk:Z	isMeat	PE FoodItem::_isMeat
+client:b1.7.3|m|ay.d()F	getCloudHeight	PE LevelRenderer.cpp:1051 level.dimension.getCloudHeight()
+client:b1.7.3|m|ci.a(IILnw;)V	renderHeader
+client:b1.7.3|m|cn.n()Z	makeStepSound	PE Spider::makeStepSound()
+client:b1.7.3|m|cu.a(FF)F	getNewDeltaValue
+client:b1.7.3|m|cv.a(Luu;IIIFFF)Z	tesselateBlockInWorldWithAmbienceOcclusion
+client:b1.7.3|m|cv.q(Luu;III)Z	tesselateBedInWorld	PE tesselateBedInWorld; renderShape 14 (bed)
+client:b1.7.3|m|cv.r(Luu;III)Z	tesselateDiodeInWorld	PE TileRenderer.cpp:178 (commented)
+client:b1.7.3|m|d.a(III)I	createHash	PE Node::createHash(x, y, z)
+client:b1.7.3|m|dc.a(Lvr;I)V	awardStat	PE LocalPlayer.h awardStat(Stat, int)
+client:b1.7.3|m|dc.b(Ljava/lang/String;)V	displayClientMessage
+client:b1.7.3|m|dc.d(III)Z	isSolidTile	PE LocalPlayer::isSolidTile(x, y, z)
+client:b1.7.3|m|de.a()I	getNumberOfItems
+client:b1.7.3|m|de.a(IIIILnw;)V	renderItem
+client:b1.7.3|m|de.a(IZ)V	selectItem
+client:b1.7.3|m|de.b()I	getMaxPosition
+client:b1.7.3|m|de.c()V	renderBackground
+client:b1.7.3|m|de.c_(I)Z	isSelectedItem
+client:b1.7.3|m|dh.c()Ld;	last	PE Path::last
+client:b1.7.3|m|do.a(Ljava/lang/String;)Ljava/lang/String;	get	PE I18n::get(id)
+client:b1.7.3|m|dq.a(Liz;IIIILls;)Z	mineBlock
+client:b1.7.3|m|dq.a(Liz;Lls;Lls;)Z	hurtEnemy
+client:b1.7.3|m|ds.a(Lgs;DDD)V	renderName	PE MobRenderer::renderName
+client:b1.7.3|m|ds.b(Lgs;DDD)V	setupPosition	PE MobRenderer::setupPosition
+client:b1.7.3|m|ei.a()Lnu;	createTag	PE LevelData::createTag()
+client:b1.7.3|m|ei.a(I)V	setXSpawn	PE LevelData::setXSpawn
+client:b1.7.3|m|ei.a(III)V	setSpawn	PE LevelData::setSpawn(x, y, z)
+client:b1.7.3|m|ei.a(Ljava/util/List;)Lnu;	createTag	PE LevelData::createTag(players)
+client:b1.7.3|m|ei.a(Lnu;)V	setLoadedPlayerTag	PE LevelData::setLoadedPlayerTag
+client:b1.7.3|m|ei.a(Lnu;Lnu;)V	setTagData	PE LevelData::setTagData(tag, playerTag)
+client:b1.7.3|m|ei.b()J	getSeed	PE LevelData::getSeed
+client:b1.7.3|m|ei.b(I)V	setYSpawn	PE LevelData::setYSpawn
+client:b1.7.3|m|ei.c()I	getXSpawn	PE LevelData::getXSpawn
+client:b1.7.3|m|ei.c(I)V	setZSpawn	PE LevelData::setZSpawn
+client:b1.7.3|m|ei.d()I	getYSpawn	PE LevelData::getYSpawn
+client:b1.7.3|m|ei.d(I)V	setStorageVersion	PE LevelData::setStorageVersion
+client:b1.7.3|m|ei.e()I	getZSpawn	PE LevelData::getZSpawn
+client:b1.7.3|m|ei.h()Lnu;	getLoadedPlayerTag	PE LevelData::getLoadedPlayerTag
+client:b1.7.3|m|ei.k()I	getStorageVersion	PE LevelData::getStorageVersion
+client:b1.7.3|m|ew.g(III)Z	isSolidRenderTile	PE isSolidRenderTile
+client:b1.7.3|m|fd.B()Z	isThundering	PE Monster.cpp:78 level->isThundering() (commented), same use in Monster
+client:b1.7.3|m|fd.a(Lbr;)V	setSpawnPos	PE setSpawnPos(Pos)
+client:b1.7.3|m|fd.a(Lbt;Lbt;ZZ)Lvf;	clip	PE clip(a, b, liquid, solidOnly)
+client:b1.7.3|m|fd.a(Lgs;IIII)V	extinguishFire	PE extinguishFire(x, y, z, face): offset by face, remove fire
+client:b1.7.3|m|fd.a(Lgs;IIIII)V	levelEvent	PE levelEvent(Player* source, type, x, y, z, data)
+client:b1.7.3|m|fd.c()V	setInitialSpawn	PE Level::setInitialSpawn
+client:b1.7.3|m|fd.e(IIIII)V	levelEvent	PE levelEvent(type, x, y, z, data) overload without source player
+client:b1.7.3|m|fd.f(F)F	getThunderLevel	PE Level.cpp:1205/1219: same use in the cloud colour code
+client:b1.7.3|m|fd.g(F)F	getRainLevel	PE Level.cpp:1205/1219: same use in the cloud colour code
+client:b1.7.3|m|fd.m()V	tickWeather	PE MultiPlayerLevel.h:230 (commented Java tickWeather), same statements
+client:b1.7.3|m|fd.r()V	checkSession	PE Level.cpp:2019 checkSession() { levelStorage.checkSession(); }; also dev Level.checkSession
+client:b1.7.3|m|fd.s()J	getSeed	PE getSeed
+client:b1.7.3|m|fd.t()J	getTime	PE getTime
+client:b1.7.3|m|fd.u()Lbr;	getSharedSpawnPos	PE getSharedSpawnPos
+client:b1.7.3|m|fd.x()Lei;	getLevelData	PE getLevelData
+client:b1.7.3|m|fd.y()V	updateSleepingPlayerList	PE updateSleepingPlayerList
+client:b1.7.3|m|fd.z()V	awakenAllPlayers	PE awakenAllPlayers
+client:b1.7.3|m|fj.a(Lnl;Ljava/lang/String;)Ljava/lang/String;	getUniqueLevelName	PE ChooseLevelScreen::getUniqueLevelName
+client:b1.7.3|m|fm.a(Lei;)V	saveLevelData	PE LevelStorage::saveLevelData(levelData)
+client:b1.7.3|m|fm.a(Lei;Ljava/util/List;)V	saveLevelData	PE LevelStorage::saveLevelData(levelData, players)
+client:b1.7.3|m|fm.a(Lxa;)Lbf;	createChunkStorage	PE LevelStorage::createChunkStorage(dimension)
+client:b1.7.3|m|fm.b()V	checkSession	PE LevelStorage.h:35
+client:b1.7.3|m|fm.c()Lei;	prepareLevel	PE LevelStorage::prepareLevel
+client:b1.7.3|m|gb.b(Lsn;F)V	checkCantSeeTarget	PE PathfinderMob::checkCantSeeTarget(target, d)
+client:b1.7.3|m|gi.e_()Z	shouldHoldGround	PE PathfinderMob::shouldHoldGround
+client:b1.7.3|m|gi.x()I	getMaxHeadXRot	PE Mob::getMaxHeadXRot
+client:b1.7.3|m|gm.g()Z	canBeDepleted	PE: maxDamage > 0 && !isStackedByData
+client:b1.7.3|m|gm.k()Ljava/lang/String;	getName
+client:b1.7.3|m|gs.E()V	setDefaultHeadHeight	heightOffset = 1.62
+client:b1.7.3|m|gs.M()F	getSleepRotation
+client:b1.7.3|m|gs.O()Z	isSleepingLongEnough	sleeping && sleepTimer >= 100
+client:b1.7.3|m|gs.Q()Lbr;	getRespawnPosition
+client:b1.7.3|m|gs.a(Lbr;)V	setRespawnPosition
+client:b1.7.3|m|gs.a(ZZZ)V	stopSleepInBed	(forcefulWakeUp, updateLevelList, saveRespawnPoint)
+client:b1.7.3|m|gs.am()Z	checkBed	bed tile still at bedPosition
+client:b1.7.3|m|gs.b(III)Lcw;	startSleepInBed	returns BedSleepingResult
+client:b1.7.3|m|gs.c(Liz;)I	getItemInHandIcon
+client:b1.7.3|m|gs.e(I)V	setBedOffset	by bed direction
+client:b1.7.3|m|gs.y()Z	isImmobile	Player: dead or sleeping; Mob: dead
+client:b1.7.3|m|gv.a(Lls;Ljava/lang/String;DDDI)V	renderNameTag	PE MobRenderer::renderNameTag(mob, name, x, y, z, maxDist)
+client:b1.7.3|m|hi.a()Ljava/lang/String;	getName	PE LevelStorageSource::getName
+client:b1.7.3|m|hi.a(Ljava/lang/String;)Z	requiresConversion	PE LevelStorageSource::requiresConversion(levelId)
+client:b1.7.3|m|hi.a(Ljava/lang/String;Lyb;)Z	convertLevel	PE LevelStorageSource::convertLevel(levelId, progress)
+client:b1.7.3|m|hi.a(Ljava/lang/String;Z)Lwt;	selectLevel	PE LevelStorageSource::selectLevel(levelId, createPlayerDir)
+client:b1.7.3|m|hi.b()Ljava/util/List;	getLevelList	PE LevelStorageSource::getLevelList
+client:b1.7.3|m|hi.c()V	clearAll	PE LevelStorageSource::clearAll
+client:b1.7.3|m|ii.E()V	findRandomStrollLocation	PE PathfinderMob::findRandomStrollLocation
+client:b1.7.3|m|ii.F()Z	isPathFinding	PE PathfinderMob::isPathFinding
+client:b1.7.3|m|iv.a(II)V	clickedHeader
+client:b1.7.3|m|iv.b(II)V	renderDecorations
+client:b1.7.3|m|jh.c()I	getDefaultColor	PE FoliageColor::getDefaultColor
+client:b1.7.3|m|ko.a(Lls;FFF)V	prepareMobModel	PE Model::prepareMobModel(mob, time, r, a)
+client:b1.7.3|m|lg.a(IIF)V	render
+client:b1.7.3|m|lg.a(IIII)V	renderHoleBackground
+client:b1.7.3|m|lg.a(Z)V	setRenderSelection
+client:b1.7.3|m|lg.a(ZI)V	setRenderHeader
+client:b1.7.3|m|lg.c(II)I	getItemAtPosition
+client:b1.7.3|m|lg.d()V	capYPosition
+client:b1.7.3|m|ln.f()Lln;	replaceable
+client:b1.7.3|m|ln.g()Z	isReplaceable
+client:b1.7.3|m|ln.h()Z	isSolidBlocking	PE: neverBuildable ? false : blocksMotion()
+client:b1.7.3|m|ln.i()Z	isAlwaysDestroyable
+client:b1.7.3|m|ln.m()Lln;	neverBuildable
+client:b1.7.3|m|ln.n()Lln;	notAlwaysDestroyable
+client:b1.7.3|m|ls.T()V	playAmbientSound
+client:b1.7.3|m|ls.X()V	checkDespawn
+client:b1.7.3|m|ls.Y()Z	isLookingAtAnEntity
+client:b1.7.3|m|n.a(Lgs;IIIII)V	levelEvent	PE LevelListener::levelEvent(source, type, x, y, z, data)
+client:b1.7.3|m|net/minecraft/client/Minecraft.c()Lnl;	getLevelSource	PE getLevelSource()
+client:b1.7.3|m|nl.a(Ljava/lang/String;Ljava/lang/String;)V	renameLevel	PE LevelStorageSource::renameLevel(levelId, newLevelName)
+client:b1.7.3|m|nl.b(Ljava/lang/String;)Lei;	getDataTagFor	PE LevelStorageSource::getDataTagFor(levelId)
+client:b1.7.3|m|nl.c(Ljava/lang/String;)V	deleteLevel	PE LevelStorageSource::deleteLevel(levelId)
+client:b1.7.3|m|nu.c()Ljava/util/Collection;	getAllTags	PE CompoundTag::getAllTags
+client:b1.7.3|m|oi.a(Lfd;IIII)Z	mayPlace	PE mayPlace(level, x, y, z, face)
+client:b1.7.3|m|oq.a(Lfd;IIIZ)V	setOpen	PE TrapDoorTile::setOpen(level, x, y, z, shouldOpen)
+client:b1.7.3|m|oq.d(I)V	setShape	PE TrapDoorTile::setShape(data)
+client:b1.7.3|m|oq.e(I)Z	isOpen	PE TrapDoorTile::isOpen(data)
+client:b1.7.3|m|ow.g()Z	isRemoved	PE TileEntity::isRemoved
+client:b1.7.3|m|ow.i()V	setRemoved	PE TileEntity::setRemoved
+client:b1.7.3|m|ow.j()V	clearRemoved	PE TileEntity::clearRemoved
+client:b1.7.3|m|ps.b(F)V	renderRollable	PE ModelPart::renderRollable: same statements
+client:b1.7.3|m|qj.a(II)Ljava/io/DataInputStream;	readChunk	PE RegionFile::readChunk(x, z, ...)
+client:b1.7.3|m|qj.a(II[BI)V	writeChunk	PE RegionFile::writeChunk(x, z, data)
+client:b1.7.3|m|qj.a(I[BI)V	write	PE RegionFile::write(sector, data)
+client:b1.7.3|m|qj.b()V	close	PE RegionFile::close
+client:b1.7.3|m|ro.c()V	render	PE TextBox::render
+client:b1.7.3|m|rq.l()V	loadLevelSource	PE SelectWorldScreen::loadLevelSource
+client:b1.7.3|m|sj.a(Ljava/lang/String;IIII)V	drawWordWrap	PE Font::drawWordWrap(str, x, y, w, col)
+client:b1.7.3|m|uq.c(Ljava/lang/String;)V	displayClientMessage	PE Gui::displayClientMessage(messageId)
+client:b1.7.3|m|uu.a(Lfd;IIILiz;)V	popResource	PE popResource(level, x, y, z, itemInstance)
+client:b1.7.3|m|uu.j()Luu;	sendTileData	PE Tile::sendTileData() setter (commented out in PE's tile list)
+client:b1.7.3|m|uu.n()Ljava/lang/String;	getName	PE Tile::getName: <descriptionId>.name translated
+client:b1.7.3|m|ve.a(Lfd;IIIZ)V	setOccupied	PE BedTile::setOccupied(level, x, y, z, occupied)
+client:b1.7.3|m|ve.d(I)I	getDirection	PE DirectionalTile::getDirection(data)
+client:b1.7.3|m|ve.e(I)Z	isHeadPiece	PE BedTile::isHeadPiece(data)
+client:b1.7.3|m|ve.f(I)Z	isOccupied	PE BedTile::isOccupied(data)
+client:b1.7.3|m|ve.f(Lfd;IIII)Lbr;	findStandUpPosition	PE BedTile::findStandUpPosition(level, x, y, z, skipCount, ...)
+client:b1.7.3|m|ve.r()V	setShape	PE BedTile::setShape()
+client:b1.7.3|m|vm.h(Lfd;III)Z	isConnection	PE TorchTile::isConnection: solid tile or fence
+client:b1.7.3|m|vu.a(Lny;)V	popup	PE LocalPlayer.h:64 achievementPopup.popup("Achievement get!", stat.name)
+client:b1.7.3|m|xi.a(Lvr;I)V	award	PE LocalPlayer.h:63 stats.award(stat, count)
+client:b1.7.3|m|yw.m()Z	isMeat	PE FoodItem::isMeat
+server:b1.7.3|c|dl	net/minecraft/server/ServerPlayer	PE server/ServerPlayer.h
+server:b1.7.3|c|dp	net/minecraft/server/ServerLevel	PE server/ServerLevel.h
+server:b1.7.3|c|fl	net/minecraft/world/level/storage/PlayerIO	PE LevelStorage.h:36 PlayerIO getPlayerIO()
+server:b1.7.3|f|dl.bL:I	sentHealth	PE ServerPlayer::_sentHealth
+server:b1.7.3|f|dl.bO:I	containerCounter	PE ServerPlayer::_containerCounter
+server:b1.7.3|m|dl.A()V	doCloseContainer	PE ServerPlayer::doCloseContainer()
+server:b1.7.3|m|dl.ai()V	nextContainerCounter	PE ServerPlayer::nextContainerCounter()
+server:b1.7.3|m|dq.d()Lfl;	getPlayerIO	PE LevelStorage.h:36 PlayerIO getPlayerIO()
+server:b1.7.3|m|dq.e()V	closeAll	PE LevelStorage::closeAll; McRegionLevelStorage closes its region files
+server:b1.7.3|m|fx.e()I	getSelectionSize	PE Inventory::getSelectionSize
+client:b1.7.3|f|cq.a:[Ljava/lang/Class;	bedEnemies	PE MobSpawner.h bedEnemies
+client:b1.7.3|f|m.a:Lko;	armorModel	PE CreeperRenderer.h, "Model* armorModel = new CreeperModel(2)" in a comment
+client:b1.7.3|m|gb.s()Z	isPowered	PE CreeperRenderer.h, creeper->isPowered() in a comment
+client:b1.7.3|m|gv.b(Lls;IF)Z	prepareArmorOverlay	PE CreeperRenderer.h:87, original Java in a comment

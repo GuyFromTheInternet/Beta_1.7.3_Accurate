@@ -1,0 +1,6 @@
+# PE server/ServerPlayer.h, world/level/storage/LevelStorage.h
+f_122   sentHealth              # PE ServerPlayer::_sentHealth
+f_125   containerCounter        # PE ServerPlayer::_containerCounter
+m_84    nextContainerCounter    # PE ServerPlayer::nextContainerCounter()
+m_83    doCloseContainer        # PE ServerPlayer::doCloseContainer()
+m_179   getPlayerIO             # PE LevelStorage.h:36 PlayerIO getPlayerIO()

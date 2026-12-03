@@ -1,0 +1,3 @@
+# Level.addend (dev: protected int, the random-tick LCG addend 1013904223) stays protected in b1.5 (et.h; later final).
+# The new public int et.i is the sky-flash timer added with weather; it must not take the name.
+f eb.g:I et.h:I

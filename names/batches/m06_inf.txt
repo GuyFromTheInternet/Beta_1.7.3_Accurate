@@ -1,0 +1,12 @@
+# GameRenderer
+f_80    smoothDistance               # unused SmoothFloats next to smoothTurnX/Y (distance, rotation, tilt, roll)
+f_81    smoothRotation
+f_82    smoothTilt
+f_83    smoothRoll
+f_676   anaglyph3d                   # static copy of options.anaglyph3d for the frame
+f_677   anaglyphPass                 # static: 0 = cyan pass, 1 = red pass
+f_558   cameraInCloud                # LevelRenderer.isInCloud at the camera; whitens the fog
+f_721   lastFrameTime                # nanoTime of the last frame (framerate limit)
+f_76    rainSoundTime                # counts up to the next rain sound
+m_441   renderSnowAndRain
+m_425   isInCloud                    # LevelRenderer: always false in b1.7.3

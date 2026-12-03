@@ -1,0 +1,5 @@
+# Argo 2.19 classes whose Mojang (older) copy differs too much for the automatic matcher.
+# Evidence: identical exception messages and the same JsonNode subclass shape.
+c argo/jdom/JsonNumberNode ij      # "Attempt to construct a JsonNumber with a null value."
+c argo/jdom/JsonStringNode pb      # "Attempt to construct a JsonString with a null value.", Comparable
+c argo/jdom/JsonConstants ug       # "Attempt to get text on a JsonNode without text." (NULL/TRUE/FALSE singleton nodes)

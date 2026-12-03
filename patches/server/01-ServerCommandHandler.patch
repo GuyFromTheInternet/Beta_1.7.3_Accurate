@@ -1,0 +1,12 @@
+# element type
+--- a/net/minecraft/server/ServerCommandHandler.java
++++ b/net/minecraft/server/ServerCommandHandler.java
+@@ -217,7 +217,7 @@
+                 this.logCommand(var1, "Turned off white-listing");
+                 this.server.properties.setBoolean("white-list", false);
+             } else if ("list".equals(var5)) {
+-                Set var6 = this.server.players.getWhiteList();
++                Set<String> var6 = this.server.players.getWhiteList();
+                 String var7 = "";
+ 
+                 for (String var9 : var6) {

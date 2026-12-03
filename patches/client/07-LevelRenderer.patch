@@ -1,0 +1,12 @@
+# int display list number
+--- a/net/minecraft/client/renderer/LevelRenderer.java
++++ b/net/minecraft/client/renderer/LevelRenderer.java
+@@ -237,7 +237,7 @@
+         this.zChunks = var7 / 16 + 1;
+         this.chunks = new Chunk[this.xChunks * this.yChunks * this.zChunks];
+         this.sortedChunks = new Chunk[this.xChunks * this.yChunks * this.zChunks];
+-        byte var2 = 0;
++        int var2 = 0;
+         int var3 = 0;
+         this.xMinChunk = 0;
+         this.yMinChunk = 0;

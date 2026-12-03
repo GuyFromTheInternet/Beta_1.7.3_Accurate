@@ -1,0 +1,38 @@
+# MinecraftServer
+f_262   logger
+f_263   timeouts                     # static name -> ticks left, counted down and dropped at zero (never filled in b1.7.3)
+f_264   connection                   # ServerConnectionListener
+f_265   properties
+f_653   levels                       # [0] overworld, [1] nether
+f_267   players                      # PlayerList
+f_287   commandHandler
+f_276   running
+f_268   stopped
+f_269   tickCount
+f_270   progressStatus
+f_271   progress
+f_277   tickables
+f_278   pendingCommands
+f_654   entityTrackers
+f_273   onlineMode                   # online-mode
+f_274   spawnAnimals                 # spawn-animals
+f_644   pvp                          # pvp
+f_645   allowFlight                  # allow-flight
+m_228   init                         # console thread, properties, network, levels
+m_227   loadLevel                    # (storage source, level name, seed): converts, creates both levels, prepares spawn
+m_221   setProgress
+m_229   endProgress
+m_230   saveAllChunks                # "Saving chunks"
+m_231   stopServer                   # "Stopping server"
+m_218   halt                         # running = false
+m_232   tick
+m_222   handleConsoleInput           # queues a ServerCommand
+m_225   handleConsoleInputs          # runs the queued commands
+m_219   addTickable
+m_220   getFile
+m_149   sendMessage                  # CommandSource
+m_150   getName                      # CommandSource ("CONSOLE")
+m_314   warn
+m_491   getLevel                     # by dimension
+m_492   getEntityTracker             # by dimension
+f_280   lastTime                     # ConvertProgressListener: log at most once a second

@@ -1,0 +1,3 @@
+# PE LocalPlayer.h / LevelListener.h
+m_472   isSolidTile                  # PE LocalPlayer::isSolidTile(x, y, z)
+m_509   levelEvent                   # PE LevelListener::levelEvent(source, type, x, y, z, data)

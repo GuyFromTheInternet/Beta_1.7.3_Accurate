@@ -1,0 +1,6 @@
+# PE lines read for this batch: LocalPlayer.h:62-64, ItemInstance.cpp:70, Tile.cpp:644, TallGrass.cpp:47, locale/I18n.h
+f_271   itemUsed                # PE ItemInstance.cpp:70 Stats.itemUsed[id] in useOn
+f_300   blockMined              # PE Tile.cpp:644 Stats.blockMined[id]
+f_460   name                    # PE LocalPlayer.h:64 stat.name
+m_255   award                   # PE LocalPlayer.h:63 stats.award(stat, count)
+m_204   get                     # PE I18n::get(id)

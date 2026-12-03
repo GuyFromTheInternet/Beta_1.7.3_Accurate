@@ -1,0 +1,71 @@
+# PE lines or headers read for this batch are named in each note
+LevelData.randomSeed     seed                  # PE LevelData.h
+LevelData.spawnX         xSpawn                # PE LevelData.h
+LevelData.spawnY         ySpawn                # PE LevelData.h
+LevelData.spawnZ         zSpawn                # PE LevelData.h
+LevelData.player         loadedPlayerTag       # PE LevelData.h
+LevelData.getRandomSeed  getSeed               # PE LevelData::getSeed
+LevelData.getSpawnX      getXSpawn             # PE LevelData::getXSpawn
+LevelData.getSpawnY      getYSpawn             # PE LevelData::getYSpawn
+LevelData.getSpawnZ      getZSpawn             # PE LevelData::getZSpawn
+LevelData.setSpawnX      setXSpawn             # PE LevelData::setXSpawn
+LevelData.setSpawnY      setYSpawn             # PE LevelData::setYSpawn
+LevelData.setSpawnZ      setZSpawn             # PE LevelData::setZSpawn
+LevelData.getPlayer      getLoadedPlayerTag    # PE LevelData::getLoadedPlayerTag
+LevelData.setPlayer      setLoadedPlayerTag    # PE LevelData::setLoadedPlayerTag
+LevelData.getVersion     getStorageVersion     # PE LevelData::getStorageVersion
+LevelData.setVersion     setStorageVersion     # PE LevelData::setStorageVersion
+m_9     createTag               # PE LevelData::createTag()
+m_11    createTag               # PE LevelData::createTag(players)
+m_12    setTagData              # PE LevelData::setTagData(tag, playerTag)
+m_10    setSpawn                # PE LevelData::setSpawn(x, y, z)
+f_281   eventId                 # PE LevelEventPacket::eventId
+f_283   x                       # PE LevelEventPacket::x
+f_284   y                       # PE LevelEventPacket::y
+f_285   z                       # PE LevelEventPacket::z
+f_282   data                    # PE LevelEventPacket::data
+m_105   setInitialSpawn         # PE Level::setInitialSpawn
+f_327   savedDataStorage        # PE MultiPlayerLevel.h:46 connection.savedDataStorage
+Facing.f_377  STEP_X            # PE Facing::STEP_X
+Facing.f_378  STEP_Y            # PE Facing::STEP_Y
+Facing.f_379  STEP_Z            # PE Facing::STEP_Z
+f_190   isMeat                  # PE FoodItem::_isMeat
+m_141   isMeat                  # PE FoodItem::isMeat
+m_127   prepareMobModel         # PE Model::prepareMobModel(mob, time, r, a)
+m_134   renderRollable          # PE ModelPart::renderRollable: same statements
+m_125   isPathFinding           # PE PathfinderMob::isPathFinding
+m_120   shouldHoldGround        # PE PathfinderMob::shouldHoldGround
+m_300   findRandomStrollLocation  # PE PathfinderMob::findRandomStrollLocation
+m_230   checkCantSeeTarget      # PE PathfinderMob::checkCantSeeTarget(target, d)
+m_5     setupPosition           # PE MobRenderer::setupPosition
+m_4     renderName              # PE MobRenderer::renderName
+m_29    renderNameTag           # PE MobRenderer::renderNameTag(mob, name, x, y, z, maxDist)
+f_372   removed                 # PE TileEntity isRemoved/setRemoved/clearRemoved
+m_315   isRemoved               # PE TileEntity::isRemoved
+m_316   setRemoved              # PE TileEntity::setRemoved
+m_317   clearRemoved            # PE TileEntity::clearRemoved
+m_268   setShape                # PE TrapDoorTile::setShape(data)
+m_287   setOpen                 # PE TrapDoorTile::setOpen(level, x, y, z, shouldOpen)
+m_269   isOpen                  # PE TrapDoorTile::isOpen(data)
+f_68    animateOverlayMessageColor  # PE Gui::animateOverlayMessageColor
+m_57    displayClientMessage    # PE Gui::displayClientMessage(messageId)
+f_36    cameraEntity            # PE DirtyChunkSorter::cameraEntity
+m_208   drawWordWrap            # PE Font::drawWordWrap(str, x, y, w, col)
+m_264   getAllTags              # PE CompoundTag::getAllTags
+m_301   getDefaultColor         # PE FoliageColor::getDefaultColor
+f_348   lastData                # PE Arrow::lastData
+m_3     last                    # PE Path::last
+m_1     createHash              # PE Node::createHash(x, y, z)
+f_272   tile                    # PE TallgrassFeature(tile, type)
+f_273   type                    # PE TallgrassFeature(tile, type)
+f_363   noDrop                  # PE FurnaceTile::noDrop
+f_370   COLOR_RGB               # PE DyePowderItem::COLOR_RGB
+m_221   getCloudHeight          # PE LevelRenderer.cpp:1051 level.dimension.getCloudHeight()
+f_57    levels                  # PE SelectWorldScreen::levels
+f_58    worldsList              # PE SelectWorldScreen::worldsList
+m_55    loadLevelSource         # PE SelectWorldScreen::loadLevelSource
+m_106   getUniqueLevelName      # PE ChooseLevelScreen::getUniqueLevelName
+f_20    ILLEGAL_FILE_CHARACTERS # PE RenameMPLevelScreen.cpp:11
+m_215   popup                   # PE LocalPlayer.h:64 achievementPopup.popup("Achievement get!", stat.name)
+f_140   oSize                   # PE CritParticle2::oSize: same scaling
+f_231   oSize                   # PE CritParticle2::oSize: same scaling

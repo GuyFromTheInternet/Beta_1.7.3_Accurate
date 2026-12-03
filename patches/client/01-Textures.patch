@@ -1,0 +1,23 @@
+# int[] written as I; casts not needed
+--- a/net/minecraft/client/renderer/Textures.java
++++ b/net/minecraft/client/renderer/Textures.java
+@@ -54,7 +54,7 @@
+         }
+ 
+         try {
+-            I var6 = null;
++            int[] var6 = null;
+             if (var1.startsWith("##")) {
+                 var6 = this.getPixels(this.makeStrip(this.readImage(var2.getResource(var1.substring(2)))));
+             } else if (var1.startsWith("%clamp%")) {
+@@ -74,8 +74,8 @@
+                 }
+             }
+ 
+-            this.pixelsMap.put(var1, (int[])var6);
+-            return (int[])var6;
++            this.pixelsMap.put(var1, var6);
++            return var6;
+         } catch (IOException var5) {
+             var5.printStackTrace();
+             int[] var4 = this.getPixels(this.missingTexImage);

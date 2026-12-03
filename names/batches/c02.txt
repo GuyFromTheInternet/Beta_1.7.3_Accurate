@@ -1,0 +1,10 @@
+argo/jdom/Class_3          argo/jdom/JsonFalseNodeBuilder               # older Argo: build() = aJsonFalse()
+argo/jdom/Class_4          argo/jdom/JsonTrueNodeBuilder                # older Argo: build() = aJsonTrue()
+argo/jdom/Class_5          argo/jdom/JsonNullNodeBuilder                # older Argo: build() = aJsonNull()
+server/Class_6             net/minecraft/server/ServerLevelChunkCache$ChunkPos   # b1.2_01: package-private (x, z) key of the server level chunk cache
+stats/Stat_1               net/minecraft/stats/TimeStat                 # b1.4: only stat.playOneMinute uses it (DecimalFormat 
+world/level/material/Material_1   net/minecraft/world/level/material/PortalMaterial   # b1.6: used only by Material.portal
+world/level/saveddata/MapItemSavedData$Inner_1   $MapDecoration         # icon on a map (type, x, y, rotation)
+world/level/saveddata/MapItemSavedData$Inner_2   $HoldingPlayer         # per-player map update state
+world/level/tile/Tile_1    net/minecraft/world/level/tile/LockedChestTile   # id 95 (b1.4 April-fools locked chest): removes itself on tick
+world/level/tile/Tile_2    net/minecraft/world/level/tile/RecordPlayerTile  # b1.6 trailer server: id 84 "jukebox" as a plain tile

@@ -1,0 +1,450 @@
+# DO NOT RE-APPLY: 17 names below were replaced afterwards (see the end of names/quarantine.tsv) and 4 moved to pe.tsv
+# SkyLevelSource: same fields, order and code as dev RandomLevelSource
+f_310   random                  # dev RandomLevelSource.random
+f_311   lperlinNoise1           # dev RandomLevelSource.lperlinNoise1
+f_312   lperlinNoise2           # dev RandomLevelSource.lperlinNoise2
+f_313   perlinNoise1            # dev RandomLevelSource.perlinNoise1
+f_314   perlinNoise2            # dev RandomLevelSource.perlinNoise2
+f_315   perlinNoise3            # dev RandomLevelSource.perlinNoise3
+f_301   scaleNoise              # dev RandomLevelSource.scaleNoise
+f_302   depthNoise              # dev RandomLevelSource.depthNoise
+f_303   forestNoise             # dev RandomLevelSource.forestNoise
+f_316   level                   # dev RandomLevelSource.level
+f_317   buffer                  # dev RandomLevelSource.buffer
+f_318   sandBuffer              # dev RandomLevelSource.sandBuffer
+f_319   gravelBuffer            # dev RandomLevelSource.gravelBuffer
+f_320   depthBuffer             # dev RandomLevelSource.depthBuffer
+f_321   caveFeature             # dev RandomLevelSource.caveFeature
+f_322   biomes                  # dev RandomLevelSource.biomes
+f_304   pnr                     # dev RandomLevelSource.pnr
+f_305   ar                      # dev RandomLevelSource.ar
+f_306   br                      # dev RandomLevelSource.br
+f_307   sr                      # dev RandomLevelSource.sr
+f_308   dr                      # dev RandomLevelSource.dr
+f_309   waterDepths             # dev RandomLevelSource.waterDepths
+f_323   temperatures            # dev RandomLevelSource.temperatures
+m_256   prepareHeights          # dev RandomLevelSource.prepareHeights
+m_255   buildSurfaces           # dev RandomLevelSource.buildSurfaces
+m_257   getHeights              # dev RandomLevelSource.getHeights
+# Wolf
+f_130   wantsItem               # the player it looks at holds a bone (wild) or meat (tame)
+f_131   headTilt                # grows while wantsItem
+f_132   headTiltO               # last tick's value
+f_133   wet                     # was in water or rain since the last shake
+f_134   shaking                 # mob.wolf.shake
+f_135   shakeTime               # counts up while shaking
+f_136   shakeTimeO              # last tick's value
+m_121   isWet                   # returns wet
+m_116   getWetShade             # darkens the fur while wet
+m_111   getShakeAngle           # body roll while shaking
+m_117   getHeadTilt             # roll of the head from headTilt
+m_114   goToOwner               # walks to the owner, or jumps next to it when far away
+m_113   addTamingParticles      # hearts (true) or smoke (false)
+m_122   getTailAngle            # angry, tame by health, or wild
+m_107   getOwner                # saved as "Owner"
+m_112   setOwner                # saved as "Owner"
+m_108   isSitting               # saved as "Sitting"
+m_115   setSitting              # saved as "Sitting"
+m_109   isAngry                 # saved as "Angry"
+m_118   setAngry                # saved as "Angry"
+m_110   isTame                  # /mob/wolf_tame.png
+m_119   setTame                 # /mob/wolf_tame.png
+# WolfModel
+f_160   head                    # dev QuadrupedModel.head
+f_161   body                    # dev QuadrupedModel.body
+f_162   leg0                    # dev QuadrupedModel.leg0
+f_163   leg1                    # dev QuadrupedModel.leg1
+f_164   leg2                    # dev QuadrupedModel.leg2
+f_165   leg3                    # dev QuadrupedModel.leg3
+f_166   ear1                    # on top of the head
+f_167   ear2                    # on top of the head
+f_168   nose                    # in front of the head
+f_169   tail                    # follows getTailAngle
+f_170   mane                    # wide part between head and body
+# ScreenParticle, ScreenParticleEngine
+f_159   random                  # the Random
+f_141   x                       # screen position
+f_142   y                       # screen position
+f_143   xo                      # last tick's position; dev Entity.xo
+f_144   yo                      # last tick's position; dev Entity.yo
+f_145   xa                      # speed
+f_146   ya                      # speed; 0.1 is added each tick
+f_147   friction                # speed factor per tick
+f_148   removed                 # dev Entity.removed
+f_149   age                     # dev Particle.age
+f_150   lifetime                # dev Particle.lifetime
+f_151   r                       # colour
+f_152   g                       # colour
+f_153   b                       # colour
+f_154   a                       # alpha, fades out with age
+f_155   ro                      # last tick's colour
+f_156   go                      # last tick's colour
+f_157   bo                      # last tick's colour
+f_158   ao                      # last tick's alpha
+m_130   tick                    # (engine): moves, fades
+m_129   saveOld                 # copies the values into the ...o fields
+m_131   remove                  # sets removed
+f_123   particles               # dev ParticleEngine.particles
+f_124   minecraft               # the Minecraft
+m_103   tick                    # dev ParticleEngine.tick
+m_104   render                  # dev ParticleEngine.render
+# StatisticsScreen
+f_199   itemRenderer            # the ItemRenderer
+f_197   lastScreen              # screen to go back to
+f_198   title                   # lang key gui.stats
+f_200   generalList             # the GeneralList
+f_201   itemsList               # the ItemsList
+f_202   blocksList              # the BlocksList
+f_203   stats                   # the PlayerStats
+f_204   currentList             # list being shown
+m_174   addButtons              # gui.done, stat.generalButton, ...
+m_164   renderSlotItem          # slot with an item in it
+m_157   renderSlot              # /gui/slot.png
+m_165   renderSlot              # /gui/slot.png with a texture position
+f_221   pressedColumn           # column header held down, -1 = none
+f_222   stats                   # ItemStat rows
+f_223   comparator              # order of the rows
+f_224   sortColumn              # column the rows are sorted by, -1 = none
+f_225   sortOrder               # -1, 0 or 1
+m_192   getStat                 # row -> ItemStat
+m_149   getColumnName           # "stat.crafted", "stat.used", ...
+m_191   renderValue             # value of a stat, or "-"
+m_190   renderItemName          # name of the item under the mouse
+m_193   sortBy                  # next sort order of a column
+# AchievementPopup
+f_175   minecraft               # the Minecraft
+f_176   width                   # screen size
+f_177   height                  # screen size
+f_248   title                   # "achievement.get" or the achievement's name
+f_249   text                    # name or description
+f_250   achievement             # what is shown
+f_180   startTime               # when it was shown, 0 = not shown
+f_251   itemRenderer            # the ItemRenderer
+f_252   staysOpen               # shows the description and is not timed out
+m_216   popupDescription        # shows name and description until closed
+m_138   setupView               # sets the 2D projection
+m_137   render                  # draws the popup and the unlicensed-copy text
+# AchievementScreen
+f_263   MIN_X                   # scroll limits from Achievements.minX, ...
+f_264   MIN_Y                   # scroll limits
+f_265   MAX_X                   # scroll limits
+f_266   MAX_Y                   # scroll limits
+f_253   imageWidth              # dev AbstractContainerScreen.imageWidth
+f_254   imageHeight             # dev AbstractContainerScreen.imageHeight
+f_255   xLastMouse              # mouse position of the last frame
+f_256   yLastMouse              # mouse position of the last frame
+f_257   xScrollO                # last tick's scroll position
+f_258   yScrollO                # last tick's scroll position
+f_259   xScroll                 # scroll position
+f_260   yScroll                 # scroll position
+f_261   xScrollTarget           # scroll position it moves to
+f_262   yScrollTarget           # scroll position it moves to
+f_267   dragState               # 0 = mouse up, 1 = dragging
+f_268   stats                   # the PlayerStats
+m_219   renderLabels            # "Achievements"; dev AbstractContainerScreen.renderLabels
+m_218   renderMap               # background, lines, icons and the tooltip
+m_211   drawHorizontalLine      # (x0, x1, y, colour)
+m_212   drawVerticalLine        # (x, y0, y1, colour)
+# SelectWorldScreen, CreateWorldScreen, RenameWorldScreen
+f_55    dateFormat              # date of lastPlayed
+f_56    selectedWorld           # row, -1 = none
+f_59    worldText               # lang key selectWorld.world
+f_60    conversionText          # lang key selectWorld.conversion
+f_61    deleting                # the ConfirmScreen for a deletion is open
+f_62    renameButton            # lang key selectWorld.rename
+f_63    selectButton            # lang key selectWorld.select
+f_64    deleteButton            # lang key selectWorld.delete
+m_48    getWorldId              # LevelSummary id of a row
+m_101   isEmpty                 # Mth: null or no characters
+f_11    lastScreen              # screen to go back to
+f_12    nameBox                 # world name
+f_13    seedBox                 # seed
+f_14    resultFolder            # lang key selectWorld.resultFolder
+f_15    done                    # the world is already being created
+m_13    updateResultFolder      # world name without illegal characters, made unique
+f_23    lastScreen              # screen to go back to
+f_24    nameBox                 # new name
+f_25    levelId                 # folder of the world
+# SavedData, SavedDataStorage, MapSavedData
+f_290   id                      # file name without ".dat"
+f_291   dirty                   # dev SynchedEntityData dirty flag
+m_241   load                    # from a CompoundTag
+m_244   save                    # into a CompoundTag
+m_240   setDirty                # setDirty(true)
+m_242   setDirty                # sets dirty
+m_243   isDirty                 # dev SynchedEntityData.isDirty
+f_286   levelStorage            # the LevelStorage; null on a multiplayer client
+f_287   dataMap                 # id -> SavedData
+f_288   dataList                # every SavedData
+f_289   idCounts                # file "idcounts"
+m_236   get                     # (class, id): loaded from file when needed
+m_238   set                     # "Can't set null data"
+m_234   save                    # every dirty SavedData
+m_235   save                    # one SavedData
+m_239   loadIdCounts            # file "idcounts"
+m_237   getNextId               # next number for a name, saved at once
+f_293   tickCount               # dev vocabulary
+f_294   viewers                 # every MapViewer
+f_296   viewerMap               # Player -> MapViewer
+f_295   markers                 # every MapMarker
+m_248   updateViewers           # adds the player, rebuilds the markers
+m_247   setColumnDirty          # (x, y0, y1)
+m_249   handleData              # bytes of an ItemDataPacket
+f_274   type                    # icon
+f_275   x                       # position on the map
+f_276   z                       # position on the map
+f_277   rotation                # 0..15
+f_342   player                  # the Player
+f_343   yMin                    # first changed pixel of each column, -1 = none
+f_344   yMax                    # last changed pixel of each column
+f_346   column                  # next column to look at (times 11, modulo 128)
+f_347   markerDelay             # ticks until the markers are sent again
+# MapItem, Item, ItemInstance, MapDrawer
+m_278   getSavedData            # (map id, level)
+m_277   getSavedData            # (item, level)
+m_276   drawSurroundings        # colours of the tiles around the player
+m_232   tickInInventory         # (item, level, owner, slot, selected)
+m_233   crafted                 # (item, level, player): called when it was crafted
+m_252   tickInInventory         # Item.tickInInventory for this item
+m_253   crafted                 # Stats.itemCrafted and Item.crafted
+m_254   matchesThis             # same id, count and aux value; dev ItemInstance.matches
+f_297   pixels                  # 128 x 128 colours
+f_298   textureId               # GL texture
+f_299   options                 # the Options
+f_300   font                    # the Font
+m_251   render                  # (player, textures, data)
+f_341   mapDrawer               # the MapDrawer
+# Pistons
+f_369   sticky                  # pistonStickyBase
+f_381   moving                  # ignores neighbour updates while it moves tiles
+m_307   getHeadTexture          # texture of the arm's plate
+m_308   checkSignal             # extends or retracts
+m_306   hasSignal               # a signal from any side but the front
+m_304   getFacing               # data & 7
+m_305   isExtended              # data & 8
+m_303   getFacingFor            # facing towards the player that placed it
+m_302   canPush                 # (id, level, x, y, z, may be destroyed)
+m_309   canPushLine             # at most 12 tiles up to free space
+m_310   pushLine                # moves the tiles
+f_373   isBase                  # true for a retracting piston base
+f_374   nextProgress            # progress after this tick
+f_375   movedEntities           # entities pushed this tick
+m_324   isBase                  # returns isBase
+m_319   getProgress             # between progress and nextProgress
+m_321   getXOff                 # offset of the moving tile
+m_322   getYOff                 # offset of the moving tile
+m_323   getZOff                 # offset of the moving tile
+m_320   moveEntities            # pushes entities in the way
+m_325   finishMove              # sets the real tile
+f_367   headTexture             # replaces the plate texture when not -1
+m_297   setHeadTexture          # sets headTexture
+m_296   clearHeadTexture        # headTexture = -1
+m_298   getFacing               # data & 7
+m_326   newTileEntity           # static with the values; dev EntityTile.newTileEntity
+m_327   getAABB                 # box of the moving tile at some progress
+m_328   getPieceEntity          # the PistonPieceEntity at x, y, z
+f_371   pistonReaction          # 0 = pushed, 1 = broken, 2 = blocks
+m_312   getPistonReaction       # returns pistonReaction
+m_313   setBrokenByPiston       # pistonReaction = 1
+m_314   setBlocksPiston         # pistonReaction = 2
+m_318   getPistonReaction       # Tile: that of its material, unless overridden
+f_368   tileRenderer            # the TileRenderer
+m_299   levelChanged            # TileEntityRenderer: the dispatcher got a new level
+m_311   setLevel                # sets level and tells every renderer
+# Level, chunks, storage
+f_210   levelEntities           # LevelEntity list
+f_211   lightningFlash          # ticks the sky is lit by Lightning
+m_181   initWeather             # rain and thunder level from the saved state
+m_182   stopWeather             # clears rain and thunder after sleeping
+m_183   setRainLevel            # sets PE rainLevel and oRainLevel
+m_184   isRainingOn             # it rains, the sky is visible, and the biome has rain
+m_227   setSavedData            # SavedDataStorage.set
+m_226   getSavedData            # SavedDataStorage.get
+m_228   getNextSavedDataId      # SavedDataStorage.getNextId
+f_328   toDrop                  # chunk positions to unload
+f_329   emptyChunk              # an EmptyLevelChunk
+f_330   source                  # the generator
+f_331   storage                 # the ChunkStorage
+f_332   chunkMap                # position -> chunk
+f_333   chunks                  # every loaded chunk
+f_334   level                   # the Level
+m_267   load                    # from storage
+m_265   saveEntities            # dev ChunkStorage.saveEntities
+m_266   save                    # dev ChunkStorage.save
+f_16    logger                  # the Logger
+f_17    dir                     # folder of the world
+f_18    playerDir               # "players"
+f_280   dataDir                 # "data"
+f_19    sessionId               # time written to session.lock
+m_15    writeSessionLock        # "session.lock"
+m_14    getDir                  # returns dir
+m_31    findChunkFiles          # old chunk files and their folders
+m_30    convertChunkFiles       # into RegionFile
+m_32    deleteFolders           # after the conversion
+m_56    deleteFiles             # files and folders, recursively
+f_65    PATTERN                 # c.x.z.dat
+f_1     PATTERN                 # [0-9a-z] or two of them
+f_8     file                    # the File
+f_9     x                       # from the file name
+f_10    z                       # from the file name
+f_54    files                   # File -> RegionFile, softly referenced
+m_41    get                     # (folder, chunk x, chunk z)
+m_42    takeAddedBytes          # RegionFile.takeAddedBytes
+m_43    getChunkInput           # RegionFile.readChunk
+m_44    getChunkOutput          # RegionFile.getChunkOutput
+m_40    closeAll                # closes every file and clears the map
+f_67    baseDir                 # folder with all worlds
+f_33    baseDir                 # folder of the dimension
+m_132   fixTiles                # ChunkTileFixer.fix on the blocks
+f_191   fixedIds                # id -> id, 0 for unknown tiles
+m_142   fix                     # replaces every id
+# Packets
+f_228   clientReceived          # ids a client may receive
+f_229   serverReceived          # ids a server may receive
+f_31    counters                # id -> Counter
+f_32    packetCount             # counts received packets
+m_195   writeString             # length and characters; "String too big"
+m_194   readString              # (stream, longest length allowed)
+f_42    count                   # number of packets
+f_43    size                    # total size
+m_34    add                     # one packet of a size
+f_46    xa                      # dev Input.xa
+f_47    ya                      # dev Input.ya
+f_48    jumping                 # dev Input.jumping
+f_49    sneaking                # dev Input.sneaking
+f_50    xRot                    # dev Entity.xRot
+f_51    yRot                    # dev Entity.yRot
+f_205   id                      # dev AddEntityPacket.id
+f_206   x                       # dev AddEntityPacket.x
+f_207   y                       # dev AddEntityPacket.y
+f_208   z                       # dev AddEntityPacket.z
+f_209   type                    # dev AddEntityPacket.type; 1 = Lightning
+f_26    id                      # entity id
+f_27    x                       # bed position
+f_28    y                       # bed position
+f_29    z                       # bed position
+f_30    action                  # 0 = goes to sleep
+f_120   messages                # lang keys shown to the player
+f_121   notice                  # 0 = message, 1 = rain starts, 2 = rain stops
+f_233   statId                  # Stat id
+f_234   amount                  # added to the stat
+f_269   itemId                  # item id
+f_270   auxValue                # dev ItemInstance aux value
+f_271   data                    # bytes for the item
+f_351   data                    # entity id of the owner (arrow, fireball), else 0
+f_240   shiftDown               # shift was held
+f_335   dimension               # dimension id
+m_197   handleAddLevelEntity    # AddLevelEntityPacket
+m_286   sendAndQuit             # dev Connection.sendAndQuit after a last packet
+m_33    handleUseBed            # UseBedPacket
+m_133   handleLevelNotice       # LevelNoticePacket
+m_262   handleItemData          # ItemDataPacket
+m_263   handleLevelEvent        # PE LevelEventPacket
+m_198   handleIncreaseStat      # IncreaseStatPacket
+f_336   receivedBytes           # per packet id
+f_337   sentBytes               # per packet id
+m_210   awardServerStat         # stat counted by the server
+# RailTile
+f_235   straightOnly            # goldenRail and detectorRail have no curves
+m_204   isRail                  # (level, x, y, z)
+m_202   isRail                  # (id)
+m_203   isStraightOnly          # returns straightOnly
+m_199   findPower               # follows goldenRail for up to 8 tiles
+m_200   isPoweredRail           # goldenRail that gets or passes on power
+f_246   straightOnly            # of the rail at this position
+# Entity, Player, mobs
+f_349   alwaysVisible           # drawn even outside the view frustum (FishingHook)
+m_209   isInWaterOrRain         # wasInWater or Level.isRainingOn
+m_185   lightningHit            # struck by Lightning
+m_187   mobKilled               # it killed a Mob
+m_223   checkInTile             # dev ItemEntity.checkInTile, moved up to Entity
+f_219   minecartStart           # where the ride began, for achievement onARail
+m_124   countMovement           # dive, swim, climb, walk and fly stats
+m_188   countRiding             # minecart, boat and pig stats
+f_194   life                    # ticks left; 2 = just struck
+f_193   seed                    # shape of the bolt
+f_195   flashes                 # flashes left
+m_186   isPowered               # saved as "powered"
+m_136   getSize                 # dev Slime.setSize
+f_4     smoothFloat1            # unused SmoothFloat
+f_5     smoothFloat2            # unused SmoothFloat
+f_6     smoothFloat3            # unused SmoothFloat
+m_37    isFancyGraphics         # static: options.fancyGraphics
+m_38    useAmbientOcclusion     # static: options.ao; PE Minecraft::useAmbientOcclusion
+m_39    isRenderDebug           # static: options.renderDebug
+m_36    handleCommand           # chat that starts with "/": does nothing
+# GameRenderer, Textures, MobRenderer, dispatchers
+f_44    rainSoundTime           # counts up to the next rain sound
+f_45    volatile1               # unused
+f_239   volatile2               # unused
+m_206   renderWeather           # rain and snow columns
+f_324   pixelsMap               # resource name -> pixels
+m_260   loadPixels              # pixels of a resource
+m_261   getPixels               # pixels of an image
+m_259   getPixels               # pixels of an image into an array
+m_189   prepareArmorOverlay     # armor again while hurt or flashing; prepareArmor unless overridden
+f_230   chargedModel            # larger CreeperModel used as armor of a powered creeper
+f_34    player                  # PE EntityRenderDispatcher::prepare(level, font, player, ...)
+f_66    player                  # PE EntityRenderDispatcher::prepare(level, font, player, ...)
+m_220   hasLowerSky             # false in the sky dimension: no plane below the horizon
+f_364   xOff                    # minus the player's x; dev Particle.xOff
+f_365   yOff                    # minus the player's y
+f_366   zOff                    # minus the player's z
+# Tiles
+f_69    TORCH_OFFSETS           # where the second torch stands, per delay
+f_70    DELAYS                  # 1..4
+f_71    on                      # diode_on
+m_58    hasInput                # signal from behind
+f_242   unusedFlag              # never read
+m_273   isSolidFace             # material is solid; LiquidTile has its own rule
+m_196   isOpen                  # data & 4, like PE TrapDoorTile::isOpen
+f_352   random                  # the Random
+m_35    findFace                # side with a solid tile, 1..4
+f_326   tile                    # tile id, like PE TallgrassFeature
+# Menus
+m_147   shiftClicked            # moves the slot's stack to the other inventory
+m_180   clicked                 # dev AbstractContainerMenu.clicked with the shift key
+m_224   moveItemTo              # (item, first slot, last slot, backwards)
+f_192   containerRows           # getContainerSize() / 9
+f_247   player                  # gets the achievement
+f_189   player                  # gets the craft stat
+m_250   contains                # some slot matches the item
+# GUI and client leftovers
+m_275   clearMessages           # empties guiMessages
+f_216   stepAge                 # own counter of the footprint
+f_217   stepLifetime            # 200 ticks
+f_218   textures                # the Textures
+f_39    lastScreen              # screen to go back to
+f_38    title                   # lang key options.videoTitle
+f_40    options                 # the Options
+f_41    OPTIONS                 # options shown
+f_2     OPTIONS                 # options shown
+f_339   nanoTimeMs              # nanoTime in ms at the last comparison with the system time
+f_340   passedMs                # system ms since that comparison
+f_52    yesText                 # first button
+f_53    noText                  # second button
+m_207   getWordWrapHeight       # height of the text drawn by drawWordWrap
+f_173   exactWidth              # before rounding up
+f_174   exactHeight             # before rounding up
+m_258   init                    # sets pixels
+m_246   init                    # sets pixels
+f_292   pixels                  # dev GrassColor.pixels
+m_245   init                    # sets pixels
+f_3     bedEnemies              # mobs that may appear next to a bed
+m_2     spawnNearSleepers       # true when a mob reached a sleeping player
+m_95    handleWhiteList         # console command whitelist
+m_94    parseInt                # (text, default)
+f_236   nameBuilder             # JsonNodeBuilder of the field name
+f_232   node                    # the number node
+f_212   value                   # text of the string node
+m_146   distanceTo              # dev Entity.distanceTo
+m_231   releaseList             # deletes one group of display lists
+m_28    sendWakeUp              # PlayerCommandPacket 3
+f_35    addressBox              # server address
+f_354   tickCount               # dev vocabulary
+f_122   particles               # the ScreenParticleEngine
+f_380   face                    # unused value from the constructor
+f_21    packList                # the TexturePackSelectionList
+f_129   multiplayerButton       # lang key menu.multiplayer
+m_217   beforeSave              # empty; called before the stats are saved
+f_220   LONGEST_NAME            # length of the longest motive name

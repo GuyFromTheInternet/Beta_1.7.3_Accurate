@@ -1,0 +1,212 @@
+# NOT USED. Names removed from inferred.tsv because they were recognised from memory of later Mojang mappings.
+client:b1.7.3|c|ai	net/minecraft/network/packet/ComplexItemDataPacket	id 131: item type, item id, data bytes (maps)
+client:b1.7.3|c|ax	$MapDecoration	icon on a map (type, x, y, rotation)
+client:b1.7.3|c|b	net/minecraft/stats/AchievementMap	/achievement/map.txt id -> name
+client:b1.7.3|c|c	net/minecraft/world/entity/LightningBolt	ambient.weather.thunder
+client:b1.7.3|c|ca	net/minecraft/network/packet/GameEventPacket	id 70: tile.bed.notValid, rain start/stop
+client:b1.7.3|c|ci	$ItemStatisticsList	stat.depleted column
+client:b1.7.3|c|cm	$FolderFilter	1-2 character base-36 folders
+client:b1.7.3|c|cp	net/minecraft/world/item/ComplexItem	base of items whose data is sent separately (maps)
+client:b1.7.3|c|de	$TexturePackList	list of texture packs
+client:b1.7.3|c|du	net/minecraft/client/gui/GuiParticles	draws /gui/particles.png particles over GUIs
+client:b1.7.3|c|dv	net/minecraft/client/gui/StatsScreen	gui.stats
+client:b1.7.3|c|dx	net/minecraft/world/level/material/MaterialColor	map colours passed to every Material
+client:b1.7.3|c|dz	net/minecraft/world/level/storage/ChunkFile	an old-format chunk file c.<x>.<z>.dat being converted
+client:b1.7.3|c|fa	net/minecraft/network/packet/AddGlobalEntityPacket	id 71: lightning bolt
+client:b1.7.3|c|fm	net/minecraft/world/level/storage/DirectoryLevelStorage	level in a folder: level.dat, players/, data/, session.lock (PE: ExternalFileLevelStorage)
+client:b1.7.3|c|ga	$BlockStatisticsList	stat.mined column
+client:b1.7.3|c|h	net/minecraft/world/level/tile/PistonExtensionTile	id 34, the extended piston head
+client:b1.7.3|c|hc	net/minecraft/world/level/saveddata/SavedDataStorage	data/<id>.dat, idcounts
+client:b1.7.3|c|hf	net/minecraft/stats/MD5String	salted MD5 hex for stats files
+client:b1.7.3|c|hi	net/minecraft/world/level/storage/McRegionLevelStorageSource	getName "Scaevolus' McRegion"
+client:b1.7.3|c|hm	net/minecraft/world/level/saveddata/SavedData	base of saved data objects
+client:b1.7.3|c|hy	net/minecraft/client/renderer/tileentity/PistonPieceRenderer	renders the moving piston piece
+client:b1.7.3|c|hz	$ChunkBuffer	ByteArrayOutputStream written back to the region
+client:b1.7.3|c|iu	net/minecraft/world/level/saveddata/MapItemSavedData	dimension, xCenter, zCenter, scale, colors
+client:b1.7.3|c|iv	$StatisticsList	base list of the stats screen
+client:b1.7.3|c|iy	net/minecraft/client/renderer/MapRenderer	/misc/mapicons.png
+client:b1.7.3|c|kw	net/minecraft/client/gui/GuiParticle	one GUI particle (position, velocity, colour)
+client:b1.7.3|c|ld	net/minecraft/world/level/chunk/storage/McRegionChunkStorage	ChunkStorage on region files
+client:b1.7.3|c|mx	net/minecraft/world/level/storage/McRegionLevelStorage	DirectoryLevelStorage with McRegion chunk storage
+client:b1.7.3|c|nv	$PacketStatistics	per-id count and size
+client:b1.7.3|c|of	net/minecraft/network/packet/AwardStatPacket	id 200
+client:b1.7.3|c|pi	net/minecraft/client/renderer/entity/LightningBoltRenderer
+client:b1.7.3|c|ql	net/minecraft/network/packet/PlayerInputPacket	id 27: strafe/forward/pitch/yaw/jump/sneak
+client:b1.7.3|c|qr	net/minecraft/world/item/PistonTileItem	item for both piston bases (aux value 7)
+client:b1.7.3|c|rj	net/minecraft/world/level/storage/RegionFileCache	region/r.<x>.<z>.mcr files
+client:b1.7.3|c|rs	$ChunkFilter	c.<x>.<z>.dat files
+client:b1.7.3|c|si	$HoldingPlayer	per-player map update state
+client:b1.7.3|c|su	$GeneralStatisticsList	stat.generalButton list
+client:b1.7.3|c|tq	net/minecraft/world/level/storage/DirectoryLevelStorageSource	getName "Old Format" (PE: ExternalFileLevelStorageSource)
+client:b1.7.3|c|tw	net/minecraft/stats/ItemStat	stat with an item id
+client:b1.7.3|c|ut	net/minecraft/world/level/tile/PistonMovingPieceTile	id 36, holds a PistonPieceTileEntity
+client:b1.7.3|c|wk	net/minecraft/stats/StatFormatter	formats a stat value
+client:b1.7.3|c|xi	net/minecraft/stats/StatsCounter	client stats values, stats_<user>.dat
+client:b1.7.3|c|yd	net/minecraft/stats/GeneralStat	adds itself to the general stats list
+client:b1.7.3|c|yu	net/minecraft/world/entity/GlobalEntity	abstract entity kept in the level's global list (lightning)
+client:b1.7.3|f|dx.b:Ldx;	none
+client:b1.7.3|f|dx.f:Ldx;	fire
+client:b1.7.3|f|fd.e:Ljava/util/List;	globalEntities	lightning bolts: kept outside the chunk entity lists
+client:b1.7.3|f|gs.bN:Lbr;	minecartAchievementPos	where riding a minecart started (onARail after 1000 blocks)
+client:b1.7.3|f|ji.c:Ljava/util/HashMap;	loadedPixels	resource name -> int[] pixels (loadTexturePixels cache)
+client:b1.7.3|f|ln.H:I	pushReaction	0 normal, 1 destroyed by pistons, 2 blocks pistons
+client:b1.7.3|f|net/minecraft/client/Minecraft.R:Z	hasCrashed	set before onCrash; destroy() then skips System.exit
+client:b1.7.3|f|net/minecraft/client/Minecraft.b:[B	reserve	10 MB freed when memory runs out
+client:b1.7.3|f|px.D:Z	cameraInCloud	LevelRenderer.isInCloud at the camera; whitens the fog
+client:b1.7.3|f|px.K:I	rainSoundTime	counts up to the next rain sound
+client:b1.7.3|f|px.b:I	anaglyphPass	static: 0 = cyan pass, 1 = red pass
+client:b1.7.3|f|sn.bM:Z	noCulling	LevelRenderer renders it even outside the frustum
+client:b1.7.3|f|uu.ab:Lh;	pistonExtension
+client:b1.7.3|f|uu.ad:Lut;	pistonMovingPiece
+client:b1.7.3|f|uu.br:Z	collectStatistics	tiles with mined statistics; cleared for bed, diode, ...
+client:b1.7.3|m|bv.h()I	getPistonPushReaction	material's push reaction
+client:b1.7.3|m|cv.a(DDDDDDFD)V	renderPistonArmUpDown	arm side quads for facings 0/1
+client:b1.7.3|m|cv.a(Luu;IIIZ)V	tesselatePistonExtensionInWorldNoCulling
+client:b1.7.3|m|cv.b(DDDDDDFD)V	renderPistonArmNorthSouth	arm side quads for facings 2/3
+client:b1.7.3|m|cv.c(DDDDDDFD)V	renderPistonArmWestEast	arm side quads for facings 4/5
+client:b1.7.3|m|cv.c(Luu;IIIZ)Z	tesselatePistonExtensionInWorld	render shape 17; boolean = full-length arm
+client:b1.7.3|m|dc.c(DDD)Z	checkInTile	pushes the entity out of a solid tile
+client:b1.7.3|m|fd.E()V	prepareWeather	rain/thunder levels from the level data at load
+client:b1.7.3|m|fd.F()V	clearWeather	rain and thunder off, timers reset (after sleeping)
+client:b1.7.3|m|fd.a(Ljava/lang/Class;Ljava/lang/String;)Lhm;	getSavedData
+client:b1.7.3|m|fd.a(Ljava/lang/String;Lhm;)V	setSavedData
+client:b1.7.3|m|fd.a(Lsn;)Z	addGlobalEntity
+client:b1.7.3|m|fd.b(Ljava/lang/String;)I	getFreeAuxValueFor	next free id for a saved-data prefix (idcounts)
+client:b1.7.3|m|fd.c()V	findSpawn	sets isFindingSpawn while searching dimension.isValidSpawn
+client:b1.7.3|m|fd.h(F)V	setRainLevel
+client:b1.7.3|m|fd.t(III)Z	isRainingAt
+client:b1.7.3|m|gb.a(Lc;)V	thunderHit	struck by a LightningBolt
+client:b1.7.3|m|gm.a(Liz;Lfd;Lsn;IZ)V	inventoryTick	(item, level, holder, slot, selected): MapItem updates its data
+client:b1.7.3|m|gm.b(Liz;Lfd;Lgs;)V	onCraftedBy	(item, level, player)
+client:b1.7.3|m|gs.F()Z	isPvpAllowed	Player.hurt: players may only be hurt by players when true
+client:b1.7.3|m|gs.a(Lls;)V	killed	callback when this entity killed a mob (Player: killEnemy achievement)
+client:b1.7.3|m|gs.a(Lls;Z)V	alertWolves	tamed wolves of this player attack the mob that hurt it
+client:b1.7.3|m|gs.i(DDD)V	checkMovementStatistics	walk/swim/dive/climb/fall distance stats
+client:b1.7.3|m|gs.j(DDD)V	checkRidingStatistics	minecart/boat/pig distance stats
+client:b1.7.3|m|ji.a(Ljava/awt/image/BufferedImage;[I)[I	loadTexturePixels	BufferedImage -> given int[]
+client:b1.7.3|m|ji.a(Ljava/lang/String;)[I	loadTexturePixels	String -> int[] (like loadTexture -> id)
+client:b1.7.3|m|ji.b(Ljava/awt/image/BufferedImage;)[I	loadTexturePixels	BufferedImage -> new int[]
+client:b1.7.3|m|ln.j()I	getPushReaction
+client:b1.7.3|m|ln.k()Lln;	destroyOnPush	pushReaction = 1
+client:b1.7.3|m|ln.l()Lln;	notPushable	pushReaction = 2
+client:b1.7.3|m|n.a(DDDF)Z	isInCloud	LevelRenderer: always false in b1.7.3
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Ljava/lang/String;)Z	handleClientCommand	chat starting with "/": nothing handled on the client
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Lmh;)V	crashed	marks hasCrashed and calls onCrash
+client:b1.7.3|m|net/minecraft/client/Minecraft.t()Z	isGuiEnabled	static: GUI not hidden (F1)
+client:b1.7.3|m|net/minecraft/client/Minecraft.u()Z	useFancyGraphics	static
+client:b1.7.3|m|net/minecraft/client/Minecraft.v()Z	useAmbientOcclusion	static (PE keeps a static flag of this name)
+client:b1.7.3|m|net/minecraft/client/Minecraft.w()Z	renderDebug	static: debug screen (F3) on
+client:b1.7.3|m|px.c(F)V	renderSnowAndRain
+client:b1.7.3|m|rp.d(Lxp;IIII)Z	isFaceSolid	material at the position isSolid (LiquidTile adds the top face)
+client:b1.7.3|m|sn.af()Z	isInWaterOrRain
+client:b1.7.3|m|uu.p()Z	isCollectingStatistics	Stats creates a mined stat only when true
+client:b1.7.3|m|uu.q()Luu;	setNotCollectStatistics
+server:b1.2_01|c|dy	net/minecraft/server/PlayerDataStorage	b1.2 server players/<name>.dat
+server:b1.7.3|c|af	net/minecraft/server/ServerCommand	command text + its source
+server:b1.7.3|c|ci	net/minecraft/server/GuiLogOutputHandler	logging Handler that writes to the GUI log area
+server:b1.7.3|c|cu	net/minecraft/server/ServerConnectionListener	"Listen thread"; hands sockets to pending connections
+server:b1.7.3|c|dg	net/minecraft/server/Tickable	tick()
+server:b1.7.3|c|dm	net/minecraft/server/ServerLevelListener	LevelListener that forwards level events to players
+server:b1.7.3|c|eg	net/minecraft/server/DerivedServerLevel	a ServerLevel sharing another one's data (b1.6+ nether)
+server:b1.7.3|c|fc	net/minecraft/server/PlayerList	players, bans, ops, white-list
+server:b1.7.3|c|ff	net/minecraft/server/TrackedEntity	one tracked entity: sends add/move packets
+server:b1.7.3|c|gy	net/minecraft/server/StatsComponent	"Memory use: "
+server:b1.7.3|c|ha	net/minecraft/server/PlayerConnection	server side of a logged-in player's connection (cf. ClientConnection)
+server:b1.7.3|c|i	net/minecraft/server/PlayerListComponent	JList of player names
+server:b1.7.3|c|mb	net/minecraft/server/CommandSource	sendMessage(String), getName()
+server:b1.7.3|c|nf	net/minecraft/server/ServerGui	"Minecraft server" window
+server:b1.7.3|c|nl	net/minecraft/server/EntityTracker	"Entity is already tracked!"
+server:b1.7.3|c|oo	net/minecraft/server/PlayerChunkMap	"Too big view radius!"
+server:b1.7.3|c|pu	net/minecraft/server/ServerPlayerGameMode	server-side digging/using for one player
+server:b1.7.3|c|q	$ServerWindowAdapter	stops the server when the GUI window closes
+server:b1.7.3|c|y	$PlayerChunk	players watching one chunk
+server:b1.7.3|f|fc.d:[Loo;	playerChunkMaps	[0] overworld, [1] nether
+server:b1.7.3|f|fc.o:Z	doWhiteList	white-list property
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.i:Ljava/lang/String;	progressStatus
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.r:Ljava/util/List;	tickables
+server:b1.7.3|m|fc.a()I	getMaxRange	view range in blocks
+server:b1.7.3|m|fc.a(DDDDILgt;)V	broadcast	packet to players within range of a point in a dimension
+server:b1.7.3|m|fc.a(I)Loo;	getPlayerChunkMap	by dimension
+server:b1.7.3|m|fc.a(Ldl;)V	updatePlayerDimension	moves a player to the chunk map of its dimension
+server:b1.7.3|m|fc.a(Ldl;Ldp;)V	sendLevelInfo	time and rain state for a player entering a level
+server:b1.7.3|m|fc.a(Lee;Ljava/lang/String;)Ldl;	getPlayerForLogin	bans, white-list, max players, duplicate names
+server:b1.7.3|m|fc.a(Lem;DDDDILgt;)V	broadcast	same, except one player
+server:b1.7.3|m|fc.a(Lgt;)V	broadcastAll	packet to every player
+server:b1.7.3|m|fc.a(Lgt;I)V	broadcastAll	packet to every player in a dimension
+server:b1.7.3|m|fc.a([Ldp;)V	setLevel	takes the player IO from the levels' storage
+server:b1.7.3|m|fc.b(Ldl;)V	load	player IO
+server:b1.7.3|m|fc.c()Ljava/lang/String;	getPlayerNames
+server:b1.7.3|m|fc.c(Ldl;)V	add
+server:b1.7.3|m|fc.d()V	saveAll
+server:b1.7.3|m|fc.d(Ldl;)V	move
+server:b1.7.3|m|fc.e(Ldl;)V	remove
+server:b1.7.3|m|fc.f()V	reloadWhiteList
+server:b1.7.3|m|fc.g(Ldl;)V	sendAllPlayerInfo	refreshes the player's inventory menu and health
+server:b1.7.3|m|fc.g(Ljava/lang/String;)Z	isWhiteListed
+server:b1.7.3|m|fc.j(Ljava/lang/String;)V	broadcastToAllOps
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a()V	halt	running = false
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ldg;)V	addTickable
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ljava/lang/String;Lmb;)V	handleConsoleInput	queues a ServerCommand
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.b()V	handleConsoleInputs	runs the queued commands
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.e()V	endProgress
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.f()V	saveAllChunks	"Saving chunks"
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.g()V	stopServer	"Stopping server"
+client:b1.7.3|f|fm.c:Ljava/io/File;	playerDir	"players"
+client:b1.7.3|f|ki.c:Ljava/util/Set;	clientReceived	ids a client may receive
+client:b1.7.3|f|ki.d:Ljava/util/Set;	serverReceived	ids a server may receive
+client:b1.7.3|f|px.K:I	rainSoundTime	counts up to the next rain sound
+client:b1.7.3|f|xm.q:D	xScrollTarget	scroll position it moves to
+client:b1.7.3|f|xm.r:D	yScrollTarget	scroll position it moves to
+client:b1.7.3|m|fd.F()V	stopWeather	clears rain and thunder after sleeping
+client:b1.7.3|m|ge.b(I)V	releaseList	deletes one group of display lists
+client:b1.7.3|m|gi.b_(F)F	getWetShade	darkens the fur while wet
+client:b1.7.3|m|gi.z()F	getTailAngle	angry, tame by health, or wild
+client:b1.7.3|m|rp.d(Lxp;IIII)Z	isSolidFace	material is solid; LiquidTile has its own rule
+client:b1.7.3|m|sn.af()Z	isInWaterOrRain	wasInWater or Level.isRainingOn
+client:b1.7.3|m|ub.a(IIII)V	drawHorizontalLine	(x0, x1, y, colour)
+client:b1.7.3|m|ub.b(IIII)V	drawVerticalLine	(x, y0, y1, colour)
+client:b1.7.3|m|uk.b(F)F	getXOff	offset of the moving tile
+client:b1.7.3|m|uk.c(F)F	getYOff	offset of the moving tile
+client:b1.7.3|m|uk.d(F)F	getZOff	offset of the moving tile
+client:b1.7.3|f|c.a:J	seed	shape of the bolt
+client:b1.7.3|f|c.c:I	flashes	flashes left
+client:b1.7.3|f|cv.a:Z	fancy	static; set from options.fancyGraphics each frame
+client:b1.7.3|f|dx.a:[Ldx;	colors	MaterialColor[16] by id
+client:b1.7.3|f|dx.p:I	col	RGB colour
+client:b1.7.3|f|gi.f:Z	wet	was in water or rain since the last shake
+client:b1.7.3|f|ji.m:Ljava/awt/image/BufferedImage;	missingNoImage	64x64 image used when a resource is missing
+client:b1.7.3|f|jl.a:Ljava/util/Map;	statsById	id -> Stat
+client:b1.7.3|f|jl.b:Ljava/util/List;	all	every registered Stat
+client:b1.7.3|f|kd.w:Z	hasRain	false in biomes made with setNoRain
+client:b1.7.3|f|lg.l:F	yDragScale	scroll per pixel while dragging the bar
+client:b1.7.3|f|ln.C:Ldx;	color	MaterialColor of the material (map colour)
+client:b1.7.3|f|ok.a:Ljava/util/Set;	toDrop	chunk positions to unload
+client:b1.7.3|f|wo.b:[I	DELAYS	1..4
+client:b1.7.3|m|da.j()V	tabPressed	called by a TextBox on '\t'; CreateWorldScreen moves the focus
+client:b1.7.3|m|gi.v()Z	isWet	returns wet
+client:b1.7.3|m|h.c(I)I	getFacing	data & 7
+client:b1.7.3|m|jq.a(ILfd;IIIZ)Z	canPush	(id, level, x, y, z, may be destroyed)
+client:b1.7.3|m|jq.d(I)I	getFacing	data & 7
+client:b1.7.3|m|jq.e(I)Z	isExtended	data & 8
+client:b1.7.3|m|kd.c()Z	hasSnow	returns snowCovered
+client:b1.7.3|m|kd.d()Z	hasRain	!snowCovered && rain allowed
+client:b1.7.3|m|kd.e()Lkd;	setNoRain	sets hasRain false (like dev setSnowCovered)
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Ljava/lang/String;)Z	handleCommand	chat that starts with "/": does nothing
+client:b1.7.3|m|pc.d(I)Z	isRail	(id)
+client:b1.7.3|m|pc.h(Lfd;III)Z	isRail	(level, x, y, z)
+client:b1.7.3|m|uu.l()Luu;	setIndestructible	setDestroyTime(-1)
+server:b1.5_02|f|net/minecraft/server/MinecraftServer.k:Lmj;	entityTracker	the only EntityTracker
+server:b1.7.3|c|ff	net/minecraft/server/TrackedEntity	one entry of EntityTracker
+server:b1.7.3|c|nl	net/minecraft/server/EntityTracker	"Entity is already tracked!"
+server:b1.7.3|f|dl.f:Ljava/util/List;	chunksToSend	chunks in view whose data was not sent yet
+server:b1.7.3|f|dp.E:Z	noSave	console command save-off
+server:b1.7.3|f|ff.c:I	updateInterval	ticks between movement packets
+server:b1.7.3|f|ff.m:Z	moved	moved 4 blocks since the last scan
+server:b1.7.3|f|he.a:Z	autoCreate	getChunk creates missing chunks (set while a portal is searched)
+server:b1.7.3|f|he.b:Ljava/util/Set;	toDrop	chunk positions to unload
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.k:[Lnl;	entityTrackers	EntityTracker per dimension
+server:b1.7.3|m|dl.o()V	initMenu	makes the player listen to its own container menu
+server:b1.7.3|m|dp.b(Llq;Z)V	forceTick	tick without the spawn-animals and rider checks
+server:b1.7.3|m|ha.c(Ljava/lang/String;)V	handleCommand	chat that starts with "/"
+server:b1.7.3|m|he.d(II)V	drop	marks a chunk for unloading unless it is near the spawn
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.b(I)Lnl;	getEntityTracker	by dimension

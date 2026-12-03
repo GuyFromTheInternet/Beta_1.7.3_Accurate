@@ -1,0 +1,53 @@
+# Classes renamed after the 2026-12-02 audit. Every line cites what the name comes from.
+client/gui/Screen_1                              net/minecraft/client/gui/StatisticsScreen            # lang key gui.stats; stat.generalButton/blocksButton/itemsButton
+client/gui/Screen_1$Inner_5                      $StatList                                            # ScrolledSelectionList of the stats screen
+client/gui/Screen_1$Inner_6                      $GeneralList                                         # behind stat.generalButton
+client/gui/Screen_1$Inner_4                      $BlocksList                                          # behind stat.blocksButton (stat.mined column)
+client/gui/Screen_1$Inner_10                     $ItemsList                                           # behind stat.itemsButton (stat.depleted column)
+client/skins/TexturePackSelectScreen$Inner_1     $TexturePackSelectionList                            # named like PE WorldSelectionList of SelectWorldScreen
+client/renderer/entity/EntityRenderer_1          net/minecraft/client/renderer/entity/LightningRenderer        # renders Lightning
+client/renderer/tileentity/TileEntityRenderer_1  net/minecraft/client/renderer/tileentity/PistonPieceRenderer  # renders PE PistonPieceEntity (dev: SignRenderer for SignTileEntity)
+network/packet/Packet$Inner_3                    $Counter                                             # number and total size of packets, per packet id
+network/packet/Packet_1                          net/minecraft/network/packet/InputPacket             # id 27: same values as dev client Input (xa, ya, jumping, sneaking) plus rotations
+network/packet/Packet_2                          net/minecraft/network/packet/LevelNoticePacket       # id 70: 0 = tile.bed.notValid, 1 = rain starts, 2 = rain stops
+network/packet/Packet_3                          net/minecraft/network/packet/AddLevelEntityPacket    # id 71: type 1 = Lightning (like dev AddEntityPacket)
+network/packet/Packet_4                          net/minecraft/network/packet/IncreaseStatPacket      # id 200: stat id, amount
+network/packet/Packet_5                          net/minecraft/network/packet/ItemDataPacket          # id 131: item id, aux value, bytes
+network/packet/PacketListener_1                  net/minecraft/server/PlayerPacketListener            # PacketListener of one joined player
+server/Class_7                                   net/minecraft/server/ConnectionAcceptor              # "Listen thread": accepts sockets, ticks connections
+server/Class_8                                   net/minecraft/server/ServerLevelListener             # dev LevelListener of a PE ServerLevel
+server/Class_9                                   net/minecraft/server/ServerPlayers                   # joined players, bans, ops, white-list
+server/Class_10                                  net/minecraft/server/EntityTracker                   # "Entity is already tracked!"
+server/Class_11                                  net/minecraft/server/TrackedEntity                   # one entry of EntityTracker
+server/Class_12                                  net/minecraft/server/PlayerViewMap                   # "Too big view radius!": which chunks each player sees
+server/Class_12$Inner_9                          $ViewedChunk                                         # "Failed to add player. ... already is in chunk"
+server/Class_13                                  net/minecraft/server/ServerGameMode                  # what dev GameMode does, server side, for one player
+server/Interface_1                               net/minecraft/server/TickListener                    # one no-argument method, called from MinecraftServer's tick
+server/ServerLevel_1                             net/minecraft/server/LinkedServerLevel               # second ServerLevel that shares the first one's saved data storage
+stats/Stat_1                                     net/minecraft/stats/GeneralStat                      # list behind stat.generalButton
+stats/Stat_2                                     net/minecraft/stats/ItemStat                         # Stat with an item id (stat.itemsButton)
+unnamed/Interface_2                              net/minecraft/stats/StatValueFormat                  # int value -> text
+unnamed/Class_14                                 net/minecraft/stats/PlayerStats                      # type of PE minecraft->stats: award(stat, count); stats_*.dat
+unnamed/Class_15                                 net/minecraft/world/level/material/MaterialTint      # colour of a Material on maps
+unnamed/Class_16                                 net/minecraft/world/level/storage/SavedDataStorage   # type of PE savedDataStorage (named like levelStorage: LevelStorage)
+unnamed/Class_17                                 net/minecraft/world/level/storage/SavedData          # what SavedDataStorage holds
+unnamed/Class_18                                 net/minecraft/world/level/storage/MapSavedData       # SavedData of the map item (xCenter, scale, colors)
+unnamed/Class_18$Inner_11                        $MapMarker                                           # type, x, z, rotation of an icon on the map
+unnamed/Class_18$Inner_7                         $MapViewer                                           # a player holding the map and what it was sent
+unnamed/Class_19                                 net/minecraft/client/renderer/MapDrawer              # draws a MapSavedData; /misc/mapicons.png
+unnamed/Class_1                                  net/minecraft/world/level/storage/OldChunkFile       # old-format chunk file (x, z) sorted while converting
+unnamed/Class_2                                  net/minecraft/world/level/storage/FileLevelStorage        # PE ExternalFileLevelStorage does this job
+unnamed/Class_6                                  net/minecraft/world/level/storage/FileLevelStorageSource  # getName "Old Format"; PE ExternalFileLevelStorageSource
+unnamed/Class_4                                  net/minecraft/world/level/storage/McRegionLevelStorage    # storage opened by the "Scaevolus' McRegion" source
+unnamed/Class_20                                 net/minecraft/world/level/storage/McRegionLevelStorageSource  # getName "Scaevolus' McRegion"
+unnamed/Class_20$Inner_12                        $FolderNameFilter                                    # FileFilter [0-9a-z]|([0-9a-z][0-9a-z])
+unnamed/Class_20$Inner_8                         $ChunkNameFilter                                     # FilenameFilter c.x.z.dat
+unnamed/Class_3                                  net/minecraft/world/level/chunk/storage/McRegionChunkStorage  # ChunkStorage over McRegion files
+unnamed/Class_5                                  net/minecraft/world/level/storage/RegionFiles        # open PE RegionFile objects by r.x.z.mcr file
+world/level/storage/RegionFile$Inner_2           $ChunkOutput                                         # ByteArrayOutputStream that writes the chunk into the RegionFile on close
+world/entity/Entity_1                            net/minecraft/world/entity/LevelEntity               # entity kept in the Level's own list, not in chunks
+world/entity/Entity_2                            net/minecraft/world/entity/Lightning                 # ambient.weather.thunder; PE lightningTime
+world/item/Item_1                                net/minecraft/world/item/DataItem                    # item whose data is sent with ItemDataPacket
+world/item/TileItem_1                            net/minecraft/world/item/PistonItem                  # TileItem of the pistons: places them with data 7
+world/level/tile/EntityTile_1                    net/minecraft/world/level/tile/PistonPieceTile       # tile of PE PistonPieceEntity
+world/level/tile/Tile_1                          net/minecraft/world/level/tile/PistonArmTile         # the arm in front of an extended piston

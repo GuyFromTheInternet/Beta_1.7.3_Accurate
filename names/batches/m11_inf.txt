@@ -1,0 +1,149 @@
+# I18n
+f_256   language                # the Language singleton
+m_205   get                     # get with arguments for the text
+# Stat
+f_345   id                      # "Duplicate stat id"
+f_461   localOnly               # multiplayer: counted by the client itself, never sent by the server
+f_462   mapId                   # AchievementIds entry: id string used in the stats checksum
+f_457   valueFormat             # StatValueFormat for showing a count
+f_458   integerFormat           # NumberFormat.getIntegerInstance
+f_459   decimalFormat           # DecimalFormat("########0.00")
+f_463   plainFormat             # integerFormat; default of the short constructor
+f_464   timeFormat              # ticks -> s, m, h, d, y
+f_465   distanceFormat          # cm -> cm, m, km
+m_329   setLocalOnly            # sets localOnly
+m_252   register                # adds to Stats and fails on a duplicate id
+m_245   isAchievement           # true only in Achievement
+m_350   formatValue             # valueFormat.format(value)
+m_261   format                  # StatValueFormat's only method
+# AchievementIds, SaltedMD5, DescriptionFormatter, ItemStat
+f_250   instance                # singleton; dev vocabulary
+f_251   ids                     # /achievement/map.txt: number -> id string
+m_202   get                     # id string for a number
+f_414   salt                    # put in front of the text
+m_317   hash                    # MD5 of salt + text
+m_315   format                  # DescriptionFormatter's only method
+f_338   itemId                  # id given to the constructor
+m_248   getItemId               # returns itemId
+# Achievement
+f_434   x                       # position on the achievement screen
+f_435   y                       # position on the achievement screen
+f_335   parent                  # achievement that must be had first
+f_437   description             # "achievement.<id>.desc"
+f_438   descriptionFormatter    # optional DescriptionFormatter
+f_436   icon                    # ItemInstance shown
+f_439   otherFrame              # drawn with the second frame of achievement/bg.png (onARail, flyPig)
+m_331   setOtherFrame           # sets otherFrame
+m_333   hasOtherFrame           # returns otherFrame
+m_330   setDescriptionFormatter # sets descriptionFormatter
+m_332   getDescription          # description, formatted when a formatter is set
+# Achievements: field = the id string
+f_379   minX                    # smallest x of all achievements
+f_380   minY                    # smallest y
+f_381   maxX                    # largest x
+f_382   maxY                    # largest y
+f_383   achievements            # list of all; printed as "<n> achievements"
+f_622   openInventory           # id string
+f_384   mineWood                # id string
+f_385   buildWorkBench          # id string
+f_386   buildPickaxe            # id string
+f_387   buildFurnace            # id string
+f_388   acquireIron             # id string
+f_389   buildHoe                # id string
+f_390   makeBread               # id string
+f_391   bakeCake                # id string
+f_392   buildBetterPickaxe      # id string
+f_393   cookFish                # id string
+f_394   onARail                 # id string
+f_395   buildSword              # id string
+f_396   killEnemy               # id string
+f_397   killCow                 # id string
+f_398   flyPig                  # id string
+m_304   init                    # empty: loads the class
+# Stats: field = the part after "stat."
+f_273   statsById               # id -> Stat
+f_276   all                     # every registered Stat
+f_422   general                 # list behind stat.generalButton
+f_423   itemStats               # list behind stat.itemsButton
+f_424   blockStats              # list behind stat.blocksButton
+f_280   startGame               # stat.startGame
+f_281   createWorld             # stat.createWorld
+f_282   loadWorld               # stat.loadWorld
+f_283   joinMultiplayer         # stat.joinMultiplayer
+f_284   leaveGame               # stat.leaveGame
+f_285   playOneMinute           # stat.playOneMinute
+f_286   walkOneCm               # stat.walkOneCm
+f_287   swimOneCm               # stat.swimOneCm
+f_288   fallOneCm               # stat.fallOneCm
+f_289   climbOneCm              # stat.climbOneCm
+f_290   flyOneCm                # stat.flyOneCm
+f_425   diveOneCm               # stat.diveOneCm
+f_426   minecartOneCm           # stat.minecartOneCm
+f_427   boatOneCm               # stat.boatOneCm
+f_428   pigOneCm                # stat.pigOneCm
+f_292   jump                    # stat.jump
+f_293   drop                    # stat.drop
+f_294   damageDealt             # stat.damageDealt
+f_295   damageTaken             # stat.damageTaken
+f_296   deaths                  # stat.deaths
+f_297   mobKills                # stat.mobKills
+f_298   playerKills             # stat.playerKills
+f_299   fishCaught              # stat.fishCaught
+f_301   itemCrafted             # stat.craftItem, named like PE itemUsed
+f_272   itemBroken              # stat.breakItem, named like PE itemUsed
+f_274   tileStatsDone           # set by initTileStats
+f_275   itemStatsDone           # set by initItemStats
+m_440   init                    # empty: loads the class
+m_229   initTileStats           # used/broken stats for ids below Tile.tiles.length
+m_235   initItemStats           # used/broken stats for the item ids above
+m_237   initCraftedStats        # runs when both are done: one stat per recipe result
+m_230   createMinedStats        # "stat.mineBlock"
+m_234   createUsedStats         # "stat.useItem"
+m_236   createBrokenStats       # "stat.breakItem", only items that can be depleted
+m_232   mergeVariants           # lit/unlit, flowing/still, ... share one stat
+m_233   mergeStat               # (stats, from id, to id)
+m_322   getStat                 # statsById.get
+# Tile
+f_451   minedStat               # whether Stats makes a mined stat for the tile
+m_348   hasMinedStat            # returns minedStat
+m_349   setNoMinedStat          # sets minedStat false
+# PlayerStats
+f_471   totals                  # every count, sent or not
+f_472   unsent                  # counts written to stats_<name>_unsent.dat
+f_473   changed                 # set when something was awarded
+f_474   syncher                 # the StatsSyncher
+m_359   add                     # adds to one of the two maps
+m_355   getUnsent               # copy of unsent
+m_358   addAll                  # adds a map to unsent and totals
+m_363   mergeTotals             # totals = given map + unsent
+m_366   addUnsent               # adds a map to unsent only
+m_356   parse                   # JSON text -> stats; "CHECKSUM MISMATCH"
+m_357   toJson                  # stats -> JSON text with checksum
+m_360   hasAchievement          # totals contains it
+m_364   hasParent               # no parent, or the parent is had
+m_361   getValue                # count of a stat, 0 if none
+m_365   saveNow                 # StatsSyncher.saveNow(unsent)
+m_367   tick                    # saves when changed and the syncher is free
+# StatsSyncher
+f_362   busy                    # "while StatsSyncher is busy!"
+f_363   received                # stats read by the background thread, merged on tick
+f_364   failed                  # stats to put back into unsent on tick
+f_365   playerStats             # owner
+f_366   unsentFile              # stats_<name>_unsent.dat
+f_367   statsFile               # stats_<name>.dat
+f_581   unsentTmpFile           # stats_<name>_unsent.tmp
+f_582   statsTmpFile            # stats_<name>.tmp
+f_583   unsentOldFile           # stats_<name>_unsent.old
+f_584   statsOldFile            # stats_<name>.old
+f_368   user                    # the User whose name is in the file names
+f_369   saveDelay               # ticks until the next save is allowed
+f_370   sendDelay               # second countdown, only counted down
+m_373   renameOldCase           # files saved under a name with capitals -> lower case
+m_434   loadAny                 # from .dat, else .old, else .tmp
+m_272   load                    # reads one file
+m_274   save                    # writes .tmp, keeps the last file as .old
+m_266   getStats                # "Can't get stats from server while StatsSyncher is busy!"
+m_273   saveStats               # "Can't save stats while StatsSyncher is busy!"
+m_277   saveNow                 # waits for the thread, then saves
+m_275   canSave                 # not busy, no delay, nothing pending
+m_278   tick                    # counts down, hands over received stats

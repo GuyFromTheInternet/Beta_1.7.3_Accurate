@@ -1,0 +1,3 @@
+# Level.getTopSolidBlock: b1.6 changed it to also stop at liquids and kept an unchanged copy (f) under a new name.
+# Evidence: client call sites follow the modified body; PE Level::getTopSolidBlock contains the liquid check.
+m da.e(II)I dh.e(II)I

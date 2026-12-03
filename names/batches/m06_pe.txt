@@ -1,0 +1,13 @@
+# GameRenderer: PE GameRenderer.h
+f_78    smoothTurnX                  # mouse X through SmoothFloat when smoothCamera
+f_79    smoothTurnY
+f_84    thirdDistance
+f_85    thirdDistanceO
+f_86    thirdRotation
+f_87    thirdRotationO
+f_88    thirdTilt
+f_89    thirdTiltO
+f_90    fovOffset                    # added in getFov
+f_91    fovOffsetO
+f_92    cameraRoll
+f_75    cameraRollO

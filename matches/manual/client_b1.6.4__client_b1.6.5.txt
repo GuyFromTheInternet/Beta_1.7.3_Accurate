@@ -1,0 +1,3 @@
+# Options$Option: b1.6.5 replaced the on/off option (string LIMIT_FRAMERATE, options.limitFramerate) with a three-step one
+# (string FRAMERATE_LIMIT, options.framerateLimit, fpsLimit).
+!f hr.i:Lhr;

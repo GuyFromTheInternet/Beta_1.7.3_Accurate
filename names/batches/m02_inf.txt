@@ -1,0 +1,28 @@
+# Level
+f_537   globalEntities               # lightning bolts: kept outside the chunk entity lists
+f_532   oRainLevel
+f_533   rainLevel
+f_534   oThunderLevel
+f_535   thunderLevel
+f_536   lightningTime                # sky flash countdown
+f_662   savedDataStorage
+m_335   findSpawn                    # sets isFindingSpawn while searching dimension.isValidSpawn
+m_545   getUndarkenedRawBrightness   # chunk raw brightness with no sky darkening (time of day ignored)
+m_536   getBrightness                # overload with a minimum light level
+m_449   addGlobalEntity
+m_650   addTileEntities              # to pendingTileEntities while updatingTileEntities
+m_447   prepareWeather               # rain/thunder levels from the level data at load
+m_453   tickWeather
+m_448   clearWeather                 # rain and thunder off, timers reset (after sleeping)
+m_334   getPlayer                    # by name
+m_22    checkSession                 # levelStorage.checkSession()
+m_29    allPlayersAsleep             # every player has slept long enough
+m_450   getThunderLevel
+m_451   getRainLevel
+m_452   setRainLevel
+m_445   isThundering
+m_446   isRaining
+m_454   isRainingAt
+m_542   setSavedData
+m_541   getSavedData
+m_543   getFreeAuxValueFor           # next free id for a saved-data prefix (idcounts)

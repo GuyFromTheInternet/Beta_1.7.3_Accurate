@@ -1,0 +1,12 @@
+# int text height
+--- a/net/minecraft/client/gui/Font.java
++++ b/net/minecraft/client/gui/Font.java
+@@ -253,7 +253,7 @@
+         } else {
+             String[] var4 = var1.split(" ");
+             int var5 = 0;
+-            byte var6 = 0;
++            int var6 = 0;
+ 
+             while (var5 < var4.length) {
+                 String var7 = var4[var5++] + " ";

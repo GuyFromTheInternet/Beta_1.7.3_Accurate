@@ -1,0 +1,12 @@
+# element type
+--- a/net/minecraft/world/item/crafting/ShapelessRecipy.java
++++ b/net/minecraft/world/item/crafting/ShapelessRecipy.java
+@@ -19,7 +19,7 @@
+     }
+ 
+     public boolean matches(CraftingContainer var1) {
+-        ArrayList var2 = new ArrayList<>(this.ingredients);
++        ArrayList<ItemInstance> var2 = new ArrayList<>(this.ingredients);
+ 
+         for (int var3 = 0; var3 < 3; var3++) {
+             for (int var4 = 0; var4 < 3; var4++) {

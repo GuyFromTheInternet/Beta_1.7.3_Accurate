@@ -1,0 +1,3 @@
+# NormalDimension: a constructor-only stub in the dev jar; b1.6 Dimension.getNew(0) returns a constructor-only
+# Dimension subclass for the overworld (the nether is HellDimension, the sky dimension is new).
+c net/minecraft/world/level/dimension/NormalDimension rc

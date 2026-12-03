@@ -1,0 +1,10 @@
+# inferred: Textures, ItemRenderer, LevelRenderer
+f_658   loadedPixels                 # resource name -> int[] pixels (loadTexturePixels cache)
+f_374   missingNoImage               # 64x64 image used when a resource is missing
+m_506   loadTexturePixels            # String -> int[] (like loadTexture -> id)
+m_508   loadTexturePixels            # BufferedImage -> new int[]
+m_505   loadTexturePixels            # BufferedImage -> given int[]
+m_507   loadTexture                  # (pixels, width, height, id): upload to GL
+f_466   useColor                     # copied into TileRenderer.useColor
+m_361   renderGuiItem                # (font, textures, id, data, icon, x, y)
+m_510   deleteChunkLists             # MemoryTracker releases the chunk display lists

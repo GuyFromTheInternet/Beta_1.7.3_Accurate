@@ -1,0 +1,284 @@
+{
+ "_comment": "Every client and server build from b1.2_02 to b1.7.3 (incl. test builds). 'prev' is the build each one is matched against. 'pair' links a server to the client of the same release for cross-side matching. Order = chronological.",
+ "vault": "https://vault.omniarchive.uk/archive/java",
+ "dev": {
+  "id": "dev",
+  "path": "b1.2_02-20110517 (1).jar"
+ },
+ "client": [
+  {
+   "id": "b1.2_02",
+   "path": "client-beta/b1.2/b1.2_02.jar",
+   "prev": "dev"
+  },
+  {
+   "id": "b1.2_02-launcher",
+   "path": "client-beta/b1.2/b1.2_02-launcher.jar",
+   "mojang": "b1.2_02",
+   "prev": "b1.2_02"
+  },
+  {
+   "id": "b1.3-1713",
+   "path": "client-beta/b1.3/b1.3-1713.jar",
+   "prev": "b1.2_02"
+  },
+  {
+   "id": "b1.3-1733",
+   "path": "client-beta/b1.3/b1.3-1733.jar",
+   "prev": "b1.3-1713"
+  },
+  {
+   "id": "b1.3-1750",
+   "path": "client-beta/b1.3/b1.3-1750.jar",
+   "mojang": "b1.3b",
+   "prev": "b1.3-1733"
+  },
+  {
+   "id": "b1.3-pcgamer",
+   "path": "client-beta/b1.3/demo/b1.3-pcgamer.jar",
+   "prev": "b1.3-1750"
+  },
+  {
+   "id": "b1.3_01",
+   "path": "client-beta/b1.3/b1.3_01.jar",
+   "mojang": "b1.3_01",
+   "prev": "b1.3-1750"
+  },
+  {
+   "id": "b1.4-1507",
+   "path": "client-beta/b1.4/b1.4-1507.jar",
+   "prev": "b1.3_01"
+  },
+  {
+   "id": "b1.4-1634",
+   "path": "client-beta/b1.4/b1.4-1634.jar",
+   "mojang": "b1.4",
+   "prev": "b1.4-1507"
+  },
+  {
+   "id": "b1.4_01",
+   "path": "client-beta/b1.4/b1.4_01.jar",
+   "mojang": "b1.4_01",
+   "prev": "b1.4-1634"
+  },
+  {
+   "id": "b1.5",
+   "path": "client-beta/b1.5/b1.5.jar",
+   "mojang": "b1.5",
+   "prev": "b1.4_01"
+  },
+  {
+   "id": "b1.5_01",
+   "path": "client-beta/b1.5/b1.5_01.jar",
+   "mojang": "b1.5_01",
+   "prev": "b1.5"
+  },
+  {
+   "id": "b1.6-tb3",
+   "path": "client-beta/b1.6/pre/b1.6-tb3.jar",
+   "prev": "b1.5_01"
+  },
+  {
+   "id": "b1.6",
+   "path": "client-beta/b1.6/b1.6.jar",
+   "mojang": "b1.6",
+   "prev": "b1.6-tb3"
+  },
+  {
+   "id": "b1.6.1",
+   "path": "client-beta/b1.6/b1.6.1.jar",
+   "mojang": "b1.6.1",
+   "prev": "b1.6"
+  },
+  {
+   "id": "b1.6.2",
+   "path": "client-beta/b1.6/b1.6.2.jar",
+   "mojang": "b1.6.2",
+   "prev": "b1.6.1"
+  },
+  {
+   "id": "b1.6.3",
+   "path": "client-beta/b1.6/b1.6.3.jar",
+   "mojang": "b1.6.3",
+   "prev": "b1.6.2"
+  },
+  {
+   "id": "b1.6.4",
+   "path": "client-beta/b1.6/b1.6.4.jar",
+   "mojang": "b1.6.4",
+   "prev": "b1.6.3"
+  },
+  {
+   "id": "b1.6.5",
+   "path": "client-beta/b1.6/b1.6.5.jar",
+   "mojang": "b1.6.5",
+   "prev": "b1.6.4"
+  },
+  {
+   "id": "b1.6.6",
+   "path": "client-beta/b1.6/b1.6.6.jar",
+   "mojang": "b1.6.6",
+   "prev": "b1.6.5"
+  },
+  {
+   "id": "b1.7",
+   "path": "client-beta/b1.7/b1.7.jar",
+   "mojang": "b1.7",
+   "prev": "b1.6.6"
+  },
+  {
+   "id": "b1.7_01",
+   "path": "client-beta/b1.7/b1.7_01.jar",
+   "prev": "b1.7"
+  },
+  {
+   "id": "b1.7.2",
+   "path": "client-beta/b1.7/b1.7.2.jar",
+   "mojang": "b1.7.2",
+   "prev": "b1.7_01"
+  },
+  {
+   "id": "b1.7.3",
+   "path": "client-beta/b1.7/b1.7.3.jar",
+   "mojang": "b1.7.3",
+   "prev": "b1.7.2"
+  }
+ ],
+ "server": [
+  {
+   "id": "b1.2_01",
+   "path": "server-beta/b1.2/b1.2_01.jar",
+   "pair": "b1.2_02"
+  },
+  {
+   "id": "b1.3-1647",
+   "path": "server-beta/b1.3/b1.3-1647.jar",
+   "prev": "b1.2_01",
+   "pair": "b1.3-1713"
+  },
+  {
+   "id": "b1.3-1731",
+   "path": "server-beta/b1.3/b1.3-1731.jar",
+   "prev": "b1.3-1647",
+   "pair": "b1.3_01"
+  },
+  {
+   "id": "b1.4",
+   "path": "server-beta/b1.4/b1.4.jar",
+   "prev": "b1.3-1731",
+   "pair": "b1.4-1634"
+  },
+  {
+   "id": "b1.4_01",
+   "path": "server-beta/b1.4/b1.4_01.jar",
+   "prev": "b1.4",
+   "pair": "b1.4_01"
+  },
+  {
+   "id": "b1.5",
+   "path": "server-beta/b1.5/b1.5.jar",
+   "prev": "b1.4_01",
+   "pair": "b1.5"
+  },
+  {
+   "id": "b1.5_01",
+   "path": "server-beta/b1.5/b1.5_01.jar",
+   "prev": "b1.5",
+   "pair": "b1.5_01"
+  },
+  {
+   "id": "b1.5_02",
+   "path": "server-beta/b1.5/b1.5_02.jar",
+   "prev": "b1.5_01",
+   "pair": "b1.5_01"
+  },
+  {
+   "id": "b1.6-tb3",
+   "path": "server-beta/b1.6/pre/b1.6-tb3.jar",
+   "prev": "b1.5_02",
+   "pair": "b1.6-tb3"
+  },
+  {
+   "id": "b1.6-trailer",
+   "path": "server-beta/b1.6/pre/b1.6-trailer.jar",
+   "prev": "b1.6-tb3",
+   "pair": "b1.6-tb3"
+  },
+  {
+   "id": "b1.6",
+   "path": "server-beta/b1.6/b1.6.jar",
+   "prev": "b1.6-trailer",
+   "pair": "b1.6"
+  },
+  {
+   "id": "b1.6.1",
+   "path": "server-beta/b1.6/b1.6.1.jar",
+   "prev": "b1.6",
+   "pair": "b1.6.1"
+  },
+  {
+   "id": "b1.6.2",
+   "path": "server-beta/b1.6/b1.6.2.jar",
+   "prev": "b1.6.1",
+   "pair": "b1.6.2"
+  },
+  {
+   "id": "b1.6.3",
+   "path": "server-beta/b1.6/b1.6.3.jar",
+   "prev": "b1.6.2",
+   "pair": "b1.6.3"
+  },
+  {
+   "id": "b1.6.4",
+   "path": "server-beta/b1.6/b1.6.4.jar",
+   "prev": "b1.6.3",
+   "pair": "b1.6.4"
+  },
+  {
+   "id": "b1.6.5",
+   "path": "server-beta/b1.6/b1.6.5.jar",
+   "prev": "b1.6.4",
+   "pair": "b1.6.5"
+  },
+  {
+   "id": "b1.6.6",
+   "path": "server-beta/b1.6/b1.6.6.jar",
+   "prev": "b1.6.5",
+   "pair": "b1.6.6"
+  },
+  {
+   "id": "b1.7",
+   "path": "server-beta/b1.7/b1.7.jar",
+   "prev": "b1.6.6",
+   "pair": "b1.7"
+  },
+  {
+   "id": "b1.7_01",
+   "path": "server-beta/b1.7/b1.7_01.jar",
+   "prev": "b1.7",
+   "pair": "b1.7_01"
+  },
+  {
+   "id": "b1.7.2",
+   "path": "server-beta/b1.7/b1.7.2.jar",
+   "prev": "b1.7_01",
+   "pair": "b1.7.2"
+  },
+  {
+   "id": "b1.7.3",
+   "path": "server-beta/b1.7/b1.7.3.jar",
+   "prev": "b1.7.2",
+   "pair": "b1.7.3"
+  }
+ ],
+ "libraries": [
+  {
+   "id": "argo",
+   "comment": "JSON library bundled (obfuscated) in clients from b1.5. Mojang's copy predates 2.19 (Sept 2011), the earliest release on Maven Central; all matched members have the same names in 2.19-2.23.",
+   "url": "https://repo1.maven.org/maven2/net/sourceforge/argo/argo/2.19-RELEASE/argo-2.19-RELEASE.jar",
+   "sha1": "f547ebc399917472913cca385b2d9b635aa27c1e",
+   "path": "jars/lib-argo/argo-2.19-RELEASE.jar",
+   "match": "client:b1.5"
+  }
+ ]
+}

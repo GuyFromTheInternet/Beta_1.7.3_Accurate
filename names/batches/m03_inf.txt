@@ -1,0 +1,21 @@
+# Player / Entity / Mob
+f_546   minecartAchievementPos       # where riding a minecart started (onARail after 1000 blocks)
+f_672   changingDimensionDelay       # handleInsidePortal waits while > 0
+f_673   isInsidePortal               # set by handleInsidePortal
+f_670   portalTime
+f_671   oPortalTime
+m_458   isPvpAllowed                 # Player.hurt: players may only be hurt by players when true
+m_360   alertWolves                  # tamed wolves of this player attack the mob that hurt it
+m_359   getBedRespawnPosition        # static: loads the chunks around a bed, null if the bed is gone
+m_460   awardStat                    # awardStat(stat, 1)
+m_326   awardStat                    # (stat, count)
+m_361   checkMovementStatistics      # walk/swim/dive/climb/fall distance stats
+m_461   checkRidingStatistics        # minecart/boat/pig distance stats
+m_459   killed                       # callback when this entity killed a mob (Player: killEnemy achievement)
+f_804   minBrightness                # getBrightness never returns less (inventory preview sets 1.0)
+f_747   noCulling                    # LevelRenderer renders it even outside the frustum
+m_325   makeStepSound                # move() plays step sounds only when true
+m_502   isInWaterOrRain
+m_455   thunderHit                   # struck by a LightningBolt
+m_532   checkInTile                  # pushes the entity out of a solid tile
+m_352   getMaxHeadXRot               # lookAt(lookingAt, 10, getMaxHeadXRot())

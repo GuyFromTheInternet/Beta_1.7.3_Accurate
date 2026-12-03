@@ -1,0 +1,24 @@
+# classes named from the PE source (matched by behaviour; see notes)
+Class_1                 util/SmoothFloat                                    # PE util/SmoothFloat.h: same getNewDeltaValue body
+Class_3                 net/minecraft/world/level/storage/LevelData         # PE LevelData: same NBT keys and accessors
+Class_5                 net/minecraft/Direction                             # PE Direction: DIRECTION_FACING {3,4,2,5}, DIRECTION_OPPOSITE {2,3,0,1}, RELATIVE_DIRECTION_FACING[4][6]
+Class_9                 net/minecraft/world/level/storage/RegionFile        # PE RegionFile: sector offsets, readChunk/writeChunk
+Class_12                net/minecraft/world/level/storage/LevelSummary      # PE LevelSummary: id, name, lastPlayed, sizeOnDisk; sorted by lastPlayed
+Class_13                net/minecraft/world/level/storage/MemoryLevelStorage   # PE MemoryLevelStorage: no-op storage used by the multiplayer level
+Interface_1             net/minecraft/world/level/storage/LevelStorageSource   # PE LevelStorageSource: getName/getLevelList/getDataTagFor/selectLevel/...
+Interface_2             net/minecraft/world/level/storage/LevelStorage      # PE LevelStorage: prepareLevel/createChunkStorage/saveLevelData
+Class_35                net/minecraft/world/level/biome/Biome$MobSpawnerData   # PE Biome::MobSpawnerData: mob class + spawn weight
+Class_36                net/minecraft/world/entity/player/BedSleepingResult    # PE BedSleepingResult (Player.h): OK, NOT_POSSIBLE_HERE, NOT_POSSIBLE_NOW, ...
+ChatScreen_1            net/minecraft/client/gui/InBedScreen                # PE InBedScreen: chat screen with a leave-bed button
+Tile_1                  net/minecraft/world/level/tile/BedTile              # PE BedTile
+Tile_4                  net/minecraft/world/level/tile/WebTile              # PE WebTile (descriptionId web)
+Tile_5                  net/minecraft/world/level/tile/TrapDoorTile         # PE TrapDoorTile (descriptionId trapdoor)
+Bush_2                  net/minecraft/world/level/tile/TallGrass            # PE TallGrass (id 31, descriptionId tallgrass)
+Item_1                  net/minecraft/world/item/BedItem                    # PE BedItem
+Item_4                  net/minecraft/world/item/ShearsItem                 # PE ShearsItem
+TileItem_1              net/minecraft/world/item/StoneSlabTileItem          # PE StoneSlabTileItem
+TileItem_2              net/minecraft/world/item/SaplingTileItem            # PE SaplingTileItem
+TileItem_4              net/minecraft/world/item/LeafTileItem               # PE LeafTileItem
+Material_2              net/minecraft/world/level/material/DecorationMaterial   # PE: plant, decoration and topSnow are DecorationMaterial (same overrides)
+Feature_1               net/minecraft/world/level/levelgen/feature/TallgrassFeature   # PE TallgrassFeature(tile, data)
+Packet_7                net/minecraft/network/packet/LevelEventPacket       # PE LevelEventPacket(eventId, x, y, z, data)

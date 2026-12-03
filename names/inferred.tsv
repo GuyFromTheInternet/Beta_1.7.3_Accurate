@@ -1,0 +1,1268 @@
+# inferred names: node key (build|kind|obfkey) <TAB> name <TAB> note. Written by scripts/add_names.py.
+client:b1.3-pcgamer|c|cf	net/minecraft/client/gamemode/DemoMode	PC Gamer demo game mode (demo.reminder)
+client:b1.3-pcgamer|c|eo	net/minecraft/client/gui/BuyGameScreen	PC Gamer demo "Purchase now!" (PE has a BuyGameScreen with the same purpose)
+client:b1.3-pcgamer|c|nl	net/minecraft/world/level/DemoLevel	PC Gamer demo level ("glacier")
+client:b1.3-pcgamer|c|no	net/minecraft/client/DemoUser	PC Gamer demo: name "DemoUser"
+client:b1.3-pcgamer|f|cf.c:Z	demoOver	after time 120500
+client:b1.3-pcgamer|f|cf.d:I	reminderTicks	ticks since the last demo.reminder
+client:b1.3-pcgamer|f|ei.m:Lhx;	multiplayerButton	switched off when offline
+client:b1.3-pcgamer|f|ei.n:Lhx;	resetDemoButton	"Reset demo world"
+client:b1.3-pcgamer|f|eo.a:I	imageWidth	dev AbstractContainerScreen.imageWidth
+client:b1.3-pcgamer|f|eo.h:I	imageHeight	dev AbstractContainerScreen.imageHeight
+client:b1.3-pcgamer|f|eo.i:Ljava/lang/String;	link	url under the mouse, opened on a click
+client:b1.3-pcgamer|f|eo.k:I	day	"The demo is over (day "
+client:b1.3-pcgamer|f|mt.a:D	exactWidth	before rounding up
+client:b1.3-pcgamer|f|mt.b:D	exactHeight	before rounding up
+client:b1.3-pcgamer|f|nl.u:J	SEED	"glacier".hashCode()
+client:b1.3-pcgamer|m|cf.e()V	showReminder	demo.reminder
+client:b1.3-pcgamer|m|ei.j()Lqt;	getDemoWorld	LevelSummary with id "Demo"
+client:b1.3-pcgamer|m|eo.b(IIF)V	renderBg	dev AbstractContainerScreen.renderBg
+client:b1.4-1634|c|sv	net/minecraft/client/gui/SupplyCrateScreen	b1.4 "Steve Co. Supply Crate" store screen
+client:b1.4-1634|f|sv.a:I	imageWidth	dev AbstractContainerScreen.imageWidth
+client:b1.4-1634|f|sv.i:I	imageHeight	dev AbstractContainerScreen.imageHeight
+client:b1.4-1634|m|ch.q_()V	openSupplyCrate	opens the SupplyCrateScreen
+client:b1.4-1634|m|iq.h(Leb;III)Z	isFullChest	dev ChestTile.isFullChest
+client:b1.4-1634|m|sv.a(F)V	renderBg	dev AbstractContainerScreen.renderBg
+client:b1.4-1634|m|sv.j()V	renderLabels	dev AbstractContainerScreen.renderLabels
+client:b1.4_01|c|dp	net/minecraft/stats/Achievements	b1.4 achievement list (achievement.openInventory...)
+client:b1.4_01|c|ud	net/minecraft/stats/TimeStat	b1.4: only stat.playOneMinute uses it; holds a DecimalFormat
+client:b1.4_01|f|ao.a:Ljava/text/DecimalFormat;	decimalFormat	DecimalFormat("########0.00")
+client:b1.4_01|f|dp.a:Ljava/util/List;	achievements	every Achievement
+client:b1.4_01|f|dp.b:Llk;	openInventory	id string
+client:b1.4_01|f|dp.c:Llk;	mineWood	id string
+client:b1.4_01|f|dp.d:Llk;	buildWorkBench	id string
+client:b1.4_01|f|hs.b:Ljava/util/List;	general	stats that are neither achievement nor ItemStat
+client:b1.4_01|f|hs.c:Ljava/util/List;	blockStats	ItemStats with a tile id
+client:b1.4_01|f|hs.d:Ljava/util/List;	itemStats	other ItemStats
+client:b1.4_01|f|lk.a:I	x	position on the achievement screen
+client:b1.4_01|f|lk.b:I	y	position on the achievement screen
+client:b1.4_01|f|rq.d:Ljava/lang/String;	title	first line
+client:b1.4_01|f|rq.e:Ljava/lang/String;	text	second line
+client:b1.4_01|f|ru.f:Ljava/lang/String;	mapId	AchievementIds entry
+client:b1.4_01|f|te.a:Ljava/util/Map;	unsent	unused first map, where b1.5 has unsent
+client:b1.4_01|f|te.b:Ljava/util/Map;	totals	count of each stat
+client:b1.4_01|f|ud.a:Ljava/text/DecimalFormat;	decimalFormat	DecimalFormat("########0.00")
+client:b1.4_01|m|hs.a(Lru;)V	register	"Duplicate stat id: "
+client:b1.5_01|m|bw.a(Lii;II)V	moveItemTo	(item, first slot, last slot)
+client:b1.5_01|m|ge.f()Z	isResultSlot	true in ResultSlot and FurnaceResultSlot; PE BaseContainerMenu::isResultSlot
+client:b1.6-tb3|f|uk.m:Ljava/text/DecimalFormat;	decimalFormat	unused DecimalFormat
+client:b1.6.4|f|da.bO:Ljava/util/ArrayList;	tileBoxes	filled by Tile.addAABBs
+client:b1.6.4|f|pb.y:Z	flushNeeded	the write thread flushes the stream when set
+client:b1.6.4|f|si.f:Ljava/util/ArrayList;	tileBoxes	filled by Tile.addAABBs
+client:b1.6.4|m|si.a(III)Z	isInsideTile	one of the tile's boxes touches the entity
+client:b1.6.6|c|oq	net/minecraft/world/level/material/PortalMaterial	b1.6: used only by Material.portal
+client:b1.7.3|c|ai	net/minecraft/network/packet/ItemDataPacket	id 131: item id, aux value, bytes
+client:b1.7.3|c|ax	$MapMarker	type, x, z, rotation of an icon on the map
+client:b1.7.3|c|ay	net/minecraft/world/level/dimension/SkyDimension	Dimension.getNew(1)
+client:b1.7.3|c|b	net/minecraft/stats/AchievementIds	reads /achievement/map.txt: id -> name
+client:b1.7.3|c|c	net/minecraft/world/entity/Lightning	ambient.weather.thunder; PE lightningTime
+client:b1.7.3|c|ca	net/minecraft/network/packet/LevelNoticePacket	id 70: 0 = tile.bed.notValid, 1 = rain starts, 2 = rain stops
+client:b1.7.3|c|ci	$ItemsList	behind stat.itemsButton (stat.depleted column)
+client:b1.7.3|c|cj	net/minecraft/stats/StatsSyncher	named in its own messages ("StatsSyncher is busy!")
+client:b1.7.3|c|cm	$FolderNameFilter	FileFilter [0-9a-z]|([0-9a-z][0-9a-z])
+client:b1.7.3|c|cp	net/minecraft/world/item/DataItem	item whose data is sent with ItemDataPacket
+client:b1.7.3|c|de	$TexturePackSelectionList	named like PE WorldSelectionList of SelectWorldScreen
+client:b1.7.3|c|du	net/minecraft/client/gui/ScreenParticleEngine	/gui/particles.png; what dev ParticleEngine is, for screens
+client:b1.7.3|c|dv	net/minecraft/client/gui/StatisticsScreen	lang key gui.stats; stat.generalButton/blocksButton/itemsButton
+client:b1.7.3|c|dx	net/minecraft/world/level/material/MaterialTint	colour of a Material on maps
+client:b1.7.3|c|dz	net/minecraft/world/level/storage/OldChunkFile	old-format chunk file (x, z) sorted while converting
+client:b1.7.3|c|eg	net/minecraft/world/level/tile/entity/RecordPlayerTileEntity	saves "Record"
+client:b1.7.3|c|ep	net/minecraft/stats/Achievements	b1.5+ achievement list
+client:b1.7.3|c|f	argo/jdom/JsonStringNodeBuilder	older Argo: builds aJsonString(value)
+client:b1.7.3|c|fa	net/minecraft/network/packet/AddLevelEntityPacket	id 71: type 1 = Lightning (like dev AddEntityPacket)
+client:b1.7.3|c|fj	net/minecraft/client/gui/CreateWorldScreen	selectWorld.create
+client:b1.7.3|c|fm	net/minecraft/world/level/storage/FileLevelStorage	PE ExternalFileLevelStorage does this job
+client:b1.7.3|c|ga	$BlocksList	behind stat.blocksButton (stat.mined column)
+client:b1.7.3|c|gi	net/minecraft/world/entity/animal/Wolf	/mob/wolf.png, Angry/Sitting/Owner
+client:b1.7.3|c|gl	net/minecraft/client/particle/FootstepParticle	addParticle "footstep"
+client:b1.7.3|c|gt	net/minecraft/stats/DescriptionFormatter	formats an achievement description
+client:b1.7.3|c|h	net/minecraft/world/level/tile/PistonArmTile	the arm in front of an extended piston
+client:b1.7.3|c|hc	net/minecraft/world/level/storage/SavedDataStorage	type of PE savedDataStorage (named like levelStorage: LevelStorage)
+client:b1.7.3|c|hf	net/minecraft/stats/SaltedMD5	MessageDigest MD5 of salt + text, as hex
+client:b1.7.3|c|hi	net/minecraft/world/level/storage/McRegionLevelStorageSource	getName "Scaevolus' McRegion"
+client:b1.7.3|c|hm	net/minecraft/world/level/storage/SavedData	what SavedDataStorage holds
+client:b1.7.3|c|hw	net/minecraft/world/level/WaterColor	/misc/watercolor.png (named like GrassColor, FoliageColor)
+client:b1.7.3|c|hy	net/minecraft/client/renderer/tileentity/PistonPieceRenderer	renders PE PistonPieceEntity (dev: SignRenderer for SignTileEntity)
+client:b1.7.3|c|hz	$ChunkOutput	ByteArrayOutputStream that writes the chunk into the RegionFile on close
+client:b1.7.3|c|iu	net/minecraft/world/level/storage/MapSavedData	SavedData of the map item (xCenter, scale, colors)
+client:b1.7.3|c|iv	$StatList	ScrolledSelectionList of the stats screen
+client:b1.7.3|c|iy	net/minecraft/client/renderer/MapDrawer	draws a MapSavedData; /misc/mapicons.png
+client:b1.7.3|c|jb	net/minecraft/world/level/tile/DeadBush	id 32, descriptionId deadbush (named like TallGrass)
+client:b1.7.3|c|jd	net/minecraft/world/level/levelgen/SkyLevelSource	chunk generator of the sky dimension
+client:b1.7.3|c|jk	net/minecraft/client/gui/RenameWorldScreen	selectWorld.renameTitle
+client:b1.7.3|c|jq	net/minecraft/world/level/tile/PistonBaseTile	pistonBase / pistonStickyBase
+client:b1.7.3|c|jz	net/minecraft/network/packet/UseBedPacket	id 17: entity, action 0 = sleep in bed at x,y,z
+client:b1.7.3|c|kc	net/minecraft/client/particle/HeartParticle	addParticle "heart"
+client:b1.7.3|c|ks	net/minecraft/world/level/tile/LockedChestTile	id 95 (b1.4 April-fools locked chest): removes itself on tick
+client:b1.7.3|c|kt	net/minecraft/world/level/levelgen/feature/DeadBushFeature	places Tile deadbush
+client:b1.7.3|c|kw	net/minecraft/client/gui/ScreenParticle	one particle of ScreenParticleEngine
+client:b1.7.3|c|ld	net/minecraft/world/level/chunk/storage/McRegionChunkStorage	ChunkStorage over McRegion files
+client:b1.7.3|c|mu	net/minecraft/client/particle/SnowShovelParticle	addParticle "snowshovel"
+client:b1.7.3|c|mx	net/minecraft/world/level/storage/McRegionLevelStorage	storage opened by the "Scaevolus' McRegion" source
+client:b1.7.3|c|nj	net/minecraft/client/gui/VideoSettingsScreen	options.videoTitle
+client:b1.7.3|c|nv	$Counter	number and total size of packets, per packet id
+client:b1.7.3|c|ny	net/minecraft/stats/Achievement	achievement.<id>.desc
+client:b1.7.3|c|o	net/minecraft/client/model/WolfModel	model of the wolf (/mob/wolf.png)
+client:b1.7.3|c|oc	argo/jdom/JsonNumberNodeBuilder	older Argo: builds aJsonNumber(value)
+client:b1.7.3|c|of	net/minecraft/network/packet/IncreaseStatPacket	id 200: stat id, amount
+client:b1.7.3|c|ok	net/minecraft/world/level/chunk/ServerChunkCache	gatherStats "ServerChunkCache: "
+client:b1.7.3|c|ou	net/minecraft/world/level/material/PortalMaterial	only Material.portal uses it
+client:b1.7.3|c|ph	net/minecraft/world/level/tile/DetectorRailTile	descriptionId detectorRail
+client:b1.7.3|c|pi	net/minecraft/client/renderer/entity/LightningRenderer	renders Lightning
+client:b1.7.3|c|qk	net/minecraft/world/item/StackableFoodItem	food with its own max stack size (cookie)
+client:b1.7.3|c|ql	net/minecraft/network/packet/InputPacket	id 27: same values as dev client Input (xa, ya, jumping, sneaking) plus rotations
+client:b1.7.3|c|qr	net/minecraft/world/item/PistonItem	TileItem of the pistons: places them with data 7
+client:b1.7.3|c|rj	net/minecraft/world/level/storage/RegionFiles	open PE RegionFile objects by r.x.z.mcr file
+client:b1.7.3|c|rs	$ChunkNameFilter	FilenameFilter c.x.z.dat
+client:b1.7.3|c|ry	net/minecraft/world/level/biome/SkyBiome	setName("Sky")
+client:b1.7.3|c|si	$MapViewer	a player holding the map and what it was sent
+client:b1.7.3|c|su	$GeneralList	behind stat.generalButton
+client:b1.7.3|c|tq	net/minecraft/world/level/storage/FileLevelStorageSource	getName "Old Format"; PE ExternalFileLevelStorageSource
+client:b1.7.3|c|tw	net/minecraft/stats/ItemStat	Stat with an item id (stat.itemsButton)
+client:b1.7.3|c|ty	argo/jdom/JsonFalseNodeBuilder	older Argo: build() = aJsonFalse()
+client:b1.7.3|c|ua	argo/jdom/JsonTrueNodeBuilder	older Argo: build() = aJsonTrue()
+client:b1.7.3|c|uc	argo/jdom/JsonNullNodeBuilder	older Argo: build() = aJsonNull()
+client:b1.7.3|c|ut	net/minecraft/world/level/tile/PistonPieceTile	tile of PE PistonPieceEntity
+client:b1.7.3|c|vi	net/minecraft/world/level/chunk/ChunkTileFixer	zeroes unknown tile ids in loaded chunks
+client:b1.7.3|c|vq	net/minecraft/world/inventory/FurnaceResultSlot	awards achievements when taking iron ingots / cooked fish
+client:b1.7.3|c|vu	net/minecraft/client/gui/AchievementPopup	achievement.get toast (and the unlicensed-copy notice)
+client:b1.7.3|c|we	net/minecraft/client/renderer/entity/WolfRenderer	renderer for the wolf
+client:b1.7.3|c|wk	net/minecraft/stats/StatValueFormat	int value -> text
+client:b1.7.3|c|wo	net/minecraft/world/level/tile/DiodeTile	descriptionId diode (ids 93/94)
+client:b1.7.3|c|wr	net/minecraft/world/item/MapItem	descriptionId map
+client:b1.7.3|c|x	net/minecraft/client/gui/OutOfMemoryScreen	"Out of memory!"
+client:b1.7.3|c|xi	net/minecraft/stats/PlayerStats	type of PE minecraft->stats: award(stat, count); stats_*.dat
+client:b1.7.3|c|xm	net/minecraft/client/gui/AchievementScreen	"Achievements", achievement/bg.png
+client:b1.7.3|c|yd	net/minecraft/stats/GeneralStat	list behind stat.generalButton
+client:b1.7.3|c|yu	net/minecraft/world/entity/LevelEntity	entity kept in the Level's own list, not in chunks
+client:b1.7.3|f|ai.a:S	itemId	item id
+client:b1.7.3|f|ai.b:S	auxValue	dev ItemInstance aux value
+client:b1.7.3|f|ai.c:[B	data	bytes for the item
+client:b1.7.3|f|ax.a:B	type	icon
+client:b1.7.3|f|ax.b:B	x	position on the map
+client:b1.7.3|f|ax.c:B	z	position on the map
+client:b1.7.3|f|ax.d:B	rotation	0..15
+client:b1.7.3|f|b.a:Lb;	instance	singleton; dev vocabulary
+client:b1.7.3|f|b.b:Ljava/util/Map;	ids	/achievement/map.txt: number -> id string
+client:b1.7.3|f|bb.a:Z	useColor	copied into TileRenderer.useColor
+client:b1.7.3|f|bj.a:Ljava/lang/Class;	mobClass	PE MobSpawnerData.mobClassId: the Java field holds the Class itself
+client:b1.7.3|f|c.a:J	shapeSeed	shape of the bolt
+client:b1.7.3|f|c.b:I	life	dev PrimedTnt.life; ticks left, 2 = just struck
+client:b1.7.3|f|c.c:I	flashesLeft	flashes left
+client:b1.7.3|f|ca.a:[Ljava/lang/String;	messages	lang keys shown to the player
+client:b1.7.3|f|ca.b:I	notice	0 = message, 1 = rain starts, 2 = rain stops
+client:b1.7.3|f|cd.b:I	containerRows	dev ContainerScreen.containerRows: getContainerSize() / 9
+client:b1.7.3|f|cj.a:Z	busy	"while StatsSyncher is busy!"
+client:b1.7.3|f|cj.b:Ljava/util/Map;	received	stats read by the background thread, merged on tick
+client:b1.7.3|f|cj.c:Ljava/util/Map;	failed	stats to put back into unsent on tick
+client:b1.7.3|f|cj.d:Lxi;	playerStats	owner
+client:b1.7.3|f|cj.e:Ljava/io/File;	unsentFile	stats_<name>_unsent.dat
+client:b1.7.3|f|cj.f:Ljava/io/File;	statsFile	stats_<name>.dat
+client:b1.7.3|f|cj.g:Ljava/io/File;	unsentTmpFile	stats_<name>_unsent.tmp
+client:b1.7.3|f|cj.h:Ljava/io/File;	statsTmpFile	stats_<name>.tmp
+client:b1.7.3|f|cj.i:Ljava/io/File;	unsentOldFile	stats_<name>_unsent.old
+client:b1.7.3|f|cj.j:Ljava/io/File;	statsOldFile	stats_<name>.old
+client:b1.7.3|f|cj.k:Lgr;	user	the User whose name is in the file names
+client:b1.7.3|f|cj.l:I	saveDelay	ticks until the next save is allowed
+client:b1.7.3|f|cj.m:I	sendDelay	second countdown, only counted down
+client:b1.7.3|f|cm.a:Ljava/util/regex/Pattern;	PATTERN	[0-9a-z] or two of them
+client:b1.7.3|f|co.l:[Lht;	OPTIONS	options shown
+client:b1.7.3|f|cv.a:Z	fancyGraphics	static; set from options.fancyGraphics each frame
+client:b1.7.3|f|cv.b:Z	useColor	renderTile applies the tile's data colour when set (ItemRenderer toggles it)
+client:b1.7.3|f|cv.g:I	northRotation	texture rotation (0-3) used by renderNorth; set for piston facings
+client:b1.7.3|f|cv.h:I	southRotation	used by renderSouth
+client:b1.7.3|f|cv.i:I	eastRotation	used by renderEast
+client:b1.7.3|f|cv.j:I	westRotation	used by renderWest
+client:b1.7.3|f|cv.k:I	downRotation	used by renderFaceDown
+client:b1.7.3|f|cv.l:I	upRotation	used by renderFaceUp
+client:b1.7.3|f|da.h:Ldu;	particles	the ScreenParticleEngine
+client:b1.7.3|f|dc.bN:Lcu;	smoothFloat1	unused SmoothFloat
+client:b1.7.3|f|dc.bO:Lcu;	smoothFloat2	unused SmoothFloat
+client:b1.7.3|f|dc.bP:Lcu;	smoothFloat3	unused SmoothFloat
+client:b1.7.3|f|do.a:Lnh;	language	the Language singleton
+client:b1.7.3|f|du.a:Ljava/util/List;	particles	dev ParticleEngine.particles
+client:b1.7.3|f|du.b:Lnet/minecraft/client/Minecraft;	minecraft	the Minecraft
+client:b1.7.3|f|dv.a:Lda;	lastScreen	screen to go back to
+client:b1.7.3|f|dv.i:Ljava/lang/String;	title	lang key gui.stats
+client:b1.7.3|f|dv.j:Lbb;	itemRenderer	the ItemRenderer
+client:b1.7.3|f|dv.l:Lsu;	generalList	the GeneralList
+client:b1.7.3|f|dv.m:Lci;	itemsList	the ItemsList
+client:b1.7.3|f|dv.n:Lga;	blocksList	the BlocksList
+client:b1.7.3|f|dv.o:Lxi;	stats	the PlayerStats
+client:b1.7.3|f|dv.p:Llg;	currentList	list being shown
+client:b1.7.3|f|dx.a:[Ldx;	tints	MaterialTint by id
+client:b1.7.3|f|dx.b:Ldx;	air	dev Material.air uses it
+client:b1.7.3|f|dx.c:Ldx;	grass	dev Material.grass uses it
+client:b1.7.3|f|dx.d:Ldx;	sand	dev Material.sand uses it
+client:b1.7.3|f|dx.e:Ldx;	cloth	dev Material.cloth uses it
+client:b1.7.3|f|dx.f:Ldx;	lava	first used by dev Material.lava
+client:b1.7.3|f|dx.g:Ldx;	ice	dev Material.ice uses it
+client:b1.7.3|f|dx.h:Ldx;	metal	dev Material.metal uses it
+client:b1.7.3|f|dx.i:Ldx;	plant	dev Material.plant uses it
+client:b1.7.3|f|dx.j:Ldx;	snow	dev Material.snow uses it
+client:b1.7.3|f|dx.k:Ldx;	clay	dev Material.clay uses it
+client:b1.7.3|f|dx.l:Ldx;	dirt	dev Material.dirt uses it
+client:b1.7.3|f|dx.m:Ldx;	stone	dev Material.stone uses it
+client:b1.7.3|f|dx.n:Ldx;	water	dev Material.water uses it
+client:b1.7.3|f|dx.o:Ldx;	wood	dev Material.wood uses it
+client:b1.7.3|f|dx.p:I	rgb	RGB colour
+client:b1.7.3|f|dx.q:I	id	index into colors; dev vocabulary id
+client:b1.7.3|f|dz.a:Ljava/io/File;	file	the File
+client:b1.7.3|f|dz.b:I	x	from the file name
+client:b1.7.3|f|dz.c:I	z	from the file name
+client:b1.7.3|f|ep.a:I	minX	smallest x of all achievements
+client:b1.7.3|f|ep.b:I	minY	smallest y
+client:b1.7.3|f|ep.c:I	maxX	largest x
+client:b1.7.3|f|ep.d:I	maxY	largest y
+client:b1.7.3|f|ep.e:Ljava/util/List;	achievements	list of all; printed as "<n> achievements"
+client:b1.7.3|f|ep.f:Lny;	openInventory	id string
+client:b1.7.3|f|ep.g:Lny;	mineWood	id string
+client:b1.7.3|f|ep.h:Lny;	buildWorkBench	id string
+client:b1.7.3|f|ep.i:Lny;	buildPickaxe	id string
+client:b1.7.3|f|ep.j:Lny;	buildFurnace	id string
+client:b1.7.3|f|ep.k:Lny;	acquireIron	id string
+client:b1.7.3|f|ep.l:Lny;	buildHoe	id string
+client:b1.7.3|f|ep.m:Lny;	makeBread	id string
+client:b1.7.3|f|ep.n:Lny;	bakeCake	id string
+client:b1.7.3|f|ep.o:Lny;	buildBetterPickaxe	id string
+client:b1.7.3|f|ep.p:Lny;	cookFish	id string
+client:b1.7.3|f|ep.q:Lny;	onARail	id string
+client:b1.7.3|f|ep.r:Lny;	buildSword	id string
+client:b1.7.3|f|ep.s:Lny;	killEnemy	id string
+client:b1.7.3|f|ep.t:Lny;	killCow	id string
+client:b1.7.3|f|ep.u:Lny;	flyPig	id string
+client:b1.7.3|f|f.a:Ljava/lang/String;	value	text of the string node
+client:b1.7.3|f|fa.a:I	id	dev AddEntityPacket.id
+client:b1.7.3|f|fa.b:I	x	dev AddEntityPacket.x
+client:b1.7.3|f|fa.c:I	y	dev AddEntityPacket.y
+client:b1.7.3|f|fa.d:I	z	dev AddEntityPacket.z
+client:b1.7.3|f|fa.e:I	type	dev AddEntityPacket.type; 1 = Lightning
+client:b1.7.3|f|fd.e:Ljava/util/List;	levelEntities	LevelEntity list
+client:b1.7.3|f|fd.n:I	lightningFlash	ticks the sky is lit by Lightning
+client:b1.7.3|f|fj.a:Lda;	lastScreen	screen to go back to
+client:b1.7.3|f|fj.i:Lro;	nameBox	world name
+client:b1.7.3|f|fj.j:Lro;	seedBox	seed
+client:b1.7.3|f|fj.l:Ljava/lang/String;	resultFolder	lang key selectWorld.resultFolder
+client:b1.7.3|f|fj.m:Z	done	the world is already being created
+client:b1.7.3|f|fm.a:Ljava/util/logging/Logger;	logger	the Logger
+client:b1.7.3|f|fm.b:Ljava/io/File;	dir	folder of the world
+client:b1.7.3|f|fm.c:Ljava/io/File;	playersDir	folder "players"
+client:b1.7.3|f|fm.d:Ljava/io/File;	dataDir	"data"
+client:b1.7.3|f|fm.e:J	sessionId	time written to session.lock
+client:b1.7.3|f|ft.l:Lde;	packList	the TexturePackSelectionList
+client:b1.7.3|f|fu.l:Lke;	multiplayerButton	lang key menu.multiplayer
+client:b1.7.3|f|gi.a:Z	wantsItem	the player it looks at holds a bone (wild) or meat (tame)
+client:b1.7.3|f|gi.b:F	headTilt	grows while wantsItem
+client:b1.7.3|f|gi.c:F	headTiltO	last tick's value
+client:b1.7.3|f|gi.f:Z	furWet	was in water or rain since the last shake
+client:b1.7.3|f|gi.g:Z	shaking	mob.wolf.shake
+client:b1.7.3|f|gi.h:F	shakeTime	counts up while shaking
+client:b1.7.3|f|gi.i:F	shakeTimeO	last tick's value
+client:b1.7.3|f|gl.a:I	stepAge	own counter of the footprint
+client:b1.7.3|f|gl.o:I	stepLifetime	200 ticks
+client:b1.7.3|f|gl.p:Lji;	textures	the Textures
+client:b1.7.3|f|gm.ba:Lgm;	cookie	item descriptionId cookie
+client:b1.7.3|f|gm.bb:Lwr;	map	item descriptionId map
+client:b1.7.3|f|gs.A:Z	isInsidePortal	dev LocalPlayer has this field with the same use; moved up to Player
+client:b1.7.3|f|gs.B:F	portalTime	dev LocalPlayer has this field with the same use; moved up to Player
+client:b1.7.3|f|gs.C:F	oPortalTime	dev LocalPlayer has this field with the same use; moved up to Player
+client:b1.7.3|f|gs.bN:Lbr;	minecartStart	where the ride began, for achievement onARail
+client:b1.7.3|f|gs.z:I	changingDimensionDelay	dev LocalPlayer has this field with the same use; moved up to Player
+client:b1.7.3|f|h.a:I	headTexture	replaces the plate texture when not -1
+client:b1.7.3|f|hc.a:Lwt;	levelStorage	the LevelStorage; null on a multiplayer client
+client:b1.7.3|f|hc.b:Ljava/util/Map;	dataMap	id -> SavedData
+client:b1.7.3|f|hc.c:Ljava/util/List;	dataList	every SavedData
+client:b1.7.3|f|hc.d:Ljava/util/Map;	idCounts	file "idcounts"
+client:b1.7.3|f|hf.a:Ljava/lang/String;	salt	put in front of the text
+client:b1.7.3|f|hm.a:Ljava/lang/String;	id	file name without ".dat"
+client:b1.7.3|f|hm.b:Z	dirty	dev SynchedEntityData dirty flag
+client:b1.7.3|f|hw.a:[I	pixels	dev GrassColor.pixels
+client:b1.7.3|f|hy.b:Lcv;	tileRenderer	the TileRenderer
+client:b1.7.3|f|hz.b:I	x	chunk position passed to writeChunk
+client:b1.7.3|f|hz.c:I	z	chunk position passed to writeChunk
+client:b1.7.3|f|iq.z:I	LONGEST_NAME	length of the longest motive name
+client:b1.7.3|f|iu.g:I	tickCount	dev vocabulary
+client:b1.7.3|f|iu.h:Ljava/util/List;	viewers	every MapViewer
+client:b1.7.3|f|iu.i:Ljava/util/List;	markers	every MapMarker
+client:b1.7.3|f|iu.j:Ljava/util/Map;	viewerMap	Player -> MapViewer
+client:b1.7.3|f|iv.b:I	pressedColumn	column header held down, -1 = none
+client:b1.7.3|f|iv.c:Ljava/util/List;	stats	ItemStat rows
+client:b1.7.3|f|iv.d:Ljava/util/Comparator;	comparator	order of the rows
+client:b1.7.3|f|iv.e:I	sortColumn	column the rows are sorted by, -1 = none
+client:b1.7.3|f|iv.f:I	sortOrder	-1, 0 or 1
+client:b1.7.3|f|iy.a:[I	pixels	128 x 128 colours
+client:b1.7.3|f|iy.b:I	textureId	GL texture
+client:b1.7.3|f|iy.c:Lkv;	options	the Options
+client:b1.7.3|f|iy.d:Lsj;	font	the Font
+client:b1.7.3|f|jd.a:Luf;	scaleNoise	dev RandomLevelSource.scaleNoise
+client:b1.7.3|f|jd.b:Luf;	depthNoise	dev RandomLevelSource.depthNoise
+client:b1.7.3|f|jd.c:Luf;	forestNoise	dev RandomLevelSource.forestNoise
+client:b1.7.3|f|jd.d:[D	pnr	dev RandomLevelSource.pnr
+client:b1.7.3|f|jd.e:[D	ar	dev RandomLevelSource.ar
+client:b1.7.3|f|jd.f:[D	br	dev RandomLevelSource.br
+client:b1.7.3|f|jd.g:[D	sr	dev RandomLevelSource.sr
+client:b1.7.3|f|jd.h:[D	dr	dev RandomLevelSource.dr
+client:b1.7.3|f|jd.i:[[I	waterDepths	dev RandomLevelSource.waterDepths
+client:b1.7.3|f|jd.j:Ljava/util/Random;	random	dev RandomLevelSource.random
+client:b1.7.3|f|jd.k:Luf;	lperlinNoise1	dev RandomLevelSource.lperlinNoise1
+client:b1.7.3|f|jd.l:Luf;	lperlinNoise2	dev RandomLevelSource.lperlinNoise2
+client:b1.7.3|f|jd.m:Luf;	perlinNoise1	dev RandomLevelSource.perlinNoise1
+client:b1.7.3|f|jd.n:Luf;	perlinNoise2	dev RandomLevelSource.perlinNoise2
+client:b1.7.3|f|jd.o:Luf;	perlinNoise3	dev RandomLevelSource.perlinNoise3
+client:b1.7.3|f|jd.p:Lfd;	level	dev RandomLevelSource.level
+client:b1.7.3|f|jd.q:[D	buffer	dev RandomLevelSource.buffer
+client:b1.7.3|f|jd.r:[D	sandBuffer	dev RandomLevelSource.sandBuffer
+client:b1.7.3|f|jd.s:[D	gravelBuffer	dev RandomLevelSource.gravelBuffer
+client:b1.7.3|f|jd.t:[D	depthBuffer	dev RandomLevelSource.depthBuffer
+client:b1.7.3|f|jd.u:Lfv;	caveFeature	dev RandomLevelSource.caveFeature
+client:b1.7.3|f|jd.v:[Lkd;	biomes	dev RandomLevelSource.biomes
+client:b1.7.3|f|jd.w:[D	temperatures	dev RandomLevelSource.temperatures
+client:b1.7.3|f|ji.c:Ljava/util/HashMap;	pixelsMap	like dev Textures.idMap: resource name -> pixels
+client:b1.7.3|f|ji.m:Ljava/awt/image/BufferedImage;	missingTexImage	64x64 image with the text "missingtex"
+client:b1.7.3|f|jk.a:Lda;	lastScreen	screen to go back to
+client:b1.7.3|f|jk.i:Lro;	nameBox	new name
+client:b1.7.3|f|jk.j:Ljava/lang/String;	levelId	folder of the world
+client:b1.7.3|f|jl.A:Lvr;	playerKills	stat.playerKills
+client:b1.7.3|f|jl.B:Lvr;	fishCaught	stat.fishCaught
+client:b1.7.3|f|jl.D:[Lvr;	itemCrafted	stat.craftItem, named like PE itemUsed
+client:b1.7.3|f|jl.F:[Lvr;	itemBroken	stat.breakItem, named like PE itemUsed
+client:b1.7.3|f|jl.G:Z	tileStatsDone	set by initTileStats
+client:b1.7.3|f|jl.H:Z	itemStatsDone	set by initItemStats
+client:b1.7.3|f|jl.a:Ljava/util/Map;	idToStatMap	id -> Stat; dev Packet.idToClassMap
+client:b1.7.3|f|jl.b:Ljava/util/List;	allStats	every registered Stat
+client:b1.7.3|f|jl.c:Ljava/util/List;	general	list behind stat.generalButton
+client:b1.7.3|f|jl.d:Ljava/util/List;	itemStats	list behind stat.itemsButton
+client:b1.7.3|f|jl.e:Ljava/util/List;	blockStats	list behind stat.blocksButton
+client:b1.7.3|f|jl.f:Lvr;	startGame	stat.startGame
+client:b1.7.3|f|jl.g:Lvr;	createWorld	stat.createWorld
+client:b1.7.3|f|jl.h:Lvr;	loadWorld	stat.loadWorld
+client:b1.7.3|f|jl.i:Lvr;	joinMultiplayer	stat.joinMultiplayer
+client:b1.7.3|f|jl.j:Lvr;	leaveGame	stat.leaveGame
+client:b1.7.3|f|jl.k:Lvr;	playOneMinute	stat.playOneMinute
+client:b1.7.3|f|jl.l:Lvr;	walkOneCm	stat.walkOneCm
+client:b1.7.3|f|jl.m:Lvr;	swimOneCm	stat.swimOneCm
+client:b1.7.3|f|jl.n:Lvr;	fallOneCm	stat.fallOneCm
+client:b1.7.3|f|jl.o:Lvr;	climbOneCm	stat.climbOneCm
+client:b1.7.3|f|jl.p:Lvr;	flyOneCm	stat.flyOneCm
+client:b1.7.3|f|jl.q:Lvr;	diveOneCm	stat.diveOneCm
+client:b1.7.3|f|jl.r:Lvr;	minecartOneCm	stat.minecartOneCm
+client:b1.7.3|f|jl.s:Lvr;	boatOneCm	stat.boatOneCm
+client:b1.7.3|f|jl.t:Lvr;	pigOneCm	stat.pigOneCm
+client:b1.7.3|f|jl.u:Lvr;	jump	stat.jump
+client:b1.7.3|f|jl.v:Lvr;	drop	stat.drop
+client:b1.7.3|f|jl.w:Lvr;	damageDealt	stat.damageDealt
+client:b1.7.3|f|jl.x:Lvr;	damageTaken	stat.damageTaken
+client:b1.7.3|f|jl.y:Lvr;	deaths	stat.deaths
+client:b1.7.3|f|jl.z:Lvr;	mobKills	stat.mobKills
+client:b1.7.3|f|jo.a:D	xOff	minus the player's x; dev Particle.xOff
+client:b1.7.3|f|jo.b:D	yOff	minus the player's y
+client:b1.7.3|f|jo.c:D	zOff	minus the player's z
+client:b1.7.3|f|jq.a:Z	sticky	pistonStickyBase
+client:b1.7.3|f|jq.b:Z	moving	ignores neighbour updates while it moves tiles
+client:b1.7.3|f|jz.a:I	id	entity id
+client:b1.7.3|f|jz.b:I	x	bed position
+client:b1.7.3|f|jz.c:I	y	bed position
+client:b1.7.3|f|jz.d:I	z	bed position
+client:b1.7.3|f|jz.e:I	action	0 = goes to sleep
+client:b1.7.3|f|kd.m:Lkd;	sky	Biome.sky ("Sky")
+client:b1.7.3|f|kd.v:Z	snowCovered	set by setSnowCovered
+client:b1.7.3|f|kd.w:Z	rainAllowed	false in biomes made with setRainless; the method also needs no snow
+client:b1.7.3|f|ki.c:Ljava/util/Set;	receivedByClient	packet ids a client may receive
+client:b1.7.3|f|ki.d:Ljava/util/Set;	receivedByServer	packet ids a server may receive
+client:b1.7.3|f|ki.e:Ljava/util/HashMap;	counters	id -> Counter
+client:b1.7.3|f|ki.f:I	packetCount	counts received packets
+client:b1.7.3|f|kt.a:I	tile	tile id, like PE TallgrassFeature
+client:b1.7.3|f|kv.D:Z	wheelZoom	mouse wheel changes cameraZoom when set (never set in b1.7.3)
+client:b1.7.3|f|kv.F:Z	freeCamera	third-person camera uses its own yaw/pitch (never set in b1.7.3)
+client:b1.7.3|f|kv.G:F	cameraZoom	changed by the wheel when wheelZoom is set
+client:b1.7.3|f|kv.H:F	cameraZoomO	unused companion of cameraZoom
+client:b1.7.3|f|kv.I:I	guiScale	saved as "guiScale"
+client:b1.7.3|f|kv.L:[Ljava/lang/String;	GUI_SCALE_NAMES	like RENDER_DISTANCE_NAMES / DIFFICULTY_NAMES
+client:b1.7.3|f|kv.M:[Ljava/lang/String;	FRAMERATE_LIMIT_NAMES	performance.max/balanced/powersaver
+client:b1.7.3|f|kv.h:Z	advancedOpengl	saved as "advancedOpengl"
+client:b1.7.3|f|kv.i:I	fpsLimit	saved as "fpsLimit" (int replaced the dev boolean limitFramerate)
+client:b1.7.3|f|kv.k:Z	ao	saved as "ao"
+client:b1.7.3|f|kv.r:Lqb;	keyInventory	key.inventory (named like keyUp, keyJump, ...)
+client:b1.7.3|f|kw.a:D	x	screen position
+client:b1.7.3|f|kw.b:D	y	screen position
+client:b1.7.3|f|kw.c:D	xo	last tick's position; dev Entity.xo
+client:b1.7.3|f|kw.d:D	yo	last tick's position; dev Entity.yo
+client:b1.7.3|f|kw.e:D	xa	speed
+client:b1.7.3|f|kw.f:D	ya	speed; 0.1 is added each tick
+client:b1.7.3|f|kw.g:D	friction	speed factor per tick
+client:b1.7.3|f|kw.h:Z	removed	dev Entity.removed
+client:b1.7.3|f|kw.i:I	age	dev Particle.age
+client:b1.7.3|f|kw.j:I	lifetime	dev Particle.lifetime
+client:b1.7.3|f|kw.k:D	r	colour
+client:b1.7.3|f|kw.l:D	g	colour
+client:b1.7.3|f|kw.m:D	b	colour
+client:b1.7.3|f|kw.n:D	a	alpha, fades out with age
+client:b1.7.3|f|kw.o:D	ro	last tick's colour
+client:b1.7.3|f|kw.p:D	go	last tick's colour
+client:b1.7.3|f|kw.q:D	bo	last tick's colour
+client:b1.7.3|f|kw.r:D	ao	last tick's alpha
+client:b1.7.3|f|kw.s:Ljava/util/Random;	random	the Random
+client:b1.7.3|f|ld.a:Ljava/io/File;	baseDir	folder of the dimension
+client:b1.7.3|f|lg.f:I	upId	id of the scroll-up button
+client:b1.7.3|f|lg.g:I	downId	id of the scroll-down button
+client:b1.7.3|f|lg.l:F	scrollPerDragPixel	scroll per pixel while dragging the bar
+client:b1.7.3|f|lg.n:I	lastSelection	PE RolledSelectionListV.lastSelection; item clicked last
+client:b1.7.3|f|ll.g:Lls;	player	PE EntityRenderDispatcher::prepare(level, font, player, ...)
+client:b1.7.3|f|ln.B:Lln;	piston	stone colour, blocks pistons
+client:b1.7.3|f|ln.C:Ldx;	tint	MaterialTint of the material (map colour)
+client:b1.7.3|f|ln.H:I	pistonReaction	0 = pushed, 1 = broken, 2 = blocks
+client:b1.7.3|f|ln.b:Lln;	grass	Material between air and dirt (grass colour); PE has none
+client:b1.7.3|f|lq.i:Lro;	addressBox	server address
+client:b1.7.3|f|net/minecraft/client/Minecraft.H:J	unlicensedTime	set when login.minecraft.net rejects the session (HTTP 400)
+client:b1.7.3|f|net/minecraft/client/Minecraft.R:Z	onCrashCalled	set before onCrash; destroy() then skips System.exit
+client:b1.7.3|f|net/minecraft/client/Minecraft.a:Lnet/minecraft/client/Minecraft;	instance	static Minecraft
+client:b1.7.3|f|net/minecraft/client/Minecraft.b:[B	memoryReserve	10 MB array freed when memory runs out
+client:b1.7.3|f|nj.a:Ljava/lang/String;	title	lang key options.videoTitle
+client:b1.7.3|f|nj.i:Lda;	lastScreen	screen to go back to
+client:b1.7.3|f|nj.j:Lkv;	options	the Options
+client:b1.7.3|f|nj.l:[Lht;	OPTIONS	options shown
+client:b1.7.3|f|nv.a:I	count	number of packets
+client:b1.7.3|f|nv.b:J	size	total size
+client:b1.7.3|f|ny.a:I	x	position on the achievement screen
+client:b1.7.3|f|ny.b:I	y	position on the achievement screen
+client:b1.7.3|f|ny.c:Lny;	parent	achievement that must be had first
+client:b1.7.3|f|ny.d:Liz;	icon	ItemInstance shown
+client:b1.7.3|f|ny.l:Ljava/lang/String;	description	"achievement.<id>.desc"
+client:b1.7.3|f|ny.m:Lgt;	descriptionFormatter	optional DescriptionFormatter
+client:b1.7.3|f|ny.n:Z	otherFrame	drawn with the second frame of achievement/bg.png (onARail, flyPig)
+client:b1.7.3|f|o.a:Lps;	head	dev QuadrupedModel.head
+client:b1.7.3|f|o.b:Lps;	body	dev QuadrupedModel.body
+client:b1.7.3|f|o.c:Lps;	leg0	dev QuadrupedModel.leg0
+client:b1.7.3|f|o.d:Lps;	leg1	dev QuadrupedModel.leg1
+client:b1.7.3|f|o.e:Lps;	leg2	dev QuadrupedModel.leg2
+client:b1.7.3|f|o.f:Lps;	leg3	dev QuadrupedModel.leg3
+client:b1.7.3|f|o.g:Lps;	ear1	on top of the head
+client:b1.7.3|f|o.h:Lps;	ear2	on top of the head
+client:b1.7.3|f|o.i:Lps;	nose	in front of the head
+client:b1.7.3|f|o.j:Lps;	tail	follows Wolf.getTailXRot
+client:b1.7.3|f|o.k:Lps;	mane	wide part between head and body
+client:b1.7.3|f|oc.a:Lgu;	node	the number node
+client:b1.7.3|f|of.a:I	statId	Stat id
+client:b1.7.3|f|of.b:I	amount	added to the stat
+client:b1.7.3|f|ok.a:Ljava/util/Set;	chunksToUnload	chunk positions to unload; dev LevelChunk.unload
+client:b1.7.3|f|ok.b:Llm;	emptyChunk	an EmptyLevelChunk
+client:b1.7.3|f|ok.c:Lcl;	source	the generator
+client:b1.7.3|f|ok.d:Lbf;	storage	the ChunkStorage
+client:b1.7.3|f|ok.e:Ljava/util/Map;	chunkMap	position -> chunk
+client:b1.7.3|f|ok.f:Ljava/util/List;	chunks	every loaded chunk
+client:b1.7.3|f|ok.g:Lfd;	level	the Level
+client:b1.7.3|f|ox.a:B	dimension	dimension id
+client:b1.7.3|f|pc.a:Z	straightOnly	goldenRail and detectorRail have no curves
+client:b1.7.3|f|pf.d:[I	receivedBytes	per packet id
+client:b1.7.3|f|pf.e:[I	sentBytes	per packet id
+client:b1.7.3|f|pn.a:Llb;	nameBuilder	JsonNodeBuilder of the field name
+client:b1.7.3|f|px.D:Z	cameraIsInCloud	isCloudAt(camera); whitens the fog
+client:b1.7.3|f|px.I:J	lastFrameTime	nanoTime of the last frame (framerate limit)
+client:b1.7.3|f|px.K:I	rainSoundTicks	counts up to the next rain sound
+client:b1.7.3|f|px.a:Z	anaglyph3d	static copy of options.anaglyph3d for the frame
+client:b1.7.3|f|px.b:I	anaglyphEye	0/1: which colour mask of the anaglyph3d frame is drawn
+client:b1.7.3|f|px.d:I	volatile1	unused
+client:b1.7.3|f|px.e:I	volatile2	unused
+client:b1.7.3|f|py.h:J	nanoTimeMs	nanoTime in ms at the last comparison with the system time
+client:b1.7.3|f|py.i:J	passedMs	system ms since that comparison
+client:b1.7.3|f|qj.e:[I	chunkTimes	second table of the header: seconds of each chunk's last write
+client:b1.7.3|f|qj.g:I	addedBytes	bytes the file grew by since the last call of takeAddedBytes
+client:b1.7.3|f|qj.h:J	lastModified	File.lastModified of the file when opened
+client:b1.7.3|f|ql.a:F	xa	dev Input.xa
+client:b1.7.3|f|ql.b:F	ya	dev Input.ya
+client:b1.7.3|f|ql.c:Z	jumping	dev Input.jumping
+client:b1.7.3|f|ql.d:Z	sneaking	dev Input.sneaking
+client:b1.7.3|f|ql.e:F	xRot	dev Entity.xRot
+client:b1.7.3|f|ql.f:F	yRot	dev Entity.yRot
+client:b1.7.3|f|qm.o:I	face	unused value from the constructor
+client:b1.7.3|f|qq.a:D	exactWidth	before rounding up
+client:b1.7.3|f|qq.b:D	exactHeight	before rounding up
+client:b1.7.3|f|qs.f:Z	shiftDown	shift was held
+client:b1.7.3|f|qt.l:Ljava/lang/String;	yesText	first button
+client:b1.7.3|f|qt.m:Ljava/lang/String;	noText	second button
+client:b1.7.3|f|ra.f:Liy;	mapDrawer	the MapDrawer
+client:b1.7.3|f|rj.a:Ljava/util/Map;	files	File -> RegionFile, softly referenced
+client:b1.7.3|f|ro.b:Z	active	dev Button.active
+client:b1.7.3|f|ro.c:Lsj;	font	the Font passed in
+client:b1.7.3|f|ro.i:I	maxLength	0 = no limit
+client:b1.7.3|f|ro.j:I	tickCount	blinks the cursor; dev vocabulary
+client:b1.7.3|f|ro.l:Lda;	screen	owning Screen, told when tab is pressed
+client:b1.7.3|f|rq.j:Ljava/text/DateFormat;	dateFormat	date of lastPlayed
+client:b1.7.3|f|rq.m:I	selectedWorld	row, -1 = none
+client:b1.7.3|f|rq.p:Ljava/lang/String;	worldText	lang key selectWorld.world
+client:b1.7.3|f|rq.q:Ljava/lang/String;	conversionText	lang key selectWorld.conversion
+client:b1.7.3|f|rq.r:Z	deleting	the ConfirmScreen for a deletion is open
+client:b1.7.3|f|rq.s:Lke;	renameButton	lang key selectWorld.rename
+client:b1.7.3|f|rq.t:Lke;	selectButton	lang key selectWorld.select
+client:b1.7.3|f|rq.u:Lke;	deleteButton	lang key selectWorld.delete
+client:b1.7.3|f|rs.a:Ljava/util/regex/Pattern;	PATTERN	c.x.z.dat
+client:b1.7.3|f|si.a:Lgs;	player	the Player
+client:b1.7.3|f|si.b:[I	yMin	first changed pixel of each column, -1 = none
+client:b1.7.3|f|si.c:[I	yMax	last changed pixel of each column
+client:b1.7.3|f|si.e:I	column	next column to look at (times 11, modulo 128)
+client:b1.7.3|f|si.f:I	markerDelay	ticks until the markers are sent again
+client:b1.7.3|f|sn.bE:F	minBrightness	getBrightness never returns less (inventory preview sets 1.0)
+client:b1.7.3|f|sn.bM:Z	alwaysVisible	drawn even outside the view frustum (FishingHook)
+client:b1.7.3|f|so.e:I	xa	AddEntityPacket: motion x 8000; dev SetEntityMotionPacket.xa
+client:b1.7.3|f|so.f:I	ya	dev SetEntityMotionPacket.ya
+client:b1.7.3|f|so.g:I	za	dev SetEntityMotionPacket.za
+client:b1.7.3|f|so.i:I	data	PE AddEntityPacket(e, data); entity id of the owner (arrow, fireball), else 0
+client:b1.7.3|f|tc.a:Ljava/util/Random;	random	the Random
+client:b1.7.3|f|th.h:Lls;	player	PE EntityRenderDispatcher::prepare(level, font, player, ...)
+client:b1.7.3|f|tq.a:Ljava/io/File;	baseDir	folder with all worlds
+client:b1.7.3|f|tw.a:I	itemId	id given to the constructor
+client:b1.7.3|f|uk.j:Z	isBase	true for a retracting piston base
+client:b1.7.3|f|uk.k:F	nextProgress	progress after this tick
+client:b1.7.3|f|uk.m:Ljava/util/List;	movedEntities	entities pushed this tick
+client:b1.7.3|f|uu.U:Luu;	goldenRail	descriptionId goldenRail (named like the other tile fields)
+client:b1.7.3|f|uu.V:Luu;	detectorRail	tile descriptionId detectorRail
+client:b1.7.3|f|uu.W:Luu;	pistonStickyBase	tile descriptionId pistonStickyBase
+client:b1.7.3|f|uu.Z:Ljb;	deadBush	tile descriptionId deadbush
+client:b1.7.3|f|uu.aa:Luu;	pistonBase	tile descriptionId pistonBase
+client:b1.7.3|f|uu.ab:Lh;	pistonArm	tile 34, a PistonArmTile
+client:b1.7.3|f|uu.ad:Lut;	pistonPiece	tile 36, a PistonPieceTile (PE PistonPieceEntity)
+client:b1.7.3|f|uu.bk:Luu;	lockedChest	tile descriptionId lockedchest
+client:b1.7.3|f|uu.bq:Z	unusedFlag	never read
+client:b1.7.3|f|uu.br:Z	minedStat	whether Stats makes a mined stat for the tile
+client:b1.7.3|f|vb.e:Z	requiresConversion	from LevelStorageSource.requiresConversion
+client:b1.7.3|f|vi.a:[B	fixedIds	id -> id, 0 for unknown tiles
+client:b1.7.3|f|vo.f:Z	straightOnly	of the rail at this position
+client:b1.7.3|f|vq.d:Lgs;	player	gets the achievement
+client:b1.7.3|f|vr.a:Lwk;	valueFormat	StatValueFormat for showing a count
+client:b1.7.3|f|vr.b:Ljava/text/NumberFormat;	integerFormat	NumberFormat.getIntegerInstance
+client:b1.7.3|f|vr.c:Ljava/text/DecimalFormat;	decimalFormat	DecimalFormat("########0.00")
+client:b1.7.3|f|vr.e:I	id	"Duplicate stat id"
+client:b1.7.3|f|vr.g:Z	localOnly	multiplayer: counted by the client itself, never sent by the server
+client:b1.7.3|f|vr.h:Ljava/lang/String;	mapId	AchievementIds entry: id string used in the stats checksum
+client:b1.7.3|f|vr.i:Lwk;	plainFormat	integerFormat; default of the short constructor
+client:b1.7.3|f|vr.j:Lwk;	timeFormat	ticks -> s, m, h, d, y
+client:b1.7.3|f|vr.k:Lwk;	distanceFormat	cm -> cm, m, km
+client:b1.7.3|f|vu.a:Lnet/minecraft/client/Minecraft;	minecraft	the Minecraft
+client:b1.7.3|f|vu.b:I	width	screen size
+client:b1.7.3|f|vu.c:I	height	screen size
+client:b1.7.3|f|vu.d:Ljava/lang/String;	title	"achievement.get" or the achievement's name
+client:b1.7.3|f|vu.e:Ljava/lang/String;	text	name or description
+client:b1.7.3|f|vu.f:Lny;	achievement	what is shown
+client:b1.7.3|f|vu.g:J	startTime	when it was shown, 0 = not shown
+client:b1.7.3|f|vu.h:Lbb;	itemRenderer	the ItemRenderer
+client:b1.7.3|f|vu.i:Z	staysOpen	shows the description and is not timed out
+client:b1.7.3|f|wo.a:[D	TORCH_OFFSETS	where the second torch stands, per delay
+client:b1.7.3|f|wo.b:[I	DELAY_STEPS	1..4
+client:b1.7.3|f|wo.c:Z	on	diode_on
+client:b1.7.3|f|x.a:I	tickCount	dev vocabulary
+client:b1.7.3|f|xi.a:Ljava/util/Map;	totals	every count, sent or not
+client:b1.7.3|f|xi.b:Ljava/util/Map;	unsent	counts written to stats_<name>_unsent.dat
+client:b1.7.3|f|xi.c:Z	changed	set when something was awarded
+client:b1.7.3|f|xi.d:Lcj;	syncher	the StatsSyncher
+client:b1.7.3|f|xm.a:I	imageWidth	dev AbstractContainerScreen.imageWidth
+client:b1.7.3|f|xm.i:I	imageHeight	dev AbstractContainerScreen.imageHeight
+client:b1.7.3|f|xm.j:I	xLastMouse	mouse position of the last frame
+client:b1.7.3|f|xm.l:I	yLastMouse	mouse position of the last frame
+client:b1.7.3|f|xm.m:D	xScrollO	last tick's scroll position
+client:b1.7.3|f|xm.n:D	yScrollO	last tick's scroll position
+client:b1.7.3|f|xm.o:D	xScroll	scroll position
+client:b1.7.3|f|xm.p:D	yScroll	scroll position
+client:b1.7.3|f|xm.q:D	xScrollGoal	scroll position it moves to
+client:b1.7.3|f|xm.r:D	yScrollGoal	scroll position it moves to
+client:b1.7.3|f|xm.s:I	MIN_X	scroll limits from Achievements.minX, ...
+client:b1.7.3|f|xm.t:I	MIN_Y	scroll limits
+client:b1.7.3|f|xm.u:I	MAX_X	scroll limits
+client:b1.7.3|f|xm.v:I	MAX_Y	scroll limits
+client:b1.7.3|f|xm.w:I	dragState	0 = mouse up, 1 = dragging
+client:b1.7.3|f|xm.x:Lxi;	stats	the PlayerStats
+client:b1.7.3|f|xq.a:Ljava/util/Random;	random	dev ChestTile.random
+client:b1.7.3|f|yk.c:Z	editable	"just tried to change non-editable sign"
+client:b1.7.3|f|yv.e:Lgs;	player	gets the craft stat
+client:b1.7.3|m|ay.c()Z	hasLowerSky	false in the sky dimension: no plane below the horizon
+client:b1.7.3|m|b.a(I)Ljava/lang/String;	get	id string for a number
+client:b1.7.3|m|bb.a(Lsj;Lji;IIIII)V	renderGuiItem	(font, textures, id, data, icon, x, y)
+client:b1.7.3|m|bk.b(I)I	getColor	colour for a data value (white by default)
+client:b1.7.3|m|bn.a(I)Ljava/lang/String;	format	StatValueFormat's only method
+client:b1.7.3|m|br.a(III)D	distanceTo	dev Entity.distanceTo
+client:b1.7.3|m|bt.a()V	clearPool	empties the pool; dev Vec3.resetPool only rewinds it
+client:b1.7.3|m|bv.h()I	getPistonReaction	Tile: that of its material, unless overridden
+client:b1.7.3|m|cd.a(I)Liz;	shiftClicked	moves the slot's stack to the other inventory
+client:b1.7.3|m|ci.a(I)Ljava/lang/String;	getColumnName	"stat.crafted", "stat.used", ...
+client:b1.7.3|m|cj.a()V	getStats	"Can't get stats from server while StatsSyncher is busy!"
+client:b1.7.3|m|cj.a(Ljava/io/File;)Ljava/util/Map;	load	reads one file
+client:b1.7.3|m|cj.a(Ljava/io/File;Ljava/io/File;Ljava/io/File;)Ljava/util/Map;	loadAny	from .dat, else .old, else .tmp
+client:b1.7.3|m|cj.a(Ljava/io/File;Ljava/lang/String;Ljava/io/File;)V	renameOldCase	files saved under a name with capitals -> lower case
+client:b1.7.3|m|cj.a(Ljava/util/Map;)V	saveStats	"Can't save stats while StatsSyncher is busy!"
+client:b1.7.3|m|cj.a(Ljava/util/Map;Ljava/io/File;Ljava/io/File;Ljava/io/File;)V	save	writes .tmp, keeps the last file as .old
+client:b1.7.3|m|cj.b()Z	canSave	not busy, no delay, nothing pending
+client:b1.7.3|m|cj.b(Ljava/util/Map;)V	saveNow	waits for the thread, then saves
+client:b1.7.3|m|cj.c()V	tick	counts down, hands over received stats
+client:b1.7.3|m|cq.a(Lfd;Ljava/util/List;)Z	spawnNearSleepers	true when a mob reached a sleeping player
+client:b1.7.3|m|cv.a(DDDDDDFD)V	renderPistonSideY	arm side quad, facings 0/1 (y axis)
+client:b1.7.3|m|cv.a(Luu;IIIZ)V	tesselatePistonArmInWorldNoCulling	same with dev noCulling set, for the moving piece renderer
+client:b1.7.3|m|cv.b(DDDDDDFD)V	renderPistonSideZ	arm side quad, facings 2/3 (z axis)
+client:b1.7.3|m|cv.b(Luu;IIIZ)Z	tesselatePistonBaseInWorld	render shape 16; boolean = render as extended
+client:b1.7.3|m|cv.c(DDDDDDFD)V	renderPistonSideX	arm side quad, facings 4/5 (x axis)
+client:b1.7.3|m|cv.c(Luu;IIIZ)Z	tesselatePistonArmInWorld	render shape 17 (dev tesselateXInWorld pattern); boolean = full-length arm
+client:b1.7.3|m|cv.d(Luu;III)V	tesselatePistonBaseInWorldNoCulling	noCulling + extended base (moving piece renderer)
+client:b1.7.3|m|da.j()V	focusNextBox	called by a TextBox on tab; CreateWorldScreen moves the focus
+client:b1.7.3|m|dc.c(DDD)Z	checkInTile	dev ItemEntity.checkInTile, moved up to Entity
+client:b1.7.3|m|do.a(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;	get	get with arguments for the text
+client:b1.7.3|m|du.a()V	tick	dev ParticleEngine.tick
+client:b1.7.3|m|du.a(F)V	render	dev ParticleEngine.render
+client:b1.7.3|m|dv.a(II)V	renderSlot	/gui/slot.png
+client:b1.7.3|m|dv.c(III)V	renderSlotItem	slot with an item in it
+client:b1.7.3|m|dv.c(IIII)V	renderSlot	/gui/slot.png with a texture position
+client:b1.7.3|m|dv.k()V	addButtons	gui.done, stat.generalButton, ...
+client:b1.7.3|m|dw.a(IIZLgs;)Liz;	clicked	dev AbstractContainerMenu.clicked with the shift key
+client:b1.7.3|m|dw.a(Liz;IIZ)V	moveItemTo	(item, first slot, last slot, backwards)
+client:b1.7.3|m|ep.a()V	init	empty: loads the class
+client:b1.7.3|m|eq.a()V	clearPool	empties the pool; dev AABB.resetPool only rewinds it
+client:b1.7.3|m|ew.a(IIII)F	getBrightness	overload with a minimum light level
+client:b1.7.3|m|fd.A()Z	allPlayersAsleep	every player has slept long enough
+client:b1.7.3|m|fd.C()Z	isRaining	rain level above 0.2; dev Minecraft.isRaining
+client:b1.7.3|m|fd.E()V	initWeather	rain and thunder level from the saved state
+client:b1.7.3|m|fd.F()V	endWeather	sets rain and thunder off with time 0, after sleeping
+client:b1.7.3|m|fd.a(Ljava/lang/Class;Ljava/lang/String;)Lhm;	getSavedData	SavedDataStorage.get
+client:b1.7.3|m|fd.a(Ljava/lang/String;)Lgs;	getPlayer	by name
+client:b1.7.3|m|fd.a(Ljava/lang/String;Lhm;)V	setSavedData	SavedDataStorage.set
+client:b1.7.3|m|fd.a(Ljava/util/Collection;)V	addTileEntities	to pendingTileEntities while updatingTileEntities
+client:b1.7.3|m|fd.a(Lsn;)Z	addLevelEntity	Level: adds to the Level's own list (LevelEntity)
+client:b1.7.3|m|fd.b(Ljava/lang/String;)I	getNextSavedDataId	SavedDataStorage.getNextId
+client:b1.7.3|m|fd.h(F)V	setRainLevel	sets PE rainLevel and oRainLevel
+client:b1.7.3|m|fd.m(III)I	getUndarkenedRawBrightness	chunk raw brightness with no sky darkening (time of day ignored)
+client:b1.7.3|m|fd.t(III)Z	isRainingOn	it rains, the sky is visible, and the biome has rain
+client:b1.7.3|m|fj.k()V	updateResultFolder	world name without illegal characters, made unique
+client:b1.7.3|m|fm.a()Ljava/io/File;	getDir	returns dir
+client:b1.7.3|m|fm.a(Ljava/lang/String;)Ljava/io/File;	getDataFile	File for a saved data id; MemoryLevelStorage returns null
+client:b1.7.3|m|fm.d()V	writeSessionLock	"session.lock"
+client:b1.7.3|m|fo.f(Lfd;IIII)V	setRecording	opposite of dev dropRecording
+client:b1.7.3|m|gb.a(Lc;)V	lightningHit	struck by Lightning
+client:b1.7.3|m|ge.b(I)V	release	dev MemoryTracker.release, for one group of display lists
+client:b1.7.3|m|gh.k()V	sendWakeUp	PlayerCommandPacket 3
+client:b1.7.3|m|gi.A()Ljava/lang/String;	getOwner	saved as "Owner"
+client:b1.7.3|m|gi.B()Z	isSitting	saved as "Sitting"
+client:b1.7.3|m|gi.C()Z	isAngry	saved as "Angry"
+client:b1.7.3|m|gi.D()Z	isTame	/mob/wolf_tame.png
+client:b1.7.3|m|gi.a(FF)F	getShakeAngle	body roll while shaking
+client:b1.7.3|m|gi.a(Ljava/lang/String;)V	setOwner	saved as "Owner"
+client:b1.7.3|m|gi.a(Z)V	addTamingParticles	hearts (true) or smoke (false)
+client:b1.7.3|m|gi.b(Z)V	setSitting	saved as "Sitting"
+client:b1.7.3|m|gi.b_(F)F	getWetBrightness	WolfModel multiplies it with dev getBrightness
+client:b1.7.3|m|gi.c(F)F	getHeadTilt	roll of the head from headTilt
+client:b1.7.3|m|gi.c(Lsn;F)V	goToOwner	walks to the owner, or jumps next to it when far away
+client:b1.7.3|m|gi.c(Z)V	setAngry	saved as "Angry"
+client:b1.7.3|m|gi.d(Z)V	setTame	/mob/wolf_tame.png
+client:b1.7.3|m|gi.v()Z	isFurWet	returns furWet
+client:b1.7.3|m|gi.z()F	getTailXRot	WolfModel sets tail.xRot from it; dev Cube.xRot
+client:b1.7.3|m|gm.a(Liz;Lfd;Lsn;IZ)V	tickInInventory	(item, level, owner, slot, selected)
+client:b1.7.3|m|gm.b(Liz;Lfd;Lgs;)V	crafted	(item, level, player): called when it was crafted
+client:b1.7.3|m|gm.f(I)I	getColor	item colour for a data value (white by default)
+client:b1.7.3|m|gs.F()Z	isPvpOn	Player: whether players can hurt it; server property pvp
+client:b1.7.3|m|gs.a(Lfd;Lbr;)Lbr;	getBedRespawnPosition	static: loads the chunks around a bed, null if the bed is gone
+client:b1.7.3|m|gs.a(Lls;)V	mobKilled	it killed a Mob
+client:b1.7.3|m|gs.a(Lls;Z)V	sendWolvesAgainst	tamed wolves nearby attack the given mob
+client:b1.7.3|m|gs.a(Lvr;)V	awardStat	one-argument overload of PE awardStat(Stat, int)
+client:b1.7.3|m|gs.i(DDD)V	countMovement	dive, swim, climb, walk and fly stats
+client:b1.7.3|m|gs.j(DDD)V	countRiding	minecart, boat and pig stats
+client:b1.7.3|m|gt.a(Ljava/lang/String;)Ljava/lang/String;	format	DescriptionFormatter's only method
+client:b1.7.3|m|h.a()V	clearHeadTexture	headTexture = -1
+client:b1.7.3|m|h.a_(I)V	setHeadTexture	sets headTexture
+client:b1.7.3|m|h.c(I)I	getFacingFromData	data & 7
+client:b1.7.3|m|hc.a()V	save	every dirty SavedData
+client:b1.7.3|m|hc.a(Lhm;)V	save	one SavedData
+client:b1.7.3|m|hc.a(Ljava/lang/Class;Ljava/lang/String;)Lhm;	get	(class, id): loaded from file when needed
+client:b1.7.3|m|hc.a(Ljava/lang/String;)I	getNextId	next number for a name, saved at once
+client:b1.7.3|m|hc.a(Ljava/lang/String;Lhm;)V	set	"Can't set null data"
+client:b1.7.3|m|hc.b()V	loadIdCounts	file "idcounts"
+client:b1.7.3|m|hf.a(Ljava/lang/String;)Ljava/lang/String;	hash	MD5 of salt + text
+client:b1.7.3|m|hi.a(Ljava/io/File;Ljava/util/ArrayList;IILyb;)V	convertChunkFiles	into RegionFile
+client:b1.7.3|m|hi.a(Ljava/io/File;Ljava/util/ArrayList;Ljava/util/ArrayList;)V	findChunkFiles	old chunk files and their folders
+client:b1.7.3|m|hi.a(Ljava/util/ArrayList;IILyb;)V	deleteFolders	after the conversion
+client:b1.7.3|m|hm.a()V	setDirty	setDirty(true)
+client:b1.7.3|m|hm.a(Lnu;)V	load	from a CompoundTag
+client:b1.7.3|m|hm.a(Z)V	setDirty	sets dirty
+client:b1.7.3|m|hm.b()Z	isDirty	dev SynchedEntityData.isDirty
+client:b1.7.3|m|hm.b(Lnu;)V	save	into a CompoundTag
+client:b1.7.3|m|hw.a([I)V	init	sets pixels
+client:b1.7.3|m|hy.a(Lfd;)V	levelChanged	TileEntityRenderer: the dispatcher got a new level
+client:b1.7.3|m|ia.a([I)V	init	sets pixels
+client:b1.7.3|m|in.a(Ljava/lang/String;)Z	isEmpty	Mth: null or no characters
+client:b1.7.3|m|iu.a(III)V	setColumnDirty	(x, y0, y1)
+client:b1.7.3|m|iu.a(Lgs;Liz;)V	updateViewers	adds the player, rebuilds the markers
+client:b1.7.3|m|iu.a([B)V	handleData	bytes of an ItemDataPacket
+client:b1.7.3|m|iv.a(Ltw;II)V	renderItemName	name of the item under the mouse
+client:b1.7.3|m|iv.a(Ltw;IIZ)V	renderValue	value of a stat, or "-"
+client:b1.7.3|m|iv.b(I)Ltw;	getStat	row -> ItemStat
+client:b1.7.3|m|iv.c(I)V	sortBy	next sort order of a column
+client:b1.7.3|m|ix.c(Liz;)Z	contains	some slot matches the item
+client:b1.7.3|m|iy.a(Lgs;Lji;Liu;)V	render	(player, textures, data)
+client:b1.7.3|m|iz.a(Lfd;Lsn;IZ)V	tickInInventory	Item.tickInInventory for this item
+client:b1.7.3|m|iz.b(Lfd;Lgs;)V	crafted	Stats.itemCrafted and Item.crafted
+client:b1.7.3|m|iz.c(Liz;)Z	matchesThis	same id, count and aux value; dev ItemInstance.matches
+client:b1.7.3|m|jd.a(II[B[Lkd;)V	buildSurfaces	dev RandomLevelSource.buildSurfaces
+client:b1.7.3|m|jd.a(II[B[Lkd;[D)V	prepareHeights	dev RandomLevelSource.prepareHeights
+client:b1.7.3|m|jd.a([DIIIIII)[D	getHeights	dev RandomLevelSource.getHeights
+client:b1.7.3|m|jh.a([I)V	init	sets pixels
+client:b1.7.3|m|ji.a(Ljava/awt/image/BufferedImage;[I)[I	getPixels	pixels of an image into an array
+client:b1.7.3|m|ji.a(Ljava/lang/String;)[I	loadPixels	pixels of a resource
+client:b1.7.3|m|ji.a([IIII)V	loadTexture	(pixels, width, height, id): upload to GL
+client:b1.7.3|m|ji.b(Ljava/awt/image/BufferedImage;)[I	getPixels	pixels of an image
+client:b1.7.3|m|jl.a()V	init	empty: loads the class
+client:b1.7.3|m|jl.a(I)Lvr;	getStat	statsById.get
+client:b1.7.3|m|jl.a(Ljava/lang/String;I)[Lvr;	createMinedStats	"stat.mineBlock"
+client:b1.7.3|m|jl.a([Lvr;)V	mergeVariants	lit/unlit, flowing/still, ... share one stat
+client:b1.7.3|m|jl.a([Lvr;II)V	mergeStat	(stats, from id, to id)
+client:b1.7.3|m|jl.a([Lvr;Ljava/lang/String;III)[Lvr;	createUsedStats	"stat.useItem"
+client:b1.7.3|m|jl.b()V	initTileStats	used/broken stats for ids below Tile.tiles.length
+client:b1.7.3|m|jl.b([Lvr;Ljava/lang/String;III)[Lvr;	createBrokenStats	"stat.breakItem", only items that can be depleted
+client:b1.7.3|m|jl.c()V	initItemStats	used/broken stats for the item ids above
+client:b1.7.3|m|jl.d()V	initCraftedStats	runs when both are done: one stat per recipe result
+client:b1.7.3|m|jq.a(ILfd;IIIZ)Z	isPushableTile	(id, level, x, y, z, may be destroyed); dev Entity.isPushable
+client:b1.7.3|m|jq.c(Lfd;IIILgs;)I	getFacingFor	facing towards the player that placed it
+client:b1.7.3|m|jq.d(I)I	getFacingFromData	data & 7
+client:b1.7.3|m|jq.e(I)Z	isArmOut	data & 8
+client:b1.7.3|m|jq.f(Lfd;IIII)Z	hasSignal	a signal from any side but the front
+client:b1.7.3|m|jq.h(Lfd;III)V	checkSignal	extends or retracts
+client:b1.7.3|m|jq.h(Lfd;IIII)Z	canPushLine	at most 12 tiles up to free space
+client:b1.7.3|m|jq.i()I	getHeadTexture	texture of the arm's plate
+client:b1.7.3|m|jq.i(Lfd;IIII)Z	pushLine	moves the tiles
+client:b1.7.3|m|kd.c()Z	isSnowCovered	returns snowCovered; dev setSnowCovered
+client:b1.7.3|m|kd.d()Z	canRain	rain allowed and not snow covered
+client:b1.7.3|m|kd.e()Lkd;	setRainless	sets rainAllowed false (like dev setSnowCovered)
+client:b1.7.3|m|ki.a(Ljava/io/DataInputStream;I)Ljava/lang/String;	readString	PE DataIO readString; (stream, longest length allowed)
+client:b1.7.3|m|ki.a(Ljava/lang/String;Ljava/io/DataOutputStream;)V	writeString	PE DataIO writeString; length and characters; "String too big"
+client:b1.7.3|m|kw.a()V	saveOld	copies the values into the ...o fields
+client:b1.7.3|m|kw.a(Ldu;)V	tick	(engine): moves, fades
+client:b1.7.3|m|kw.b()V	remove	sets removed
+client:b1.7.3|m|le.f(I)Z	isOpen	data & 4, like PE TrapDoorTile::isOpen
+client:b1.7.3|m|lg.a(Ljava/util/List;II)V	init	(buttons, upId, downId)
+client:b1.7.3|m|lg.a(Lke;)V	buttonClicked	scroll up/down buttons
+client:b1.7.3|m|ll.a(Lfd;)V	setLevel	sets level and tells every renderer
+client:b1.7.3|m|lm.i()V	fixTiles	ChunkTileFixer.fix on the blocks
+client:b1.7.3|m|ln.j()I	getPistonReaction	returns pistonReaction
+client:b1.7.3|m|ln.k()Lln;	setBrokenByPiston	pistonReaction = 1
+client:b1.7.3|m|ln.l()Lln;	setBlocksPiston	pistonReaction = 2
+client:b1.7.3|m|n.a(DDDF)Z	isCloudAt	(x, y, z, a): always false in b1.7.3
+client:b1.7.3|m|n.f()V	deleteChunkLists	MemoryTracker releases the chunk display lists
+client:b1.7.3|m|nb.a(Lai;)V	handleItemData	ItemDataPacket
+client:b1.7.3|m|nb.a(Lca;)V	handleLevelNotice	LevelNoticePacket
+client:b1.7.3|m|nb.a(Lfa;)V	handleAddLevelEntity	AddLevelEntityPacket
+client:b1.7.3|m|nb.a(Lfn;)V	handleLevelEvent	PE LevelEventPacket
+client:b1.7.3|m|nb.a(Ljz;)V	handleUseBed	UseBedPacket
+client:b1.7.3|m|nb.a(Lki;)V	sendAndQuit	dev Connection.sendAndQuit after a last packet
+client:b1.7.3|m|nb.a(Lof;)V	handleIncreaseStat	IncreaseStatPacket
+client:b1.7.3|m|nb.c()Z	isServer	PacketListener: true in the server's listeners
+client:b1.7.3|m|net/minecraft/client/Minecraft.B()V	checkSessionLater	thread that validates the session at login.minecraft.net
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Ljava/lang/String;)Z	runChatCommand	chat that starts with "/": does nothing
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Ljava/lang/String;Ljava/lang/String;)V	convertLevel	converts an old-format level, then selects it
+client:b1.7.3|m|net/minecraft/client/Minecraft.b(Lmh;)V	reportCrash	sets onCrashCalled and calls onCrash(CrashReport)
+client:b1.7.3|m|net/minecraft/client/Minecraft.e()V	onOutOfMemory	frees the reserve, clears caches, shows OutOfMemoryScreen
+client:b1.7.3|m|net/minecraft/client/Minecraft.t()Z	isGuiVisible	static: options.hideGui is off
+client:b1.7.3|m|net/minecraft/client/Minecraft.u()Z	isFancyGraphics	static: options.fancyGraphics
+client:b1.7.3|m|net/minecraft/client/Minecraft.v()Z	useAmbientOcclusion	static: options.ao; PE Minecraft::useAmbientOcclusion
+client:b1.7.3|m|net/minecraft/client/Minecraft.w()Z	isRenderDebug	static: options.renderDebug
+client:b1.7.3|m|nv.a(I)V	add	one packet of a size
+client:b1.7.3|m|ny.a()Lny;	setLocalOnly	sets localOnly
+client:b1.7.3|m|ny.a(Lgt;)Lny;	setDescriptionFormatter	sets descriptionFormatter
+client:b1.7.3|m|ny.b()Lny;	setOtherFrame	sets otherFrame
+client:b1.7.3|m|ny.d()Z	isAchievement	true only in Achievement
+client:b1.7.3|m|ny.e()Ljava/lang/String;	getDescription	description, formatted when a formatter is set
+client:b1.7.3|m|ny.f()Z	hasOtherFrame	returns otherFrame
+client:b1.7.3|m|oi.h(Lfd;III)I	findFace	side with a solid tile, 1..4
+client:b1.7.3|m|ok.a(Llm;)V	saveEntities	dev ChunkStorage.saveEntities
+client:b1.7.3|m|ok.b(Llm;)V	save	dev ChunkStorage.save
+client:b1.7.3|m|ok.d(II)Llm;	load	from storage
+client:b1.7.3|m|pc.a(Lfd;IIIIZI)Z	findPower	follows goldenRail for up to 8 tiles
+client:b1.7.3|m|pc.a(Lfd;IIIZII)Z	isPoweredRail	goldenRail that gets or passes on power
+client:b1.7.3|m|pc.d(I)Z	isRailTile	(id) or (level, x, y, z)
+client:b1.7.3|m|pc.h(Lfd;III)Z	isRailTile	(id) or (level, x, y, z)
+client:b1.7.3|m|pc.i()Z	isStraightOnly	returns straightOnly
+client:b1.7.3|m|pf.a()V	wakeThreads	Connection: interrupts the read and write threads
+client:b1.7.3|m|ph.f(Lfd;IIII)V	checkPressed	dev PressurePlateTile.checkPressed, for minecarts
+client:b1.7.3|m|px.c(F)V	renderWeather	rain and snow columns
+client:b1.7.3|m|qj.a()I	takeAddedBytes	returns addedBytes and sets it to zero
+client:b1.7.3|m|qj.a(III)V	setOffset	offsets table and header
+client:b1.7.3|m|qj.a(Ljava/lang/String;)V	log	empty
+client:b1.7.3|m|qj.a(Ljava/lang/String;IIILjava/lang/String;)V	logChunk	same with a byte count
+client:b1.7.3|m|qj.a(Ljava/lang/String;IILjava/lang/String;)V	logChunk	"REGION <what> <file>[x,z] = <text>"
+client:b1.7.3|m|qj.b(II)Ljava/io/DataOutputStream;	getChunkOutput	stream that calls writeChunk when closed
+client:b1.7.3|m|qj.b(III)V	setChunkTime	chunkTimes table and header
+client:b1.7.3|m|qj.b(Ljava/lang/String;)V	logLine	log with a line break ("REGION LOAD ...")
+client:b1.7.3|m|qj.b(Ljava/lang/String;IILjava/lang/String;)V	logChunkLine	logChunk with a line break
+client:b1.7.3|m|qj.c(II)Z	hasChunk	getOffset is not zero
+client:b1.7.3|m|qj.d(II)Z	isOutOfBounds	"out of bounds": x or z outside 0..31
+client:b1.7.3|m|qj.e(II)I	getOffset	offsets[x + z * 32]
+client:b1.7.3|m|rj.a()V	closeAll	closes every file and clears the map
+client:b1.7.3|m|rj.a(Ljava/io/File;II)Lqj;	get	(folder, chunk x, chunk z)
+client:b1.7.3|m|rj.b(Ljava/io/File;II)I	takeAddedBytes	RegionFile.takeAddedBytes
+client:b1.7.3|m|rj.c(Ljava/io/File;II)Ljava/io/DataInputStream;	getChunkInput	RegionFile.readChunk
+client:b1.7.3|m|rj.d(Ljava/io/File;II)Ljava/io/DataOutputStream;	getChunkOutput	RegionFile.getChunkOutput
+client:b1.7.3|m|ro.a()Ljava/lang/String;	getText	returns text
+client:b1.7.3|m|ro.a(CI)V	keyPressed	(char, key); dev Screen.keyPressed
+client:b1.7.3|m|ro.a(I)V	setMaxLength	sets maxLength
+client:b1.7.3|m|ro.a(III)V	mouseClicked	focuses when clicked inside; dev Screen.mouseClicked
+client:b1.7.3|m|ro.a(Ljava/lang/String;)V	setText	sets text
+client:b1.7.3|m|ro.a(Z)V	setFocus	PE TextBox::setFocus is the same step
+client:b1.7.3|m|ro.b()V	tick	tickCount++; dev vocabulary
+client:b1.7.3|m|rp.d(Lxp;IIII)Z	hasSolidSide	material is solid; LiquidTile has its own rule
+client:b1.7.3|m|rq.c(I)Ljava/lang/String;	getWorldId	LevelSummary id of a row
+client:b1.7.3|m|sj.a(Ljava/lang/String;I)I	getWordWrapHeight	height of the text drawn by drawWordWrap
+client:b1.7.3|m|sn.af()Z	isInWaterOrRainedOn	wasInWater (dev isInWater) or Level.isRainingOn
+client:b1.7.3|m|ti.a(Lql;)V	handleInput	InputPacket; named like the other handlers
+client:b1.7.3|m|tk.b(Lvr;I)V	awardServerStat	stat counted by the server
+client:b1.7.3|m|tq.a([Ljava/io/File;)V	deleteFiles	files and folders, recursively
+client:b1.7.3|m|tw.a()I	getItemId	returns itemId
+client:b1.7.3|m|ub.a(IIII)V	fillRow	dev GuiComponent.fill, one pixel high
+client:b1.7.3|m|ub.b(IIII)V	fillColumn	dev GuiComponent.fill, one pixel wide
+client:b1.7.3|m|uk.a(F)F	getProgress	between progress and nextProgress
+client:b1.7.3|m|uk.a(FF)V	moveEntities	pushes entities in the way
+client:b1.7.3|m|uk.b(F)F	getXOffset	x offset of the moving tile
+client:b1.7.3|m|uk.c(F)F	getYOffset	y offset of the moving tile
+client:b1.7.3|m|uk.d(F)F	getZOffset	z offset of the moving tile
+client:b1.7.3|m|uk.k()Z	isBase	returns isBase
+client:b1.7.3|m|uk.l()V	finishMove	sets the real tile
+client:b1.7.3|m|uq.b()V	clearMessages	empties guiMessages
+client:b1.7.3|m|ut.a(IIIZZ)Low;	newTileEntity	static with the values; dev EntityTile.newTileEntity
+client:b1.7.3|m|ut.a(Lfd;IIIIFI)Leq;	getAABB	box of the moving tile at some progress
+client:b1.7.3|m|ut.c(Lxp;III)Luk;	getPieceEntity	the PistonPieceEntity at x, y, z
+client:b1.7.3|m|uu.k()V	init	called on every tile after all are constructed (FireTile sets flammability)
+client:b1.7.3|m|uu.l()Luu;	setNoDestroyTime	setDestroyTime(-1)
+client:b1.7.3|m|uu.p()Z	hasMinedStat	returns minedStat
+client:b1.7.3|m|uu.q()Luu;	setNoMinedStat	sets minedStat false
+client:b1.7.3|m|uw.v()I	getSize	dev Slime.setSize
+client:b1.7.3|m|vb.d()Z	requiresConversion	returns the field
+client:b1.7.3|m|vi.a([B)V	fix	replaces every id
+client:b1.7.3|m|vr.a(I)Ljava/lang/String;	formatValue	valueFormat.format(value)
+client:b1.7.3|m|vr.g()Lvr;	register	adds to Stats and fails on a duplicate id
+client:b1.7.3|m|vu.a()V	render	draws the popup and the unlicensed-copy text
+client:b1.7.3|m|vu.b()V	setupView	sets the 2D projection
+client:b1.7.3|m|vu.b(Lny;)V	popupDescription	shows name and description until closed
+client:b1.7.3|m|wo.f(Lfd;IIII)Z	hasInput	signal from behind
+client:b1.7.3|m|wr.a(Lfd;Lsn;Liu;)V	drawSurroundings	colours of the tiles around the player
+client:b1.7.3|m|wr.a(Liz;Lfd;)Liu;	getSavedData	(item, level)
+client:b1.7.3|m|wr.a(SLfd;)Liu;	getSavedData	(map id, level)
+client:b1.7.3|m|xi.a()Ljava/util/Map;	getUnsent	copy of unsent
+client:b1.7.3|m|xi.a(Ljava/lang/String;)Ljava/util/Map;	parse	JSON text -> stats; "CHECKSUM MISMATCH"
+client:b1.7.3|m|xi.a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;	toJson	stats -> JSON text with checksum
+client:b1.7.3|m|xi.a(Ljava/util/Map;)V	addAll	adds a map to unsent and totals
+client:b1.7.3|m|xi.a(Ljava/util/Map;Lvr;I)V	add	adds to one of the two maps
+client:b1.7.3|m|xi.a(Lny;)Z	hasAchievement	totals contains it
+client:b1.7.3|m|xi.a(Lvr;)I	getValue	count of a stat, 0 if none
+client:b1.7.3|m|xi.b()V	beforeSave	empty; called before the stats are saved
+client:b1.7.3|m|xi.b(Ljava/util/Map;)V	mergeTotals	totals = given map + unsent
+client:b1.7.3|m|xi.b(Lny;)Z	hasParent	no parent, or the parent is had
+client:b1.7.3|m|xi.c()V	saveNow	StatsSyncher.saveNow(unsent)
+client:b1.7.3|m|xi.c(Ljava/util/Map;)V	addUnsent	adds a map to unsent only
+client:b1.7.3|m|xi.d()V	tick	saves when changed and the syncher is free
+client:b1.7.3|m|xm.b(IIF)V	renderMap	background, lines, icons and the tooltip
+client:b1.7.3|m|xm.k()V	renderLabels	"Achievements"; dev AbstractContainerScreen.renderLabels
+client:b1.7.3|m|yy.a(II)I	hashCode	static: the int that hashCode() returns for (x, z)
+server:b1.2_01|c|dy	net/minecraft/server/PlayerFiles	b1.2 server: players/<name>.dat
+server:b1.2_01|c|mi	net/minecraft/server/ServerLevelChunkCache$ChunkPos	b1.2_01: package-private (x, z) key of the server level chunk cache
+server:b1.2_01|f|dy.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.2_01|f|dy.b:Ljava/io/File;	dir	players folder
+server:b1.2_01|f|fy.al:D	yView	dev MovePlayerPacket.yView of the last packet
+server:b1.2_01|f|ii.g:Ljava/util/Set;	ipBans	banned-ips.txt
+server:b1.2_01|f|ii.h:Ljava/util/Set;	ops	ops.txt
+server:b1.2_01|f|ii.j:Ljava/io/File;	ipBanFile	banned-ips.txt
+server:b1.2_01|f|ii.k:Ljava/io/File;	opFile	ops.txt
+server:b1.2_01|f|lp.f:I	tickCount	a KeepAlivePacket every 20
+server:b1.2_01|f|md.c:F	oDestroyProgress	dev SurvivalMode.oDestroyProgress
+server:b1.2_01|f|md.g:I	xDestroyBlock	dev SurvivalMode.xDestroyBlock
+server:b1.2_01|f|md.h:I	yDestroyBlock	dev SurvivalMode.yDestroyBlock
+server:b1.2_01|f|md.i:I	zDestroyBlock	dev SurvivalMode.zDestroyBlock
+server:b1.2_01|f|mi.a:I	x	chunk x
+server:b1.2_01|f|mi.b:I	z	chunk z
+server:b1.2_01|m|dy.a(Lfy;)V	save	writes <name>.dat through _tmp_.dat
+server:b1.2_01|m|dy.b(Lfy;)V	load	reads <name>.dat
+server:b1.2_01|m|ii.c(Ljava/lang/String;)V	banIp	console command ban-ip
+server:b1.2_01|m|ii.d(Ljava/lang/String;)V	pardonIp	console command pardon-ip
+server:b1.2_01|m|ii.e(Ljava/lang/String;)V	op	console command op
+server:b1.2_01|m|ii.f(Ljava/lang/String;)V	deop	console command deop
+server:b1.2_01|m|ii.g()V	loadIpBans	reads banned-ips.txt
+server:b1.2_01|m|ii.h()V	saveIpBans	writes banned-ips.txt
+server:b1.2_01|m|ii.i()V	loadOps	reads ops.txt
+server:b1.2_01|m|ii.j()V	saveOps	writes ops.txt
+server:b1.2_01|m|md.a()V	stopDestroyBlock	dev SurvivalMode.stopDestroyBlock: resets progress and delay
+server:b1.2_01|m|md.a(IIII)V	continueDestroyBlock	code of dev SurvivalMode.continueDestroyBlock
+server:b1.2_01|m|net/minecraft/server/MinecraftServer.a(Ljava/lang/String;Ljava/lang/String;)V	logCommand	(issuer name, text) to the ops and the log
+server:b1.2_01|m|net/minecraft/server/MinecraftServer.b(Ljava/lang/String;I)I	parseInt	(text, default)
+server:b1.3-1731|f|no.e:I	destroyDelay	dev SurvivalMode.destroyDelay
+server:b1.3-1731|f|no.f:F	destroyTicks	dev SurvivalMode.destroyTicks
+server:b1.4_01|f|net/minecraft/server/MinecraftServer.n:Z	pvp	property pvp
+server:b1.5_02|f|ep.d:Lnj;	viewMap	the only PlayerViewMap
+server:b1.5_02|f|gf.a:I	xLast	dev ChunkCache.xLast
+server:b1.5_02|f|gf.b:I	zLast	dev ChunkCache.zLast
+server:b1.5_02|f|gf.f:[Lgr;	chunks	dev ChunkCache.chunks
+server:b1.5_02|f|gf.h:Lgr;	last	dev ChunkCache.last
+server:b1.5_02|f|gf.i:I	xCenter	dev ChunkCache.xCenter
+server:b1.5_02|f|gf.j:I	zCenter	dev ChunkCache.yCenter, which is the z coordinate
+server:b1.5_02|f|net/minecraft/server/MinecraftServer.e:Ldg;	level	the only ServerLevel
+server:b1.5_02|f|net/minecraft/server/MinecraftServer.k:Lmj;	entityViewMap	the only EntityViewMap
+server:b1.5_02|f|op.b:Lda;	level	the Level
+server:b1.5_02|m|gf.d(II)Z	fits	dev ChunkCache.fits
+server:b1.5_02|m|le.a(Lcj;)V	handleBlockRegionUpdate	dev PacketListener.handleBlockRegionUpdate
+server:b1.5_02|m|nj.b()I	getViewRange	144: ten chunks in blocks, less one
+server:b1.6-tb3|f|fd.t:I	ticksSinceTeleport	a TeleportEntityPacket is sent after 400
+server:b1.6-tb3|f|og.f:I	viewRadius	"Too big view radius!"
+server:b1.6-tb3|f|pm.b:Ldn;	level	the ServerLevel
+server:b1.6-tb3|m|fa.a(DDDDILgq;)V	sendToNearby	packet to players within range of a point in one dimension
+server:b1.6-trailer|f|mq.Y:Lmq;	deadBush	null, between ids 31 and 33: the trailer server has no dead bush
+server:b1.6-trailer|f|pi.b:Ldg;	level	the Level
+server:b1.7.3|c|af	net/minecraft/server/QueuedCommand	command text + issuer, kept in MinecraftServer.pendingCommands
+server:b1.7.3|c|br	$ConvertProgressListener	"Converting... "
+server:b1.7.3|c|ci	net/minecraft/server/LogAreaHandler	logging Handler writing to the window's log text area
+server:b1.7.3|c|cu	net/minecraft/server/ConnectionAcceptor	"Listen thread": accepts sockets, ticks connections
+server:b1.7.3|c|dg	net/minecraft/server/TickListener	one no-argument method, called from MinecraftServer's tick
+server:b1.7.3|c|dm	net/minecraft/server/ServerLevelListener	dev LevelListener of a PE ServerLevel
+server:b1.7.3|c|ee	net/minecraft/server/PendingConnection	named in ConnectionAcceptor's log ("Got null pendingconnection!"); login handshake
+server:b1.7.3|c|eg	net/minecraft/server/LinkedServerLevel	second ServerLevel that shares the first one's saved data storage
+server:b1.7.3|c|ev	net/minecraft/server/ServerLogger	sets up console + server.log handlers
+server:b1.7.3|c|fc	net/minecraft/server/ServerPlayers	joined players, bans, ops, white-list
+server:b1.7.3|c|ff	net/minecraft/server/ViewedEntity	one entry of EntityViewMap; named like ViewedChunk
+server:b1.7.3|c|gy	net/minecraft/server/MemoryUseComponent	paints "Memory use: "
+server:b1.7.3|c|ha	net/minecraft/server/PlayerPacketListener	PacketListener of one joined player
+server:b1.7.3|c|he	net/minecraft/server/ServerLevelChunkCache	ServerLevel's chunk cache (drops chunks no player sees)
+server:b1.7.3|c|i	net/minecraft/server/PlayerNameList	JList of player names
+server:b1.7.3|c|il	net/minecraft/world/level/storage/LevelStorageSource	server copy, shrunk by ProGuard to requiresConversion/convertLevel
+server:b1.7.3|c|ky	net/minecraft/server/ServerProperties	server.properties
+server:b1.7.3|c|mb	net/minecraft/server/CommandIssuer	who issued a command: sendMessage(String), getName()
+server:b1.7.3|c|mc	net/minecraft/server/ServerCommandHandler	help, list, stop, save-all, ...
+server:b1.7.3|c|nf	net/minecraft/server/ServerWindow	JComponent in the "Minecraft server" window
+server:b1.7.3|c|nl	net/minecraft/server/EntityViewMap	which players see each entity; named like PlayerViewMap, from "Too big view radius!"
+server:b1.7.3|c|oh	net/minecraft/server/LogFormatter	yyyy-MM-dd HH:mm:ss [LEVEL]
+server:b1.7.3|c|oo	net/minecraft/server/PlayerViewMap	"Too big view radius!": which chunks each player sees
+server:b1.7.3|c|pu	net/minecraft/server/ServerGameMode	what dev GameMode does, server side, for one player
+server:b1.7.3|c|q	$CloseListener	WindowAdapter: stops the server when the window closes
+server:b1.7.3|c|y	$ViewedChunk	"Failed to add player. ... already is in chunk"
+server:b1.7.3|f|af.a:Ljava/lang/String;	command	text of the QueuedCommand
+server:b1.7.3|f|af.b:Lmb;	issuer	its CommandIssuer
+server:b1.7.3|f|br.b:J	lastTime	ConvertProgressListener: log at most once a second
+server:b1.7.3|f|ci.a:Ljava/util/logging/Formatter;	formatter	the Formatter
+server:b1.7.3|f|ci.b:[I	lineLengths	length of each of the last 1024 entries
+server:b1.7.3|f|ci.c:I	line	next position in lineLengths
+server:b1.7.3|f|ci.d:Ljavax/swing/JTextArea;	textArea	the JTextArea
+server:b1.7.3|f|cu.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|cu.b:Z	running	loop condition of the thread
+server:b1.7.3|f|cu.c:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|cu.d:Ljava/net/ServerSocket;	serverSocket	the ServerSocket
+server:b1.7.3|f|cu.e:Ljava/lang/Thread;	listenThread	"Listen thread"
+server:b1.7.3|f|cu.f:I	connectionCount	"Connection #"
+server:b1.7.3|f|cu.g:Ljava/util/ArrayList;	pending	PendingConnection list
+server:b1.7.3|f|cu.h:Ljava/util/ArrayList;	playerListeners	PlayerPacketListener list
+server:b1.7.3|f|dl.a:Lha;	packetListener	PlayerPacketListener; dev Connection.packetListener
+server:b1.7.3|f|dl.b:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|dl.bM:I	joinProtection	60 ticks after joining in which nothing hurts
+server:b1.7.3|f|dl.bN:[Lfy;	sentEquipment	last equipment sent, named like PE sentHealth
+server:b1.7.3|f|dl.c:Lpu;	gameMode	dev Minecraft.gameMode
+server:b1.7.3|f|dl.d:D	xView	position for which the PlayerViewMap last chose chunks
+server:b1.7.3|f|dl.e:D	zView	position for which the PlayerViewMap last chose chunks
+server:b1.7.3|f|dl.f:Ljava/util/List;	unsentChunks	chunks in view whose data was not sent yet
+server:b1.7.3|f|dl.g:Ljava/util/Set;	visibleChunks	chunks the client was told about (ChunkVisibilityPacket)
+server:b1.7.3|f|dl.h:Z	noSlotUpdates	set while the client's own click is being handled
+server:b1.7.3|f|dm.a:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|dm.b:Ldp;	level	the ServerLevel
+server:b1.7.3|f|dp.C:Lhe;	chunkCache	the ServerLevelChunkCache
+server:b1.7.3|f|dp.D:Z	mayEditSpawn	set while an op, or anyone outside the overworld, acts
+server:b1.7.3|f|dp.E:Z	savingOff	console command save-off: "disables terrain saving"
+server:b1.7.3|f|dp.F:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|dp.G:Lgo;	entityMap	entity id -> Entity
+server:b1.7.3|f|dq.d:Ljava/io/File;	dataDir	"data"
+server:b1.7.3|f|ee.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|ee.b:Ljl;	connection	the Connection
+server:b1.7.3|f|ee.c:Z	done	logged in or disconnected
+server:b1.7.3|f|ee.d:Ljava/util/Random;	random	for the server id
+server:b1.7.3|f|ee.e:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|ee.f:I	tickCount	"Took too long to log in" at 600
+server:b1.7.3|f|ee.g:Ljava/lang/String;	userName	from the LoginPacket
+server:b1.7.3|f|ee.h:Liv;	acceptedLogin	LoginPacket whose name was verified
+server:b1.7.3|f|ee.i:Ljava/lang/String;	serverId	"&serverId="
+server:b1.7.3|f|em.F:F	portalTime	dev LocalPlayer.portalTime
+server:b1.7.3|f|ev.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|fc.a:Ljava/util/logging/Logger;	logger	the Logger; dev vocabulary
+server:b1.7.3|f|fc.b:Ljava/util/List;	players	joined players; dev Level.players
+server:b1.7.3|f|fc.c:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|fc.d:[Loo;	viewMaps	PlayerViewMap per dimension
+server:b1.7.3|f|fc.e:I	maxPlayers	max-players
+server:b1.7.3|f|fc.f:Ljava/util/Set;	bans	banned-players.txt
+server:b1.7.3|f|fc.g:Ljava/util/Set;	ipBans	banned-ips.txt
+server:b1.7.3|f|fc.h:Ljava/util/Set;	ops	ops.txt
+server:b1.7.3|f|fc.i:Ljava/util/Set;	whiteList	white-list.txt
+server:b1.7.3|f|fc.j:Ljava/io/File;	banFile	banned-players.txt
+server:b1.7.3|f|fc.k:Ljava/io/File;	ipBanFile	banned-ips.txt
+server:b1.7.3|f|fc.l:Ljava/io/File;	opFile	ops.txt
+server:b1.7.3|f|fc.m:Ljava/io/File;	whiteListFile	white-list.txt
+server:b1.7.3|f|fc.n:Lfl;	playerIO	PE getPlayerIO
+server:b1.7.3|f|fc.o:Z	whiteListOn	property white-list
+server:b1.7.3|f|ff.a:Llq;	entity	the tracked Entity
+server:b1.7.3|f|ff.b:I	range	distance in which players are told
+server:b1.7.3|f|ff.c:I	packetInterval	ticks between movement packets
+server:b1.7.3|f|ff.d:I	xSent	position last sent (x 32), named like PE sentHealth
+server:b1.7.3|f|ff.e:I	ySent	position last sent
+server:b1.7.3|f|ff.f:I	zSent	position last sent
+server:b1.7.3|f|ff.g:I	yRotSent	rotation last sent (x 256 / 360)
+server:b1.7.3|f|ff.h:I	xRotSent	rotation last sent
+server:b1.7.3|f|ff.i:D	xdSent	motion last sent
+server:b1.7.3|f|ff.j:D	ydSent	motion last sent
+server:b1.7.3|f|ff.k:D	zdSent	motion last sent
+server:b1.7.3|f|ff.l:I	tickCount	dev vocabulary
+server:b1.7.3|f|ff.m:Z	movedFar	moved 4 blocks since the last scan
+server:b1.7.3|f|ff.n:Ljava/util/Set;	viewers	players that know the entity
+server:b1.7.3|f|ff.o:D	xScan	position when the viewers were last updated
+server:b1.7.3|f|ff.p:D	yScan	position when the viewers were last updated
+server:b1.7.3|f|ff.q:D	zScan	position when the viewers were last updated
+server:b1.7.3|f|ff.r:Z	scanned	xScan, yScan, zScan are set
+server:b1.7.3|f|ff.s:Z	sendMotion	SetEntityMotionPacket is sent for it
+server:b1.7.3|f|ff.t:I	ticksSinceTeleport	a TeleportEntityPacket is sent after 400
+server:b1.7.3|f|gy.a:[I	values	last 256 percentages
+server:b1.7.3|f|gy.b:I	valueCount	next position in values
+server:b1.7.3|f|gy.c:[Ljava/lang/String;	texts	"Memory use: ", "Threads: "
+server:b1.7.3|f|ha.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|ha.b:Ljl;	connection	the Connection; dev vocabulary
+server:b1.7.3|f|ha.c:Z	disconnected	dev Connection.disconnected
+server:b1.7.3|f|ha.d:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|ha.e:Ldl;	player	the ServerPlayer
+server:b1.7.3|f|ha.f:I	tickCount	compared with sentTick; never counted up in b1.7.3
+server:b1.7.3|f|ha.g:I	sentTick	tickCount when a packet was last sent
+server:b1.7.3|f|ha.h:I	floatingTicks	"was kicked for floating too long!"
+server:b1.7.3|f|ha.i:Z	gotMove	a move packet came since the last tick
+server:b1.7.3|f|ha.j:D	xLast	last accepted position
+server:b1.7.3|f|ha.k:D	yLast	last accepted position
+server:b1.7.3|f|ha.l:D	zLast	last accepted position
+server:b1.7.3|f|ha.m:Z	positionAccepted	false until the client confirms a position the server set
+server:b1.7.3|f|ha.n:Ljava/util/Map;	rejectedClicks	container id -> click id that still has to be acknowledged
+server:b1.7.3|f|he.a:Z	createMissing	getChunk creates missing chunks (set while a portal is searched)
+server:b1.7.3|f|he.b:Ljava/util/Set;	chunksToUnload	chunk positions to unload; dev LevelChunk.unload
+server:b1.7.3|f|he.c:Lhi;	emptyChunk	an EmptyLevelChunk; dev vocabulary
+server:b1.7.3|f|he.d:Lbl;	source	the generator
+server:b1.7.3|f|he.e:Lan;	storage	the ChunkStorage
+server:b1.7.3|f|he.f:Ljava/util/Map;	chunkMap	position -> chunk
+server:b1.7.3|f|he.g:Ljava/util/List;	chunks	every loaded chunk
+server:b1.7.3|f|he.h:Ldp;	level	the ServerLevel
+server:b1.7.3|f|i.a:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|i.b:I	tickCount	the list is refreshed every 20
+server:b1.7.3|f|ky.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|ky.b:Ljava/util/Properties;	properties	java.util.Properties
+server:b1.7.3|f|ky.c:Ljava/io/File;	file	server.properties
+server:b1.7.3|f|lm.g:[B	sentMarkers	marker bytes last sent
+server:b1.7.3|f|mc.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|mc.b:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.a:Ljava/util/logging/Logger;	logger	the Logger; dev vocabulary
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.b:Ljava/util/HashMap;	timeouts	static name -> ticks left, counted down and dropped at zero (never filled in b1.7.3)
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.c:Lcu;	connection	ConnectionAcceptor
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.d:Lky;	properties	server.properties
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.e:[Ldp;	levels	[0] overworld, [1] nether
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.f:Lfc;	players	ServerPlayers
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.g:Z	stopped	set when run() ends; dev vocabulary
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.h:I	tickCount	counts ticks; dev vocabulary
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.i:Ljava/lang/String;	progressText	what is being prepared
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.j:I	progress	percent shown while preparing; dev Gui.progress
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.k:[Lnl;	entityViewMaps	EntityViewMap per dimension
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.l:Z	onlineMode	online-mode
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.m:Z	spawnAnimals	spawn-animals
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.n:Z	pvp	pvp
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.o:Z	allowFlight	allow-flight
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.p:Lmc;	commandHandler	the ServerCommandHandler
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.q:Z	running	loop condition of run(); dev IsomPreview.running
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.r:Ljava/util/List;	tickListeners	TickListener list
+server:b1.7.3|f|net/minecraft/server/MinecraftServer.s:Ljava/util/List;	pendingCommands	QueuedCommand list
+server:b1.7.3|f|nf.a:Ljava/util/logging/Logger;	logger	the Logger
+server:b1.7.3|f|nf.b:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|nl.a:Ljava/util/Set;	entities	every ViewedEntity
+server:b1.7.3|f|nl.b:Lgo;	entityMap	entity id -> ViewedEntity
+server:b1.7.3|f|nl.c:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|nl.d:I	maxRange	view range of the players
+server:b1.7.3|f|nl.e:I	dimension	dimension id of the level it serves
+server:b1.7.3|f|oh.a:Ljava/text/SimpleDateFormat;	dateFormat	yyyy-MM-dd HH:mm:ss
+server:b1.7.3|f|oo.a:Ljava/util/List;	players	dev Level.players
+server:b1.7.3|f|oo.b:Ldx;	chunks	(x, z) -> ViewedChunk
+server:b1.7.3|f|oo.c:Ljava/util/List;	changedChunks	chunks with changed tiles to send
+server:b1.7.3|f|oo.d:Lnet/minecraft/server/MinecraftServer;	server	the MinecraftServer
+server:b1.7.3|f|oo.e:I	dimension	dimension id of the level it serves
+server:b1.7.3|f|oo.f:I	viewRadius	"Too big view radius!"
+server:b1.7.3|f|oo.g:[[I	spiralSteps	the four directions walked when a player is added
+server:b1.7.3|f|pu.a:Lem;	player	the Player
+server:b1.7.3|f|pu.b:Ldp;	level	the ServerLevel
+server:b1.7.3|f|pu.c:F	destroyProgress	dev SurvivalMode.destroyProgress; only set to zero
+server:b1.7.3|f|pu.d:I	destroyStart	tickCount when digging began
+server:b1.7.3|f|pu.e:I	xDestroyBlock	dev SurvivalMode.xDestroyBlock
+server:b1.7.3|f|pu.f:I	yDestroyBlock	dev SurvivalMode.yDestroyBlock
+server:b1.7.3|f|pu.g:I	zDestroyBlock	dev SurvivalMode.zDestroyBlock
+server:b1.7.3|f|pu.h:I	tickCount	dev vocabulary
+server:b1.7.3|f|pu.i:Z	finishing	client finished early: keep digging until the tile would break
+server:b1.7.3|f|pu.j:I	xFinish	tile being finished
+server:b1.7.3|f|pu.k:I	yFinish	tile being finished
+server:b1.7.3|f|pu.l:I	zFinish	tile being finished
+server:b1.7.3|f|pu.m:I	finishStart	destroyStart of the tile being finished
+server:b1.7.3|f|y.b:Ljava/util/List;	players	players that see the chunk
+server:b1.7.3|f|y.c:I	x	chunk x
+server:b1.7.3|f|y.d:I	z	chunk z
+server:b1.7.3|f|y.e:Lqa;	pos	ChunkPos of x, z
+server:b1.7.3|f|y.f:[S	changedTiles	up to ten packed x, y, z
+server:b1.7.3|f|y.g:I	changedCount	entries in changedTiles
+server:b1.7.3|f|y.h:I	x0	box of the changed tiles; dev AABB.x0
+server:b1.7.3|f|y.i:I	x1	box of the changed tiles
+server:b1.7.3|f|y.j:I	y0	box of the changed tiles
+server:b1.7.3|f|y.k:I	y1	box of the changed tiles
+server:b1.7.3|f|y.l:I	z0	box of the changed tiles
+server:b1.7.3|f|y.m:I	z1	box of the changed tiles
+server:b1.7.3|m|bo.b(Lfy;Ldj;Lem;)Lgt;	getDataPacket	DataItem: ItemDataPacket to send, or null
+server:b1.7.3|m|cl.b()Ljava/util/List;	getItems	PE BaseContainerMenu::getItems: the items of all slots
+server:b1.7.3|m|cu.a()V	tick	ticks both lists
+server:b1.7.3|m|cu.a(Lee;)V	addPending	"Got null pendingconnection!"
+server:b1.7.3|m|cu.a(Lha;)V	addPlayer	adds a PlayerPacketListener
+server:b1.7.3|m|dg.a()V	tick	called every server tick
+server:b1.7.3|m|dj.b(J)V	setTimeAndMoveTicks	sets the time and shifts the waiting ticks with it
+server:b1.7.3|m|dj.b(Lcz;)Z	containsAnyTile	like dev containsAnyLiquid, for any tile
+server:b1.7.3|m|dj.f(II)I	getTopMotionBlock	highest tile whose material blocks motion
+server:b1.7.3|m|dl.B()V	leaveAll	leaves the vehicle, throws off the rider, gets out of bed
+server:b1.7.3|m|dl.C()V	resetSentHealth	forces the health to be sent again
+server:b1.7.3|m|dl.a(FFZZFF)V	setInput	values of an InputPacket
+server:b1.7.3|m|dl.a(Lcl;)V	refreshContainer	refreshContainer(menu, menu.getItems())
+server:b1.7.3|m|dl.a(Ljh;)V	sendTileEntity	its update packet
+server:b1.7.3|m|dl.a(Z)V	playerTick	tick of the player itself, run for each move packet
+server:b1.7.3|m|dl.b(DZ)V	checkPlayerFallDamage	calls the normal checkFallDamage with the moved distance
+server:b1.7.3|m|dl.c_(I)Lfy;	getEquipment	(slot): hand, then armor
+server:b1.7.3|m|dl.o()V	listenToInventoryMenu	makes the player listen to its own container menu; dev inventoryMenu
+server:b1.7.3|m|dl.x()V	respawn	empty; stands after swing like dev Player.respawn
+server:b1.7.3|m|dl.z()V	sendCarried	ContainerSetSlotPacket(-1, -1, carried)
+server:b1.7.3|m|dp.a(I)Llq;	getEntity	by entity id
+server:b1.7.3|m|dp.b(Llq;Z)V	tickAlways	tick without the spawn-animals and rider checks
+server:b1.7.3|m|dp.d(IIIIII)Ljava/util/List;	getTileEntities	inside a box
+server:b1.7.3|m|dp.w()V	closeStorage	levelStorage.closeAll
+server:b1.7.3|m|dq.a(Lem;)V	save	writes a player's file
+server:b1.7.3|m|dq.a(Ljava/lang/String;)Liq;	loadPlayerTag	players/<name>.dat
+server:b1.7.3|m|dq.b(Lem;)V	load	reads a player's file
+server:b1.7.3|m|ee.a()V	tick	handles acceptedLogin, else ticks the connection
+server:b1.7.3|m|ee.a(Ljava/lang/String;)V	disconnect	"Disconnecting "
+server:b1.7.3|m|ee.b()Ljava/lang/String;	getDescription	user name and address for the log
+server:b1.7.3|m|ee.b(Liv;)V	acceptLogin	creates the player; " logged in with entity id "
+server:b1.7.3|m|ev.a()V	init	console and server.log handlers
+server:b1.7.3|m|fc.a()I	getViewRange	PlayerViewMap.getViewRange
+server:b1.7.3|m|fc.a(DDDDILgt;)V	sendToNearby	packet to players within range of a point in one dimension
+server:b1.7.3|m|fc.a(I)Loo;	getViewMap	by dimension
+server:b1.7.3|m|fc.a(IIII)V	tileChanged	(x, y, z, dimension)
+server:b1.7.3|m|fc.a(IIILjh;)V	broadcastTileEntity	empty in b1.7.3
+server:b1.7.3|m|fc.a(Ldl;)V	updateViewMap	removes the player from the view maps, adds it to that of its dimension
+server:b1.7.3|m|fc.a(Ldl;I)Ldl;	respawn	(player, dimension)
+server:b1.7.3|m|fc.a(Ldl;Ldp;)V	sendLevelState	time, and rain if it rains
+server:b1.7.3|m|fc.a(Lee;Ljava/lang/String;)Ldl;	login	(connection, name): "You are banned from this server!"
+server:b1.7.3|m|fc.a(Lem;DDDDILgt;)V	sendToNearby	packet to players within range of a point in one dimension, except one player
+server:b1.7.3|m|fc.a(Lgt;)V	sendToAll	packet to every player
+server:b1.7.3|m|fc.a(Lgt;I)V	sendToAll	packet to every player in a dimension
+server:b1.7.3|m|fc.a(Ljava/lang/String;)V	ban	console command ban
+server:b1.7.3|m|fc.a(Ljava/lang/String;Lgt;)Z	sendTo	packet to a named player
+server:b1.7.3|m|fc.a(Ljava/lang/String;Ljava/lang/String;)V	sendMessage	chat line to one named player
+server:b1.7.3|m|fc.a([Ldp;)V	setLevels	(ServerLevel[]): takes PlayerIO from the storage
+server:b1.7.3|m|fc.b()V	tick	called every server tick; dev vocabulary
+server:b1.7.3|m|fc.b(Ldl;)V	loadPlayer	PlayerIO.load
+server:b1.7.3|m|fc.b(Ljava/lang/String;)V	pardon	console command pardon
+server:b1.7.3|m|fc.c()Ljava/lang/String;	getNames	"Connected players: "
+server:b1.7.3|m|fc.c(Ldl;)V	playerJoined	adds to players, loads its chunks, adds it to the level
+server:b1.7.3|m|fc.c(Ljava/lang/String;)V	banIp	console command ban-ip
+server:b1.7.3|m|fc.d()V	savePlayers	PlayerIO.save for every player
+server:b1.7.3|m|fc.d(Ldl;)V	playerMoved	tells the chunk map the player moved
+server:b1.7.3|m|fc.d(Ljava/lang/String;)V	pardonIp	console command pardon-ip
+server:b1.7.3|m|fc.e()Ljava/util/Set;	getWhiteList	returns whiteList
+server:b1.7.3|m|fc.e(Ldl;)V	playerLeft	saves, removes from level and players
+server:b1.7.3|m|fc.e(Ljava/lang/String;)V	op	console command op
+server:b1.7.3|m|fc.f()V	reloadWhiteList	console command whitelist reload
+server:b1.7.3|m|fc.f(Ldl;)V	toggleDimension	does what dev Minecraft.toggleDimension does, for one player
+server:b1.7.3|m|fc.f(Ljava/lang/String;)V	deop	console command deop
+server:b1.7.3|m|fc.g()V	loadBans	reads banned-players.txt
+server:b1.7.3|m|fc.g(Ldl;)V	refresh	sends the inventory menu and the health again
+server:b1.7.3|m|fc.g(Ljava/lang/String;)Z	mayJoin	white-list off, or op, or on the white-list
+server:b1.7.3|m|fc.h()V	saveBans	writes banned-players.txt
+server:b1.7.3|m|fc.h(Ljava/lang/String;)Z	isOp	name is in ops
+server:b1.7.3|m|fc.i()V	loadIpBans	reads banned-ips.txt
+server:b1.7.3|m|fc.i(Ljava/lang/String;)Ldl;	getPlayer	by name, ignoring case
+server:b1.7.3|m|fc.j()V	saveIpBans	writes banned-ips.txt
+server:b1.7.3|m|fc.j(Ljava/lang/String;)V	sendToOps	chat line to every op
+server:b1.7.3|m|fc.k()V	loadOps	reads ops.txt
+server:b1.7.3|m|fc.k(Ljava/lang/String;)V	addToWhiteList	console command whitelist add
+server:b1.7.3|m|fc.l()V	saveOps	writes ops.txt
+server:b1.7.3|m|fc.l(Ljava/lang/String;)V	removeFromWhiteList	console command whitelist remove
+server:b1.7.3|m|fc.m()V	loadWhiteList	reads white-list.txt
+server:b1.7.3|m|fc.n()V	saveWhiteList	writes white-list.txt
+server:b1.7.3|m|ff.a()V	sendRemove	RemoveEntityPacket to viewers
+server:b1.7.3|m|ff.a(Ldl;)V	removeViewer	drops a player, without a packet
+server:b1.7.3|m|ff.a(Lgt;)V	sendToViewers	packet to viewers
+server:b1.7.3|m|ff.a(Ljava/util/List;)V	tick	sends what changed
+server:b1.7.3|m|ff.b()Lgt;	getAddPacket	"Don't know how to add "
+server:b1.7.3|m|ff.b(Ldl;)V	updateViewer	adds or removes one player by distance
+server:b1.7.3|m|ff.b(Lgt;)V	sendToViewersAndSelf	and to the entity when it is a player
+server:b1.7.3|m|ff.b(Ljava/util/List;)V	updateViewers	updateViewer for each player
+server:b1.7.3|m|ff.c(Ldl;)V	stopViewing	drops a player and sends it a RemoveEntityPacket
+server:b1.7.3|m|fv.a(Lfy;Ldj;Lem;)[B	getData	bytes of an ItemDataPacket for a player
+server:b1.7.3|m|gy.a()V	update	every 500 ms
+server:b1.7.3|m|ha.a()V	tick	ticks the connection, keeps it alive
+server:b1.7.3|m|ha.a(DDDFF)V	setPosition	moves the player and sends the position
+server:b1.7.3|m|ha.a(Ljava/lang/String;)V	disconnect	sends a DisconnectPacket and removes the player
+server:b1.7.3|m|ha.b()I	countDelayedPackets	dev Connection.countDelayedPackets
+server:b1.7.3|m|ha.b(Lgt;)V	send	dev Connection.send
+server:b1.7.3|m|ha.c(Ljava/lang/String;)V	runChatCommand	chat that starts with "/"
+server:b1.7.3|m|he.a(Lhi;)V	saveEntities	dev ChunkStorage.saveEntities
+server:b1.7.3|m|he.b(Lhi;)V	save	dev ChunkStorage.save
+server:b1.7.3|m|he.d(II)V	unloadLater	marks a chunk for unloading unless it is near the spawn
+server:b1.7.3|m|he.e(II)Lhi;	load	from storage
+server:b1.7.3|m|ky.a()V	generate	"Generating new properties file"
+server:b1.7.3|m|ky.a(Ljava/lang/String;I)I	getInt	(key, default)
+server:b1.7.3|m|ky.a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;	getString	(key, default)
+server:b1.7.3|m|ky.a(Ljava/lang/String;Z)Z	getBoolean	(key, default)
+server:b1.7.3|m|ky.b()V	save	"Failed to save "
+server:b1.7.3|m|ky.b(Ljava/lang/String;Z)V	setBoolean	(key, value)
+server:b1.7.3|m|lm.a(Lfy;)[B	getData	markers when due, else a changed column
+server:b1.7.3|m|mb.b(Ljava/lang/String;)V	sendMessage	CommandIssuer
+server:b1.7.3|m|mb.d()Ljava/lang/String;	getName	CommandIssuer ("CONSOLE")
+server:b1.7.3|m|mc.a(Laf;)V	handle	runs one QueuedCommand
+server:b1.7.3|m|mc.a(Ljava/lang/String;I)I	parseInt	(text, default)
+server:b1.7.3|m|mc.a(Ljava/lang/String;Ljava/lang/String;)V	logCommand	tells the ops and the log: (issuer name, text)
+server:b1.7.3|m|mc.a(Ljava/lang/String;Ljava/lang/String;Lmb;)V	handleWhiteList	console command whitelist
+server:b1.7.3|m|mc.a(Lmb;)V	sendHelp	command help
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a()V	stop	running = false
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(I)Ldp;	getLevel	by dimension
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ldg;)V	addTickListener	adds to tickListeners
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Lil;Ljava/lang/String;J)V	loadLevel	(storage source, level name, seed): converts, creates both levels, prepares spawn
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ljava/lang/String;)Ljava/io/File;	getFile	new File(name); dev OldChunkStorage.getFile
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ljava/lang/String;I)V	setProgress	sets the progress text and percent
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.a(Ljava/lang/String;Lmb;)V	queueCommand	adds to pendingCommands
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.b()V	runCommands	handles pendingCommands
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.b(I)Lnl;	getEntityViewMap	by dimension
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.c()Z	init	console thread, properties, network, levels
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.c(Ljava/lang/String;)V	warn	logger.warning
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.e()V	clearProgress	sets the text to null and the percent to 0
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.f()V	saveLevels	"Saving chunks"
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.g()V	shutDown	"Stopping server"
+server:b1.7.3|m|net/minecraft/server/MinecraftServer.h()V	tick	one server tick; dev vocabulary
+server:b1.7.3|m|nf.a()Ljavax/swing/JComponent;	createStatsPanel	border "Stats"
+server:b1.7.3|m|nf.a(Lnet/minecraft/server/MinecraftServer;)V	open	builds the "Minecraft server" frame
+server:b1.7.3|m|nf.b()Ljavax/swing/JComponent;	createPlayerPanel	border "Players"
+server:b1.7.3|m|nf.c()Ljavax/swing/JComponent;	createLogPanel	border "Log and chat"
+server:b1.7.3|m|nl.a()V	tick	ticks every ViewedEntity
+server:b1.7.3|m|nl.a(Ldl;)V	removeViewer	player stops seeing every entity
+server:b1.7.3|m|nl.a(Llq;)V	addEntity	picks range and interval by entity class; dev Level.addEntity
+server:b1.7.3|m|nl.a(Llq;II)V	addEntity	(entity, range, interval)
+server:b1.7.3|m|nl.a(Llq;IIZ)V	addEntity	(entity, range, interval, sendMotion)
+server:b1.7.3|m|nl.a(Llq;Lgt;)V	sendToViewers	packet to the viewers of an entity
+server:b1.7.3|m|nl.b(Llq;)V	removeEntity	dev Level.removeEntity
+server:b1.7.3|m|nl.b(Llq;Lgt;)V	sendToViewersAndSelf	packet to the viewers and the entity itself
+server:b1.7.3|m|oo.a()Ldp;	getLevel	level of dimension
+server:b1.7.3|m|oo.a(III)V	tileChanged	dev LevelListener.tileChanged
+server:b1.7.3|m|oo.a(IIII)Z	isInView	chunk within viewRadius of another chunk
+server:b1.7.3|m|oo.a(IIZ)Ly;	getChunk	(x, z, create)
+server:b1.7.3|m|oo.a(Ldl;)V	addPlayer	"Failed to add player."
+server:b1.7.3|m|oo.b()V	broadcastChanges	dev AbstractContainerMenu.broadcastChanges
+server:b1.7.3|m|oo.b(Ldl;)V	removePlayer	opposite of addPlayer
+server:b1.7.3|m|oo.c()I	getViewRange	view radius in blocks
+server:b1.7.3|m|oo.c(Ldl;)V	playerMoved	adds and removes chunks after 8 blocks of movement
+server:b1.7.3|m|pq.a()Z	isEditable	returns editable
+server:b1.7.3|m|pq.a(Z)V	setEditable	sets editable
+server:b1.7.3|m|pu.a()V	tick	dev GameMode.tick
+server:b1.7.3|m|pu.a(III)V	stopDestroyBlock	dev GameMode.stopDestroyBlock
+server:b1.7.3|m|pu.a(IIII)V	startDestroyBlock	dev GameMode.startDestroyBlock
+server:b1.7.3|m|pu.a(Lem;Ldj;Lfy;)Z	useItem	dev GameMode.useItem
+server:b1.7.3|m|pu.a(Lem;Ldj;Lfy;IIII)Z	useItemOn	dev GameMode.useItemOn
+server:b1.7.3|m|pu.b(III)Z	removeTile	sets the tile to 0 and calls Tile.destroy
+server:b1.7.3|m|pu.c(III)Z	destroyBlock	dev GameMode.destroyBlock
+server:b1.7.3|m|y.a()V	broadcastChanges	sends one tile, a list, or a region
+server:b1.7.3|m|y.a(III)V	tileChanged	remembers a changed tile; dev LevelListener.tileChanged
+server:b1.7.3|m|y.a(Ldl;)V	addPlayer	"Failed to add player. ... already is in chunk"
+server:b1.7.3|m|y.a(Lgt;)V	sendToPlayers	packet to the players that have the chunk
+server:b1.7.3|m|y.a(Ljh;)V	sendTileEntity	its update packet
+server:b1.7.3|m|y.b(Ldl;)V	removePlayer	opposite of addPlayer

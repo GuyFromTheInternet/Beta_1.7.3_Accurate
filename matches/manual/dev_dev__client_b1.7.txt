@@ -1,0 +1,3 @@
+# Facing: dev class holds DOWN..EAST (0..5) constants; b1.7 adds OPPOSITE_FACING/STEP_X/STEP_Y/STEP_Z arrays indexed by
+# those facings (PE Facing.h has exactly these four arrays). No other class holds facing tables.
+c net/minecraft/Facing wj

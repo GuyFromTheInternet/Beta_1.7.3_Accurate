@@ -1,0 +1,12 @@
+# int cactus count
+--- a/net/minecraft/world/level/levelgen/SkyLevelSource.java
++++ b/net/minecraft/world/level/levelgen/SkyLevelSource.java
+@@ -463,7 +463,7 @@
+             new PumpkinFeature().place(this.level, this.random, var65, var82, var92);
+         }
+ 
+-        byte var66 = 0;
++        int var66 = 0;
+         if (var6 == Biome.desert) {
+             var66 += 10;
+         }

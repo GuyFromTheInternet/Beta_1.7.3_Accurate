@@ -1,0 +1,61 @@
+# server PlayerList
+f_225   logger
+f_226   players
+f_227   server
+f_707   playerChunkMaps              # [0] overworld, [1] nether
+f_229   maxPlayers                   # max-players
+f_230   bans                         # banned-players.txt
+f_318   ipBans                       # banned-ips.txt
+f_319   ops                          # ops.txt
+f_320   whiteList                    # white-list.txt
+f_233   banFile
+f_321   ipBanFile
+f_322   opFile
+f_323   whiteListFile
+f_324   doWhiteList                  # white-list property
+m_175   setLevel                     # takes the player IO from the levels' storage
+m_548   updatePlayerDimension        # moves a player to the chunk map of its dimension
+m_170   getMaxRange                  # view range in blocks
+m_547   getPlayerChunkMap            # by dimension
+m_550   load                         # player IO
+m_174   add
+m_182   move
+m_185   remove
+m_176   getPlayerForLogin            # bans, white-list, max players, duplicate names
+m_188   respawn                      # (player, dimension)
+m_551   toggleDimension              # nether portal travel
+m_181   tick
+m_172   tileChanged                  # (x, y, z, dimension)
+m_180   broadcastAll                 # packet to every player
+m_560   broadcastAll                 # packet to every player in a dimension
+m_184   getPlayerNames
+m_177   ban
+m_183   pardon
+m_190   loadBans
+m_192   saveBans
+m_269   banIp
+m_270   pardonIp
+m_276   loadIpBans
+m_277   saveIpBans
+m_272   op
+m_274   deop
+m_278   loadOps
+m_280   saveOps
+m_282   loadWhiteList
+m_283   saveWhiteList
+m_275   isWhiteListed
+m_195   isOp
+m_197   getPlayer                    # by name, ignoring case
+m_178   sendMessage                  # chat line to one named player
+m_559   broadcast                    # packet to players within range of a point in a dimension
+m_171   broadcast                    # same, except one player
+m_199   broadcastToAllOps
+m_179   sendTo                       # packet to a named player
+m_187   saveAll
+m_173   broadcastTileEntity          # empty in b1.7.3
+m_279   addToWhiteList
+m_281   removeFromWhiteList
+m_271   getWhiteList
+m_273   reloadWhiteList
+m_549   sendLevelInfo                # time and rain state for a player entering a level
+m_566   sendAllPlayerInfo            # refreshes the player's inventory menu and health

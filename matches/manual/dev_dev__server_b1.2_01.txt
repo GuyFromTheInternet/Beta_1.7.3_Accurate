@@ -1,0 +1,7 @@
+# Dev-jar classes stripped from the public b1.2_02 client but kept in the server.
+# util/LongHashMap: long-keyed hash map: hash(long), hash(int), indexFor, get/put/remove with an Entry chain;
+# Entry holds key/value/next/hash and has getKey/getValue/equals/hashCode/toString ("=").
+c util/LongHashMap gm
+c util/LongHashMap$Entry da
+# Creature: empty marker interface; implemented by Animal and WaterAnimal, as in the dev jar.
+c net/minecraft/world/entity/Creature ap
